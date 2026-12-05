@@ -1,0 +1,26 @@
+{
+  "lang": "en",
+  "reference": "Luke 2:6–7",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luke 2:6–7",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 6,
+          "text": "While they were there, the day had come for her to give birth."
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "text": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn."
+        }
+      ]
+    }
+  ]
+}

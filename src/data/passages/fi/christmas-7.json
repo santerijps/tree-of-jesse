@@ -1,0 +1,41 @@
+{
+  "lang": "fi",
+  "reference": "Matteus 2:3–7",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matteus 2:3–7",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 3,
+          "text": "Kun kuningas Herodes sen kuuli, hämmästyi hän ja koko Jerusalem hänen kanssaan."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "text": "Ja hän kokosi kaikki kansan ylipapit ja kirjanoppineet ja kyseli heiltä, missä Kristus oli syntyvä."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "text": "He sanoivat hänelle: \"Juudean Beetlehemissä; sillä näin on kirjoitettu profeetan kautta:"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "text": "'Ja sinä Beetlehem, sinä Juudan seutu, et suinkaan ole vähäisin Juudan ruhtinasten joukossa, sillä sinusta on lähtevä hallitsija, joka kaitsee minun kansaani Israelia'.\""
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "text": "Silloin Herodes kutsui salaa tietäjät tykönsä ja tutkiskeli heiltä tarkoin, mihin aikaan tähti oli ilmestynyt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "lang": "en",
+  "reference": "Matthew 2:9–12",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matthew 2:9–12",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 9,
+          "text": "They, having heard the king, went their way; and behold, the star, which they saw in the east, went before them until it came and stood over where the young child was."
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "text": "When they saw the star, they rejoiced with exceedingly great joy."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "text": "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "text": "Being warned in a dream not to return to Herod, they went back to their own country another way."
+        }
+      ]
+    }
+  ]
+}

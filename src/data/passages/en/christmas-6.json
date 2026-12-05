@@ -1,0 +1,26 @@
+{
+  "lang": "en",
+  "reference": "Matthew 2:1–2",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matthew 2:1–2",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "text": "“Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”"
+        }
+      ]
+    }
+  ]
+}

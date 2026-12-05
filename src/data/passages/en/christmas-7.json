@@ -1,0 +1,41 @@
+{
+  "lang": "en",
+  "reference": "Matthew 2:3–7",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matthew 2:3–7",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 3,
+          "text": "When King Herod heard it, he was troubled, and all Jerusalem with him."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "text": "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born."
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "text": "They said to him, “In Bethlehem of Judea, for this is written through the prophet,"
+        },
+        {
+          "c": 2,
+          "v": 6,
+          "text": "‘You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel.’”"
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "text": "Then Herod secretly called the wise men, and learned from them exactly what time the star appeared."
+        }
+      ]
+    }
+  ]
+}

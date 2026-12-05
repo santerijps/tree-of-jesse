@@ -1,0 +1,73 @@
+{
+  "lang": "fi",
+  "reference": "Johannes 1:1–5; 1:10–14",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "JHN",
+      "label": "Johannes 1:1–5",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 1,
+          "v": 1,
+          "text": "Alussa oli Sana, ja Sana oli Jumalan tykönä, ja Sana oli Jumala."
+        },
+        {
+          "c": 1,
+          "v": 2,
+          "text": "Hän oli alussa Jumalan tykönä."
+        },
+        {
+          "c": 1,
+          "v": 3,
+          "text": "Kaikki on saanut syntynsä hänen kauttaan, ja ilman häntä ei ole syntynyt mitään, mikä syntynyt on."
+        },
+        {
+          "c": 1,
+          "v": 4,
+          "text": "Hänessä oli elämä, ja elämä oli ihmisten valkeus."
+        },
+        {
+          "c": 1,
+          "v": 5,
+          "text": "Ja valkeus loistaa pimeydessä, ja pimeys ei sitä käsittänyt."
+        }
+      ]
+    },
+    {
+      "book": "JHN",
+      "label": "Johannes 1:10–14",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 1,
+          "v": 10,
+          "text": "Maailmassa hän oli, ja maailma on hänen kauttaan saanut syntynsä, ja maailma ei häntä tuntenut."
+        },
+        {
+          "c": 1,
+          "v": 11,
+          "text": "Hän tuli omiensa tykö, ja hänen omansa eivät ottaneet häntä vastaan."
+        },
+        {
+          "c": 1,
+          "v": 12,
+          "text": "Mutta kaikille, jotka ottivat hänet vastaan, hän antoi voiman tulla Jumalan lapsiksi, niille, jotka uskovat hänen nimeensä,"
+        },
+        {
+          "c": 1,
+          "v": 13,
+          "text": "jotka eivät ole syntyneet verestä eikä lihan tahdosta eikä miehen tahdosta, vaan Jumalasta."
+        },
+        {
+          "c": 1,
+          "v": 14,
+          "text": "Ja Sana tuli lihaksi ja asui meidän keskellämme, ja me katselimme hänen kirkkauttansa, senkaltaista kirkkautta, kuin ainokaisella Pojalla on Isältä; ja hän oli täynnä armoa ja totuutta."
+        }
+      ]
+    }
+  ]
+}

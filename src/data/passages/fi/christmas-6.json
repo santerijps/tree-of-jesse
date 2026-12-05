@@ -1,0 +1,26 @@
+{
+  "lang": "fi",
+  "reference": "Matteus 2:1–2",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matteus 2:1–2",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "text": "Kun Jeesus oli syntynyt Juudean Beetlehemissä kuningas Herodeksen aikana, niin katso, tietäjiä tuli itäisiltä mailta Jerusalemiin,"
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "text": "ja he sanoivat: \"Missä on se äsken syntynyt juutalaisten kuningas? Sillä me näimme hänen tähtensä itäisillä mailla ja olemme tulleet häntä kumartamaan.\""
+        }
+      ]
+    }
+  ]
+}

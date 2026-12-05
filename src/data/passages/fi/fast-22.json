@@ -1,0 +1,51 @@
+{
+  "lang": "fi",
+  "reference": "Psalmi 110",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "PSA",
+      "label": "Psalmi 110",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 110,
+          "v": 1,
+          "text": "Daavidin virsi. Herra sanoi minun herralleni: \"Istu minun oikealle puolelleni, kunnes minä panen sinun vihollisesi sinun jalkojesi astinlaudaksi\"."
+        },
+        {
+          "c": 110,
+          "v": 2,
+          "text": "Herra ojentaa sinun valtasi valtikan Siionista; hallitse vihollistesi keskellä."
+        },
+        {
+          "c": 110,
+          "v": 3,
+          "text": "Altis on sinun kansasi sinun sotaanlähtösi päivänä: pyhässä asussa sinun nuori väkesi nousee eteesi, niinkuin kaste aamuruskon helmasta."
+        },
+        {
+          "c": 110,
+          "v": 4,
+          "text": "Herra on vannonut eikä sitä kadu: \"Sinä olet pappi iankaikkisesti, Melkisedekin järjestyksen mukaan\"."
+        },
+        {
+          "c": 110,
+          "v": 5,
+          "text": "Herra on sinun oikealla puolellasi, hän musertaa kuninkaat vihansa päivänä."
+        },
+        {
+          "c": 110,
+          "v": 6,
+          "text": "Hän tuomitsee pakanat: ruumiita viruu kaikkialla; hän murskaa päitä laajalti maan päällä."
+        },
+        {
+          "c": 110,
+          "v": 7,
+          "text": "Hän juo purosta tien varrelta; sentähden hän kohottaa päänsä."
+        }
+      ]
+    }
+  ]
+}

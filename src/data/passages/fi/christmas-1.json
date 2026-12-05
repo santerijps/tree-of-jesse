@@ -1,0 +1,26 @@
+{
+  "lang": "fi",
+  "reference": "Luukas 2:6–7",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luukas 2:6–7",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 6,
+          "text": "Niin tapahtui heidän siellä ollessaan, että Marian synnyttämisen aika tuli."
+        },
+        {
+          "c": 2,
+          "v": 7,
+          "text": "Ja hän synnytti pojan, esikoisensa, ja kapaloi hänet ja pani hänet seimeen, koska heille ei ollut sijaa majatalossa."
+        }
+      ]
+    }
+  ]
+}

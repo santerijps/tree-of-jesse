@@ -1,0 +1,53 @@
+{
+  "lang": "en",
+  "reference": "Baruch 3:36–37; 4:1–4",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "BAR",
+      "label": "Baruch 3:36–37",
+      "source": "web",
+      "verses": [
+        {
+          "c": 3,
+          "v": 36,
+          "text": "He has found out all the way of knowledge, and has given it to Jacob his servant and to Israel who is loved by him."
+        },
+        {
+          "c": 3,
+          "v": 37,
+          "text": "Afterward she appeared upon earth, and lived with men."
+        }
+      ]
+    },
+    {
+      "book": "BAR",
+      "label": "Baruch 4:1–4",
+      "source": "web",
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "text": "This is the book of God’s commandments and the law that endures forever. All those who hold it fast will live, but those who leave it will die."
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "text": "Turn, O Jacob, and take hold of it. Walk toward the shining of its light."
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "text": "Don’t give your glory to another, nor the things that are to your advantage to a foreign nation."
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "text": "O Israel, we are happy; for the things that are pleasing to God are made known to us."
+        }
+      ]
+    }
+  ]
+}

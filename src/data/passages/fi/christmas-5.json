@@ -1,0 +1,41 @@
+{
+  "lang": "fi",
+  "reference": "Luukas 2:16–20",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luukas 2:16–20",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 16,
+          "text": "Ja he menivät kiiruhtaen ja löysivät Marian ja Joosefin ja lapsen, joka makasi seimessä."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "text": "Ja kun he tämän olivat nähneet, ilmoittivat he sen sanan, joka oli puhuttu heille tästä lapsesta."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "text": "Ja kaikki, jotka sen kuulivat, ihmettelivät sitä, mitä paimenet heille puhuivat."
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "text": "Mutta Maria kätki kaikki nämä sanat ja tutkisteli niitä sydämessänsä."
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "text": "Ja paimenet palasivat kiittäen ja ylistäen Jumalaa kaikesta, minkä olivat kuulleet ja nähneet, sen mukaan kuin heille oli puhuttu."
+        }
+      ]
+    }
+  ]
+}

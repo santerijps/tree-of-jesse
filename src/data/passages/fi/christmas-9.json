@@ -1,0 +1,36 @@
+{
+  "lang": "fi",
+  "reference": "Matteus 2:9–12",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "MAT",
+      "label": "Matteus 2:9–12",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 9,
+          "text": "Kuultuaan kuninkaan sanat he lähtivät matkalle; ja katso, tähti, jonka he olivat itäisillä mailla nähneet, kulki heidän edellään, kunnes se tuli sen paikan päälle, jossa lapsi oli, ja pysähtyi siihen."
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "text": "Nähdessään tähden he ihastuivat ylen suuresti."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "text": "Niin he menivät huoneeseen ja näkivät lapsen ynnä Marian, hänen äitinsä. Ja he lankesivat maahan ja kumarsivat häntä, avasivat aarteensa ja antoivat hänelle lahjoja: kultaa ja suitsuketta ja mirhaa."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "text": "Ja Jumala kielsi heitä unessa Herodeksen tykö palaamasta, ja he menivät toista tietä takaisin omaan maahansa."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "lang": "en",
+  "reference": "Luke 2:1–5",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luke 2:1–5",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "text": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled."
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "text": "This was the first enrollment made when Quirinius was governor of Syria."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "text": "All went to enroll themselves, everyone to his own city."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "text": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant."
+        }
+      ]
+    }
+  ]
+}

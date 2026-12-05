@@ -1,0 +1,83 @@
+{
+  "lang": "en",
+  "reference": "Isaiah 9:6–7; 11:1–10",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "ISA",
+      "label": "Isaiah 9:6–7",
+      "source": "web",
+      "verses": [
+        {
+          "c": 9,
+          "v": 6,
+          "text": "For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+        },
+        {
+          "c": 9,
+          "v": 7,
+          "text": "Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of the LORD of Armies will perform this."
+        }
+      ]
+    },
+    {
+      "book": "ISA",
+      "label": "Isaiah 11:1–10",
+      "source": "web",
+      "verses": [
+        {
+          "c": 11,
+          "v": 1,
+          "text": "A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit."
+        },
+        {
+          "c": 11,
+          "v": 2,
+          "text": "The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD."
+        },
+        {
+          "c": 11,
+          "v": 3,
+          "text": "His delight will be in the fear of the LORD. He will not judge by the sight of his eyes, neither decide by the hearing of his ears;"
+        },
+        {
+          "c": 11,
+          "v": 4,
+          "text": "but he will judge the poor with righteousness, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked."
+        },
+        {
+          "c": 11,
+          "v": 5,
+          "text": "Righteousness will be the belt around his waist, and faithfulness the belt around his waist."
+        },
+        {
+          "c": 11,
+          "v": 6,
+          "text": "The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them."
+        },
+        {
+          "c": 11,
+          "v": 7,
+          "text": "The cow and the bear will graze. Their young ones will lie down together. The lion will eat straw like the ox."
+        },
+        {
+          "c": 11,
+          "v": 8,
+          "text": "The nursing child will play near a cobra’s hole, and the weaned child will put his hand on the viper’s den."
+        },
+        {
+          "c": 11,
+          "v": 9,
+          "text": "They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea."
+        },
+        {
+          "c": 11,
+          "v": 10,
+          "text": "It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "lang": "fi",
+  "reference": "1. Mooseksen kirja 49:1–2; 49:8–12",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 49:1–2",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 49,
+          "v": 1,
+          "text": "Sitten Jaakob kutsui poikansa ja sanoi: \"Kokoontukaa, niin minä ilmoitan teille, mitä teille päivien lopulla tapahtuu."
+        },
+        {
+          "c": 49,
+          "v": 2,
+          "text": "Tulkaa kokoon ja kuulkaa, Jaakobin pojat, kuulkaa isäänne Israelia."
+        }
+      ]
+    },
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 49:8–12",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 49,
+          "v": 8,
+          "text": "Juuda, sinua sinun veljesi ylistävät; sinun kätesi on vihollistesi niskassa, sinua kumartavat isäsi pojat."
+        },
+        {
+          "c": 49,
+          "v": 9,
+          "text": "Juuda on nuori leijona; saaliilta olet, poikani, noussut. Hän on asettunut makaamaan, hän lepää kuin leijona, kuin naarasleijona-kuka uskaltaa häntä häiritä?"
+        },
+        {
+          "c": 49,
+          "v": 10,
+          "text": "Ei siirry valtikka pois Juudalta eikä hallitsijansauva hänen polviensa välistä, kunnes tulee hän, jonka se on ja jota kansat tottelevat."
+        },
+        {
+          "c": 49,
+          "v": 11,
+          "text": "Hän sitoo aasinsa viinipuuhun, viiniköynnökseen aasinsa varsan; hän huuhtoo vaatteensa viinissä; viittansa rypäleen veressä."
+        },
+        {
+          "c": 49,
+          "v": 12,
+          "text": "Hänen silmänsä ovat viinistä sameat, hänen hampaansa valkeat maidosta."
+        }
+      ]
+    }
+  ]
+}

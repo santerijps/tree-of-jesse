@@ -1,0 +1,51 @@
+{
+  "lang": "en",
+  "reference": "Exodus 24:12–18",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "EXO",
+      "label": "Exodus 24:12–18",
+      "source": "web",
+      "verses": [
+        {
+          "c": 24,
+          "v": 12,
+          "text": "The LORD said to Moses, “Come up to me on the mountain, and stay here, and I will give you the stone tablets with the law and the commands that I have written, that you may teach them.”"
+        },
+        {
+          "c": 24,
+          "v": 13,
+          "text": "Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain."
+        },
+        {
+          "c": 24,
+          "v": 14,
+          "text": "He said to the elders, “Wait here for us, until we come again to you. Behold, Aaron and Hur are with you. Whoever is involved in a dispute can go to them.”"
+        },
+        {
+          "c": 24,
+          "v": 15,
+          "text": "Moses went up on the mountain, and the cloud covered the mountain."
+        },
+        {
+          "c": 24,
+          "v": 16,
+          "text": "The LORD’s glory settled on Mount Sinai, and the cloud covered it six days. The seventh day he called to Moses out of the middle of the cloud."
+        },
+        {
+          "c": 24,
+          "v": 17,
+          "text": "The appearance of the LORD’s glory was like devouring fire on the top of the mountain in the eyes of the children of Israel."
+        },
+        {
+          "c": 24,
+          "v": 18,
+          "text": "Moses entered into the middle of the cloud, and went up on the mountain; and Moses was on the mountain forty days and forty nights."
+        }
+      ]
+    }
+  ]
+}

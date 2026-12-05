@@ -1,0 +1,51 @@
+{
+  "lang": "en",
+  "reference": "Luke 2:8–14",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luke 2:8–14",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 8,
+          "text": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock."
+        },
+        {
+          "c": 2,
+          "v": 9,
+          "text": "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified."
+        },
+        {
+          "c": 2,
+          "v": 10,
+          "text": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people."
+        },
+        {
+          "c": 2,
+          "v": 11,
+          "text": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord."
+        },
+        {
+          "c": 2,
+          "v": 12,
+          "text": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”"
+        },
+        {
+          "c": 2,
+          "v": 13,
+          "text": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,"
+        },
+        {
+          "c": 2,
+          "v": 14,
+          "text": "“Glory to God in the highest, on earth peace, good will toward men.”"
+        }
+      ]
+    }
+  ]
+}

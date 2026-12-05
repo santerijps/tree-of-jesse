@@ -3,8 +3,11 @@ import Base from '../layouts/Base.astro';
 import Ornament from '../components/Ornament.astro';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { useStrings } from '../i18n/ui';
+import { bookNames, parseRef } from '../lib/bible';
 import { dayDate, dayLabel } from '../lib/days';
+import { getPassage } from '../lib/passages';
 import { neighbours, type SeasonDay } from '../lib/season';
+import { findDay } from '../data/days';
 
 interface Props {
   lang: Lang;
@@ -13,18 +16,54 @@ interface Props {
 const { lang, day } = Astro.props;
 const t = useStrings(lang);
 const { prev, next } = neighbours(day);
-const label = dayLabel(lang, day);
+const entry = findDay(day.kind, day.n);
+const passage = getPassage(lang, day);
+const title = entry.title[lang];
+const multiple = passage.sections.length > 1;
+
+const missingRefs = (passage.missing ?? [])
+  .map(({ ref }) => {
+    const r = parseRef(ref);
+    const verses =
+      r.startVerse === undefined
+        ? ''
+        : r.endVerse !== undefined && r.endVerse !== r.startVerse
+          ? `:${r.startVerse}–${r.endVerse}`
+          : `:${r.startVerse}`;
+    return `${bookNames[r.book][lang]} ${r.startChapter}${verses}`;
+  })
+  .join('; ');
 ---
 
-<Base lang={lang} route={dayRoute(day)} title={label}>
-  <article class="wrap day">
+<Base lang={lang} route={dayRoute(day)} title={`${dayLabel(lang, day, 'short')}: ${title}`}>
+  <article class="wrap day" aria-labelledby="day-title">
     <header class="day-header">
-      <p class="eyebrow">{dayDate(lang, day)}</p>
-      <h1>{label}</h1>
+      <p class="eyebrow">{dayLabel(lang, day)} · {dayDate(lang, day)}</p>
+      <h1 id="day-title">{title}</h1>
+      <p class="reference">{passage.reference}</p>
+      {entry.refNote && <p class="ref-note">{entry.refNote[lang]}</p>}
     </header>
 
-    <div class="prose day-body">
-      <p>{t('readingPending')}</p>
+    <div class="prose passage">
+      {
+        passage.sections.map((section) => (
+          <section>
+            {multiple && <h2 class="section-label">{section.label}</h2>}
+            <p>
+              {section.verses.map((verse) => (
+                <>
+                  <sup class="vn">{verse.v}</sup>
+                  {verse.text}{' '}
+                </>
+              ))}
+            </p>
+          </section>
+        ))
+      }
+      {missingRefs && <p class="missing">{t('missingPart').replace('{refs}', missingRefs)}</p>}
+      <p class="source">
+        {t('bibleText')}: {passage.sources.map((s) => t(`source_${s}`)).join(' · ')}
+      </p>
     </div>
 
     <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
@@ -61,8 +100,43 @@ const label = dayLabel(lang, day);
     text-align: center;
     margin-bottom: var(--space-6);
   }
-  .day-body {
+  .day-header > * + * {
+    margin-top: var(--space-3);
+  }
+  .reference {
+    font-size: 1.15em;
+    font-style: italic;
+  }
+  .ref-note {
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    max-width: 40rem;
     margin-inline: auto;
+  }
+  .passage {
+    margin-inline: auto;
+  }
+  .section-label {
+    font-size: 1.15rem;
+    margin-top: var(--space-6);
+  }
+  .passage section:first-child .section-label {
+    margin-top: 0;
+  }
+  .vn {
+    font-size: 0.65em;
+    color: var(--gold-text);
+    font-variant-numeric: lining-nums;
+    margin-inline-end: 0.15em;
+  }
+  .missing {
+    padding: var(--space-3) var(--space-4);
+    border-left: 3px solid var(--accent);
+    background: var(--bg-sunk);
+  }
+  .source {
+    font-size: 0.95rem;
+    color: var(--text-soft);
   }
   .day-nav {
     display: flex;

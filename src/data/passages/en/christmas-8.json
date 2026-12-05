@@ -1,0 +1,103 @@
+{
+  "lang": "en",
+  "reference": "Luke 2:20–21; Genesis 17:1–14",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luke 2:20–21",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 20,
+          "text": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them."
+        },
+        {
+          "c": 2,
+          "v": 21,
+          "text": "When eight days were fulfilled for the circumcision of the child, his name was called Jesus, which was given by the angel before he was conceived in the womb."
+        }
+      ]
+    },
+    {
+      "book": "GEN",
+      "label": "Genesis 17:1–14",
+      "source": "web",
+      "verses": [
+        {
+          "c": 17,
+          "v": 1,
+          "text": "When Abram was ninety-nine years old, the LORD appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless."
+        },
+        {
+          "c": 17,
+          "v": 2,
+          "text": "I will make my covenant between me and you, and will multiply you exceedingly.”"
+        },
+        {
+          "c": 17,
+          "v": 3,
+          "text": "Abram fell on his face. God talked with him, saying,"
+        },
+        {
+          "c": 17,
+          "v": 4,
+          "text": "“As for me, behold, my covenant is with you. You will be the father of a multitude of nations."
+        },
+        {
+          "c": 17,
+          "v": 5,
+          "text": "Your name will no more be called Abram, but your name will be Abraham; for I have made you the father of a multitude of nations."
+        },
+        {
+          "c": 17,
+          "v": 6,
+          "text": "I will make you exceedingly fruitful, and I will make nations of you. Kings will come out of you."
+        },
+        {
+          "c": 17,
+          "v": 7,
+          "text": "I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be a God to you and to your offspring after you."
+        },
+        {
+          "c": 17,
+          "v": 8,
+          "text": "I will give to you, and to your offspring after you, the land where you are traveling, all the land of Canaan, for an everlasting possession. I will be their God.”"
+        },
+        {
+          "c": 17,
+          "v": 9,
+          "text": "God said to Abraham, “As for you, you shall keep my covenant, you and your offspring after you throughout their generations."
+        },
+        {
+          "c": 17,
+          "v": 10,
+          "text": "This is my covenant, which you shall keep, between me and you and your offspring after you. Every male among you shall be circumcised."
+        },
+        {
+          "c": 17,
+          "v": 11,
+          "text": "You shall be circumcised in the flesh of your foreskin. It will be a token of the covenant between me and you."
+        },
+        {
+          "c": 17,
+          "v": 12,
+          "text": "He who is eight days old shall be circumcised among you, every male throughout your generations, he who is born in the house, or bought with money from any foreigner who is not of your offspring."
+        },
+        {
+          "c": 17,
+          "v": 13,
+          "text": "He who is born in your house, and he who is bought with your money, must be circumcised. My covenant shall be in your flesh for an everlasting covenant."
+        },
+        {
+          "c": 17,
+          "v": 14,
+          "text": "The uncircumcised male who is not circumcised in the flesh of his foreskin, that soul shall be cut off from his people. He has broken my covenant.”"
+        }
+      ]
+    }
+  ]
+}

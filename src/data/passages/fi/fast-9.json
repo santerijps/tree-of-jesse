@@ -1,0 +1,762 @@
+{
+  "lang": "fi",
+  "reference": "1. Mooseksen kirja 41; 42; 43; 45:1–16",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 41",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 41,
+          "v": 1,
+          "text": "Kahden vuoden kuluttua tapahtui, että farao näki unen; hän oli seisovinaan Niilivirran rannalla."
+        },
+        {
+          "c": 41,
+          "v": 2,
+          "text": "Ja katso, virrasta nousi seitsemän kaunista ja lihavaa lehmää, jotka kävivät laitumella kaislikossa."
+        },
+        {
+          "c": 41,
+          "v": 3,
+          "text": "Ja katso, niiden jälkeen nousi virrasta toiset seitsemän lehmää, rumia ja laihoja; ne asettuivat edellisten lehmien viereen virran rannalle."
+        },
+        {
+          "c": 41,
+          "v": 4,
+          "text": "Ja ne rumat ja laihat lehmät söivät ne seitsemän kaunista ja lihavaa lehmää. Siihen farao heräsi."
+        },
+        {
+          "c": 41,
+          "v": 5,
+          "text": "Mutta hän nukkui uudestaan ja näki toisen kerran unta: seitsemän paksua ja kaunista tähkäpäätä kasvoi samassa oljessa."
+        },
+        {
+          "c": 41,
+          "v": 6,
+          "text": "Ja katso, niiden jälkeen kasvoi vielä seitsemän tähkäpäätä, ohutta ja itätuulen polttamaa."
+        },
+        {
+          "c": 41,
+          "v": 7,
+          "text": "Ja nämä ohuet tähkäpäät nielivät ne seitsemän paksua ja täyteläistä tähkäpäätä. Siihen farao heräsi, ja katso, se oli unta."
+        },
+        {
+          "c": 41,
+          "v": 8,
+          "text": "Mutta aamulla hänen mielensä oli levoton, ja hän kutsutti eteensä kaikki Egyptin tietäjät ja kaikki viisaat; ja farao kertoi heille unensa, mutta ei ollut sitä, joka olisi voinut selittää ne faraolle."
+        },
+        {
+          "c": 41,
+          "v": 9,
+          "text": "Silloin puhui ylimmäinen juomanlaskija faraolle sanoen: \"Nyt minä muistan rikokseni."
+        },
+        {
+          "c": 41,
+          "v": 10,
+          "text": "Farao oli vihastunut palvelijoihinsa, ja hän pani minut vankeuteen henkivartijain päämiehen taloon, minut ja ylimmäisen leipojan."
+        },
+        {
+          "c": 41,
+          "v": 11,
+          "text": "Niin me molemmat, minä ja hän, näimme samana yönä unta; me näimme kumpikin unemme, jolla oli oma selityksensä."
+        },
+        {
+          "c": 41,
+          "v": 12,
+          "text": "Ja siellä oli meidän kanssamme hebrealainen nuorukainen, henkivartijain päämiehen palvelija. Hänelle me kerroimme unemme, ja hän selitti ne meille; hän selitti, mitä kummankin uni merkitsi."
+        },
+        {
+          "c": 41,
+          "v": 13,
+          "text": "Ja niinkuin hän meille oli selittänyt, niin kävikin: minut asetettiin entiseen virkaani, toinen hirtettiin.\""
+        },
+        {
+          "c": 41,
+          "v": 14,
+          "text": "Silloin farao kutsutti Joosefin eteensä. Ja hänet tuotiin kiiruusti vankikuopasta. Ja hän ajatti hiuksensa ja muutti vaatteensa ja tuli faraon eteen."
+        },
+        {
+          "c": 41,
+          "v": 15,
+          "text": "Ja farao sanoi Joosefille: \"Minä olen nähnyt unen, eikä ole sen selittäjää, mutta olen kuullut kerrottavan sinusta, että kun kuulet unen, sinä voit sen selittää\"."
+        },
+        {
+          "c": 41,
+          "v": 16,
+          "text": "Joosef vastasi faraolle sanoen: \"En minä; mutta Jumala antaa faraolle suotuisan vastauksen\"."
+        },
+        {
+          "c": 41,
+          "v": 17,
+          "text": "Ja farao puhui Joosefille: \"Minä näin unen; olin seisovinani Niilivirran rannalla."
+        },
+        {
+          "c": 41,
+          "v": 18,
+          "text": "Ja katso, virrasta nousi seitsemän lihavaa ja kaunista lehmää, jotka kävivät laitumella kaislikossa."
+        },
+        {
+          "c": 41,
+          "v": 19,
+          "text": "Ja katso, niiden jälkeen nousi virrasta toiset seitsemän lehmää, kurjia, kovin rumia ja laihoja; en ole koko Egyptin maassa nähnyt niin rumia kuin ne."
+        },
+        {
+          "c": 41,
+          "v": 20,
+          "text": "Ja nämä laihat ja rumat lehmät söivät ne ensimmäiset, ne lihavat lehmät."
+        },
+        {
+          "c": 41,
+          "v": 21,
+          "text": "Mutta vaikka ne olivat nielleet nämä, ei voinut huomata, että ne olivat nielleet ne, vaan ne olivat yhtä rumannäköiset kuin ennenkin. Siihen minä heräsin."
+        },
+        {
+          "c": 41,
+          "v": 22,
+          "text": "Mutta taas minä näin unta: seitsemän täyteläistä ja kaunista tähkäpäätä kasvoi samassa oljessa."
+        },
+        {
+          "c": 41,
+          "v": 23,
+          "text": "Ja katso, niiden jälkeen kasvoi vielä seitsemän tähkäpäätä, kuivunutta, ohutta ja itätuulen polttamaa."
+        },
+        {
+          "c": 41,
+          "v": 24,
+          "text": "Ja nämä ohuet tähkäpäät nielivät ne seitsemän kaunista tähkäpäätä. Minä kerroin tämän tietäjille, mutta ei kukaan kyennyt sanomaan minulle, mitä se merkitsee.\""
+        },
+        {
+          "c": 41,
+          "v": 25,
+          "text": "Niin Joosef sanoi faraolle: \"Faraon unet merkitsevät kumpikin samaa; Jumala on ilmaissut faraolle, mitä hän on tekevä."
+        },
+        {
+          "c": 41,
+          "v": 26,
+          "text": "Seitsemän kaunista lehmää merkitsee seitsemää vuotta, seitsemän kaunista tähkäpäätä merkitsee myös seitsemää vuotta; unilla on sama merkitys."
+        },
+        {
+          "c": 41,
+          "v": 27,
+          "text": "Ja seitsemän laihaa ja rumaa lehmää, jotka nousivat niiden jälkeen, merkitsee seitsemää vuotta, ja seitsemän tyhjää, itätuulen polttamaa tähkäpäätä merkitsee seitsemää nälkävuotta."
+        },
+        {
+          "c": 41,
+          "v": 28,
+          "text": "Tätä minä tarkoitin, kun sanoin faraolle: Jumala on antanut faraon nähdä, mitä hän on tekevä."
+        },
+        {
+          "c": 41,
+          "v": 29,
+          "text": "Katso, tulee seitsemän vuotta, jolloin on suuri viljavuus koko Egyptin maassa."
+        },
+        {
+          "c": 41,
+          "v": 30,
+          "text": "Mutta niitä seuraa seitsemän sellaista nälkävuotta, että Egyptin maan entinen viljavuus kokonaan unhottuu, ja nälänhätä tuottaa maalle häviön."
+        },
+        {
+          "c": 41,
+          "v": 31,
+          "text": "Eikä enää tiedetä mitään maassa vallinneesta viljavuudesta sitä seuraavan nälänhädän vuoksi, sillä se on oleva ylen kova."
+        },
+        {
+          "c": 41,
+          "v": 32,
+          "text": "Mutta että uni toistui faraolle, se tietää, että Jumala on asian varmasti päättänyt ja että Jumala antaa sen pian tapahtua."
+        },
+        {
+          "c": 41,
+          "v": 33,
+          "text": "Nyt valitkoon siis farao ymmärtäväisen ja taitavan miehen ja asettakoon hänet Egyptin hallitusmieheksi."
+        },
+        {
+          "c": 41,
+          "v": 34,
+          "text": "Näin tehköön farao: asettakoon päällysmiehiä maahan ja ottakoon viidennen osan Egyptin maan sadosta seitsemänä viljavuotena."
+        },
+        {
+          "c": 41,
+          "v": 35,
+          "text": "Ja koottakoon näinä hyvinä vuosina, jotka tulevat, kaikki niiden sato ja kasattakoon viljaa faraon haltuun, talletettakoon sato kaupunkeihin ja säilytettäköön,"
+        },
+        {
+          "c": 41,
+          "v": 36,
+          "text": "niin että maalla on eloa säästössä seitsemän nälkävuoden varalle, jotka kohtaavat Egyptin maata. Niin ei maa joudu perikatoon nälänhädän aikana.\""
+        },
+        {
+          "c": 41,
+          "v": 37,
+          "text": "Tämä puhe miellytti faraota ja kaikkia hänen palvelijoitansa."
+        },
+        {
+          "c": 41,
+          "v": 38,
+          "text": "Ja farao sanoi palvelijoilleen: \"Voisimmeko löytää ketään, jossa on Jumalan henki niinkuin tässä?\""
+        },
+        {
+          "c": 41,
+          "v": 39,
+          "text": "Ja farao sanoi Joosefille: \"Koska Jumala on sinulle ilmoittanut kaiken tämän, ei ole ketään niin ymmärtäväistä ja taitavaa, kuin sinä olet."
+        },
+        {
+          "c": 41,
+          "v": 40,
+          "text": "Hoida sinä minun taloani, ja sinun käskyäsi totelkoon kaikki minun kansani; ainoastaan valtaistuimen puolesta minä olen sinua korkeampi.\""
+        },
+        {
+          "c": 41,
+          "v": 41,
+          "text": "Ja farao sanoi Joosefille: \"Katso, minä asetan sinut koko Egyptin maan hallitusmieheksi\"."
+        },
+        {
+          "c": 41,
+          "v": 42,
+          "text": "Ja farao otti sinettisormuksensa kädestään ja pani sen Joosefin käteen ja puetti hänen ylleen hienot pellavavaatteet ja ripusti kultakäädyt hänen kaulaansa."
+        },
+        {
+          "c": 41,
+          "v": 43,
+          "text": "Ja hän antoi hänen ajaa omissa, lähinnä parhaissa vaunuissaan, ja hänen edellään huudettiin: abrek! Niin asetettiin hänet koko Egyptin maan hallitusmieheksi."
+        },
+        {
+          "c": 41,
+          "v": 44,
+          "text": "Ja farao sanoi Joosefille: \"Minä olen farao, mutta sinun tahtomattasi älköön kukaan nostako kättä tai jalkaa koko Egyptin maassa\"."
+        },
+        {
+          "c": 41,
+          "v": 45,
+          "text": "Ja farao nimitti Joosefin Saafenat-Paneahiksi ja antoi hänelle puolisoksi Aasenatin, Oonin papin Poti-Feran tyttären. Niin Joosef lähti tarkastamaan Egyptin maata."
+        },
+        {
+          "c": 41,
+          "v": 46,
+          "text": "Joosef oli kolmenkymmenen vuoden vanha, kun hän tuli faraon, Egyptin kuninkaan, palvelijaksi. Ja Joosef lähti faraon luota ja kulki läpi koko Egyptin maan."
+        },
+        {
+          "c": 41,
+          "v": 47,
+          "text": "Ja seitsemänä viljavuotena maa kasvoi ylen runsaasti."
+        },
+        {
+          "c": 41,
+          "v": 48,
+          "text": "Ja näinä seitsemänä hyvänä vuotena, jotka tulivat Egyptin maahan, hän kokosi kaikkea eloa ja talletti sen kaupunkeihin. Hän talletti kuhunkin kaupunkiin sen elon, joka tuotiin ympäristön vainioilta."
+        },
+        {
+          "c": 41,
+          "v": 49,
+          "text": "Niin Joosef kasasi viljaa niinkuin meren hiekkaa, ylen suuret määrät, siihen asti että lakattiin sitä mittaamasta, sillä se ei ollut enää mitattavissa."
+        },
+        {
+          "c": 41,
+          "v": 50,
+          "text": "Joosefille syntyi, ennenkuin nälkävuosi tuli, kaksi poikaa, jotka Aasenat, Oonin papin Poti-Feran tytär, synnytti hänelle."
+        },
+        {
+          "c": 41,
+          "v": 51,
+          "text": "Esikoiselle Joosef antoi nimen Manasse, \"sillä\", sanoi hän, \"Jumala on saattanut minut unhottamaan kaikki vaivani ja koko isäni kodin\"."
+        },
+        {
+          "c": 41,
+          "v": 52,
+          "text": "Toiselle hän antoi nimen Efraim, \"sillä\", sanoi hän, \"Jumala on tehnyt minut hedelmälliseksi kärsimysteni maassa\"."
+        },
+        {
+          "c": 41,
+          "v": 53,
+          "text": "Ne seitsemän viljavuotta, jotka tulivat Egyptin maahan, kuluivat loppuun."
+        },
+        {
+          "c": 41,
+          "v": 54,
+          "text": "Senjälkeen alkoi seitsemän nälkävuotta, niinkuin Joosef oli sanonut, ja tuli nälänhätä kaikkiin maihin, mutta Egyptin maassa oli leipäviljaa kaikkialla."
+        },
+        {
+          "c": 41,
+          "v": 55,
+          "text": "Mutta koko Egyptin maa näki nälkää, ja kansa huusi faraolta leipää. Silloin farao sanoi kaikille egyptiläisille: \"Menkää Joosefin luo ja tehkää, mitä hän käskee teidän tehdä\"."
+        },
+        {
+          "c": 41,
+          "v": 56,
+          "text": "Kun nälkä ahdisti koko maata, avasi Joosef kaikki varastot ja myi viljaa egyptiläisille. Mutta nälänhätä tuli yhä kovemmaksi Egyptin maassa."
+        },
+        {
+          "c": 41,
+          "v": 57,
+          "text": "Ja kaikista maista tultiin Egyptiin Joosefin luo ostamaan viljaa, sillä kaikissa maissa oli kova nälänhätä."
+        }
+      ]
+    },
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 42",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 42,
+          "v": 1,
+          "text": "Mutta kun Jaakob sai tietää, että Egyptissä oli viljaa, sanoi hän pojillensa: \"Mitä epäröitte?\""
+        },
+        {
+          "c": 42,
+          "v": 2,
+          "text": "Ja hän sanoi: \"Katso, minä olen kuullut, että Egyptissä on viljaa. Menkää sinne ja ostakaa meille sieltä viljaa, että pysyisimme hengissä emmekä kuolisi.\""
+        },
+        {
+          "c": 42,
+          "v": 3,
+          "text": "Niin kymmenen Joosefin veljeä lähti ostamaan viljaa Egyptistä."
+        },
+        {
+          "c": 42,
+          "v": 4,
+          "text": "Mutta Benjaminia, Joosefin veljeä, Jaakob ei lähettänyt hänen veljiensä mukana, sillä hän pelkäsi, että häntä kohtaisi jokin onnettomuus."
+        },
+        {
+          "c": 42,
+          "v": 5,
+          "text": "Niin Israelin pojat tulivat muiden tulijain mukana ostamaan viljaa, sillä Kanaanin maassa oli nälänhätä."
+        },
+        {
+          "c": 42,
+          "v": 6,
+          "text": "Mutta Joosef oli vallanpitäjänä maassa; hän myi viljaa kaikelle maan kansalle. Niin Joosefin veljet tulivat ja kumartuivat hänen edessään kasvoilleen maahan."
+        },
+        {
+          "c": 42,
+          "v": 7,
+          "text": "Ja Joosef näki veljensä, ja hän tunsi heidät, mutta tekeytyi heille vieraaksi, puhutteli heitä ankarasti ja kysyi heiltä: \"Mistä te tulette?\" He vastasivat: \"Kanaanin maasta tulemme, ostamaan elintarpeita\"."
+        },
+        {
+          "c": 42,
+          "v": 8,
+          "text": "Ja Joosef tunsi veljensä, mutta he eivät tunteneet häntä."
+        },
+        {
+          "c": 42,
+          "v": 9,
+          "text": "Silloin Joosef muisti unet, jotka hän oli nähnyt heistä, ja sanoi heille: \"Te olette vakoojia; olette tulleet katsomaan, mistä maa olisi avoin\"."
+        },
+        {
+          "c": 42,
+          "v": 10,
+          "text": "He vastasivat hänelle: \"Ei, herra; palvelijasi ovat tulleet ostamaan elintarpeita."
+        },
+        {
+          "c": 42,
+          "v": 11,
+          "text": "Me olemme kaikki saman miehen poikia, olemme rehellisiä miehiä; palvelijasi eivät ole vakoojia.\""
+        },
+        {
+          "c": 42,
+          "v": 12,
+          "text": "Mutta hän sanoi heille: \"Ei ole niin, vaan te olette tulleet katsomaan, mistä maa olisi avoin\"."
+        },
+        {
+          "c": 42,
+          "v": 13,
+          "text": "He vastasivat: \"Meitä, sinun palvelijoitasi, on kaksitoista veljestä, saman miehen poikia Kanaanin maasta; nuorin on nyt kotona isämme luona, ja yhtä ei enää ole\"."
+        },
+        {
+          "c": 42,
+          "v": 14,
+          "text": "Joosef sanoi heille: \"Niin on, kuin olen teille puhunut: te olette vakoojia."
+        },
+        {
+          "c": 42,
+          "v": 15,
+          "text": "Näin te tulette koeteltaviksi: niin totta kuin farao elää, te ette pääse täältä lähtemään, ellei nuorin veljenne tule tänne."
+        },
+        {
+          "c": 42,
+          "v": 16,
+          "text": "Lähettäkää yksi joukostanne noutamaan veljenne tänne, mutta teidän muiden on jääminen tänne vangeiksi, että koeteltaisiin, oletteko puhuneet totta; muuten, niin totta kuin farao elää, te olette vakoojia.\""
+        },
+        {
+          "c": 42,
+          "v": 17,
+          "text": "Ja hän panetti heidät vankeuteen kolmeksi päiväksi."
+        },
+        {
+          "c": 42,
+          "v": 18,
+          "text": "Mutta kolmantena päivänä Joosef sanoi heille: \"Jos tahdotte elää, niin tehkää näin, sillä minä olen Jumalaa pelkääväinen:"
+        },
+        {
+          "c": 42,
+          "v": 19,
+          "text": "jos olette rehellisiä miehiä, niin jääköön yksi teistä, veljeksistä, vangiksi vankilaan, jossa teitä säilytettiin, mutta te muut menkää viemään kotiin viljaa perheittenne nälänhätään."
+        },
+        {
+          "c": 42,
+          "v": 20,
+          "text": "Ja tuokaa nuorin veljenne minun luokseni. Jos teidän puheenne siten todeksi vahvistuu, niin vältätte kuoleman.\" Ja heidän täytyi tehdä niin."
+        },
+        {
+          "c": 42,
+          "v": 21,
+          "text": "Mutta he sanoivat toinen toisellensa: \"Totisesti, me olemme syylliset sen tähden, mitä teimme veljellemme; sillä me näimme hänen sielunsa tuskan, kun hän anoi meiltä armoa, emmekä kuulleet häntä. Sentähden on meille tullut tämä tuska.\""
+        },
+        {
+          "c": 42,
+          "v": 22,
+          "text": "Ruuben vastasi heille sanoen: \"Enkö minä sanonut teille: 'Älkää tehkö pahoin nuorukaista vastaan!' Mutta te ette kuulleet minua; katsokaa, nyt kostetaan hänen verensä.\""
+        },
+        {
+          "c": 42,
+          "v": 23,
+          "text": "Mutta he eivät tienneet, että Joosef ymmärsi heitä, sillä hän puhui heille tulkin kautta."
+        },
+        {
+          "c": 42,
+          "v": 24,
+          "text": "Ja hän kääntyi pois heistä ja itki. Sitten hän kääntyi taas heihin päin ja puhui heidän kanssaan. Ja hän otti heidän joukostaan Simeonin ja vangitutti hänet heidän nähtensä."
+        },
+        {
+          "c": 42,
+          "v": 25,
+          "text": "Ja Joosef käski täyttää heidän säkkinsä viljalla ja panna jokaisen rahat takaisin hänen säkkiinsä sekä antaa heille evästä matkalle. Ja heille tehtiin niin."
+        },
+        {
+          "c": 42,
+          "v": 26,
+          "text": "Ja he sälyttivät viljansa aasien selkään ja lähtivät sieltä."
+        },
+        {
+          "c": 42,
+          "v": 27,
+          "text": "Kun sitten eräs heistä yöpaikassa avasi säkkinsä syöttääkseen aasiansa, huomasi hän rahansa säkin suussa."
+        },
+        {
+          "c": 42,
+          "v": 28,
+          "text": "Hän sanoi veljilleen: \"Minulle on annettu rahani takaisin; katso, se on minun säkissäni\". Silloin heidän sydämensä vavahti, ja he katsoivat säikähtyneinä toisiinsa sanoen: \"Mitä Jumala on meille tehnyt?\""
+        },
+        {
+          "c": 42,
+          "v": 29,
+          "text": "Tultuansa isänsä Jaakobin luo Kanaanin maahan he ilmoittivat hänelle kaikki, mitä heille oli tapahtunut, ja sanoivat:"
+        },
+        {
+          "c": 42,
+          "v": 30,
+          "text": "\"Mies, joka on sen maan valtiaana, puhutteli meitä ankarasti ja kohteli meitä, niinkuin olisimme olleet maata vakoilemassa."
+        },
+        {
+          "c": 42,
+          "v": 31,
+          "text": "Mutta me sanoimme hänelle: 'Olemme rehellisiä miehiä emmekä mitään vakoojia;"
+        },
+        {
+          "c": 42,
+          "v": 32,
+          "text": "meitä on kaksitoista veljestä, saman isän poikia; yhtä ei enää ole, ja nuorin on nyt kotona isämme luona Kanaanin maassa'."
+        },
+        {
+          "c": 42,
+          "v": 33,
+          "text": "Mutta mies, sen maan valtias, sanoi meille: 'Siitä minä saan tietää, oletteko rehellisiä miehiä: jättäkää yksi veljistänne minun luokseni; ottakaa sitten viljaa perheittenne nälänhätään."
+        },
+        {
+          "c": 42,
+          "v": 34,
+          "text": "Ja menkää ja tuokaa nuorin veljenne luokseni, saadakseni tietää, ettette ole vakoojia, vaan rehellisiä miehiä. Sitten minä annan teille veljenne takaisin, ja te saatte vapaasti liikkua maassa'.\""
+        },
+        {
+          "c": 42,
+          "v": 35,
+          "text": "Kun he sitten tyhjensivät säkkinsä, niin katso, kunkin rahakukkaro oli hänen säkissään; ja nähdessään rahakukkaronsa he sekä heidän isänsä peljästyivät."
+        },
+        {
+          "c": 42,
+          "v": 36,
+          "text": "Ja heidän isänsä Jaakob sanoi heille: \"Te teette minut lapsettomaksi; Joosefia ei enää ole, Simeonia ei enää ole, ja Benjamininkin te tahdotte viedä minulta; kaikki tämä kohtaa minua\"."
+        },
+        {
+          "c": 42,
+          "v": 37,
+          "text": "Ruuben vastasi isälleen sanoen: \"Saat surmata minun molemmat poikani, jos en tuo häntä sinulle takaisin; anna hänet minun huostaani, niin minä tuon hänet sinulle takaisin\"."
+        },
+        {
+          "c": 42,
+          "v": 38,
+          "text": "Mutta hän sanoi: \"Ei minun poikani saa lähteä teidän kanssanne, sillä hänen veljensä on kuollut, ja hän on yksin jäljellä; jos onnettomuus kohtaa häntä matkalla, jolle aiotte lähteä, niin te saatatte minun harmaat hapseni vaipumaan murheella tuonelaan\"."
+        }
+      ]
+    },
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 43",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 43,
+          "v": 1,
+          "text": "Mutta nälänhätä oli maassa kova."
+        },
+        {
+          "c": 43,
+          "v": 2,
+          "text": "Ja kun he olivat syöneet loppuun sen viljan, jonka olivat tuoneet Egyptistä, sanoi heidän isänsä heille: \"Menkää jälleen ostamaan meille vähän elintarpeita\"."
+        },
+        {
+          "c": 43,
+          "v": 3,
+          "text": "Juuda vastasi hänelle sanoen: \"Se mies teroitti meille teroittamalla: 'Ette saa tulla minun kasvojeni eteen, ellei veljenne ole teidän kanssanne'."
+        },
+        {
+          "c": 43,
+          "v": 4,
+          "text": "Jos annat veljemme seurata meidän mukanamme, niin me lähdemme ostamaan sinulle elintarpeita."
+        },
+        {
+          "c": 43,
+          "v": 5,
+          "text": "Mutta jos et anna, niin emme lähde; sillä se mies sanoi meille: 'Ette saa tulla minun kasvojeni eteen, ellei veljenne ole teidän kanssanne'.\""
+        },
+        {
+          "c": 43,
+          "v": 6,
+          "text": "Israel sanoi: \"Minkätähden teitte niin pahasti minua kohtaan, että ilmaisitte tuolle miehelle teillä olevan vielä veljen?\""
+        },
+        {
+          "c": 43,
+          "v": 7,
+          "text": "He vastasivat: \"Mies kyseli tuiki tarkasti meitä ja meidän sukuamme, sanoen: 'Elääkö isänne vielä? Onko teillä vielä veljeä?' Silloin me ilmoitimme hänelle, niinkuin asia on. Saatoimmeko tietää, että hän sanoisi: 'Tuokaa tänne veljenne'?\""
+        },
+        {
+          "c": 43,
+          "v": 8,
+          "text": "Ja Juuda sanoi isällensä Israelille: \"Anna nuorukaisen seurata minun mukanani, niin me nousemme ja lähdemme matkalle, että jäisimme eloon, sekä me että sinä ja vaimomme ja lapsemme, emmekä kuolisi."
+        },
+        {
+          "c": 43,
+          "v": 9,
+          "text": "Minä vastaan hänestä; minun kädestäni saat vaatia hänet. Jos en tuo häntä takaisin sinun luoksesi ja aseta häntä eteesi, niin minä olen syyllinen sinun edessäsi kaiken elinaikani."
+        },
+        {
+          "c": 43,
+          "v": 10,
+          "text": "Totisesti, jos emme olisi näin vitkastelleet, niin olisimme jo kaksikin kertaa voineet olla sieltä kotona.\""
+        },
+        {
+          "c": 43,
+          "v": 11,
+          "text": "Silloin heidän isänsä Israel sanoi heille: \"Jos niin on, tehkää ainakin tämä: ottakaa säkkeihinne maan parhaimpia tuotteita ja viekää ne sille miehelle lahjaksi: vähän balsamia ja vähän hunajaa, kumihartsia ja hajupihkaa, pähkinöitä ja manteleita."
+        },
+        {
+          "c": 43,
+          "v": 12,
+          "text": "Ja ottakaa mukaanne kaksinkertainen raha, niin että viette takaisin sen rahan, joka palautettiin säkkienne suussa. Ehkä se oli erehdys."
+        },
+        {
+          "c": 43,
+          "v": 13,
+          "text": "Ottakaa sitten mukaanne myöskin veljenne ja nouskaa ja menkää jälleen sen miehen luo."
+        },
+        {
+          "c": 43,
+          "v": 14,
+          "text": "Jumala, Kaikkivaltias, suokoon, että se mies tekisi teille laupeuden ja antaisi toisen veljenne sekä Benjaminin palata kotiin teidän kanssanne. Mutta jos tulen lapsettomaksi, niin tulen lapsettomaksi.\""
+        },
+        {
+          "c": 43,
+          "v": 15,
+          "text": "Niin miehet ottivat mukaansa lahjan ja kaksinkertaisen rahan sekä myöskin Benjaminin ja nousivat ja menivät Egyptiin; ja he astuivat Joosefin eteen."
+        },
+        {
+          "c": 43,
+          "v": 16,
+          "text": "Kun Joosef näki Benjaminin heidän seurassaan, sanoi hän huoneenhaltijalleen: \"Vie nämä miehet sisään; teurasta teuras ja valmista se, sillä miehet saavat syödä päivällistä minun kanssani\"."
+        },
+        {
+          "c": 43,
+          "v": 17,
+          "text": "Ja mies teki, niinkuin Joosef oli käskenyt, ja vei miehet Joosefin taloon."
+        },
+        {
+          "c": 43,
+          "v": 18,
+          "text": "Mutta miehet pelkäsivät, kun heitä vietiin Joosefin taloon, arvellen: \"Sen rahan tähden, joka viime kerralla tuli takaisin meidän säkeissämme, ne nyt vievät meitä tänne hyökätäkseen ja karatakseen meidän kimppuumme, ottaakseen meidät orjiksi ja anastaakseen aasimme\"."
+        },
+        {
+          "c": 43,
+          "v": 19,
+          "text": "Niin he menivät Joosefin huoneenhaltijan luo ja puhuttelivat häntä talon ovella"
+        },
+        {
+          "c": 43,
+          "v": 20,
+          "text": "ja sanoivat: \"Oi kuule, herra, me olemme kerran ennen käyneet täällä ostamassa elintarpeita,"
+        },
+        {
+          "c": 43,
+          "v": 21,
+          "text": "ja kun me tulimme yöpaikkaan ja avasimme säkkimme, niin katso, jokaisen raha oli hänen säkkinsä suussa täysipainoisena; olemme nyt tuoneet ne mukanamme takaisin."
+        },
+        {
+          "c": 43,
+          "v": 22,
+          "text": "Ja olemme tuoneet mukanamme toisenkin rahan ostaaksemme viljaa elatukseksemme. Emme tiedä, kuka on pannut meidän rahamme säkkeihimme.\""
+        },
+        {
+          "c": 43,
+          "v": 23,
+          "text": "Hän vastasi: \"Olkaa rauhassa, älkää peljätkö. Teidän Jumalanne ja teidän isänne Jumala on antanut teidän löytää aarteen säkeistänne. Teidän rahanne minä olen saanut.\" Ja hän toi heidän luokseen Simeonin."
+        },
+        {
+          "c": 43,
+          "v": 24,
+          "text": "Ja hän vei miehet Joosefin taloon ja antoi heille vettä jalkain pesemiseksi ja heidän aaseilleen rehua."
+        },
+        {
+          "c": 43,
+          "v": 25,
+          "text": "He laittoivat lahjansa järjestykseen siksi, kunnes Joosef tulisi päivälliselle; sillä he olivat kuulleet, että saisivat aterioida siellä."
+        },
+        {
+          "c": 43,
+          "v": 26,
+          "text": "Kun Joosef oli tullut kotiin, veivät he hänelle huoneeseen lahjat, jotka heillä oli mukanaan, ja kumartuivat maahan hänen edessänsä."
+        },
+        {
+          "c": 43,
+          "v": 27,
+          "text": "Hän tervehti heitä ja kysyi: \"Kuinka voi teidän vanha isänne, josta puhuitte? Vieläkö hän elää?\""
+        },
+        {
+          "c": 43,
+          "v": 28,
+          "text": "He vastasivat: \"Palvelijasi, meidän isämme, voi hyvin; hän elää vielä\". Ja he kumartuivat ja heittäytyivät maahan."
+        },
+        {
+          "c": 43,
+          "v": 29,
+          "text": "Ja hän nosti silmänsä ja näki veljensä Benjaminin, äitinsä pojan, ja kysyi: \"Onko tämä teidän nuorin veljenne, josta puhuitte?\" Sitten hän sanoi: \"Jumala olkoon sinulle, poikani, armollinen\"."
+        },
+        {
+          "c": 43,
+          "v": 30,
+          "text": "Mutta silloin Joosef keskeytti äkkiä puheensa, sillä nähdessään veljensä hän tuli sydämessään liikutetuksi ja etsi tilaisuutta itkeäkseen; niin hän meni sisähuoneeseen ja itki siellä."
+        },
+        {
+          "c": 43,
+          "v": 31,
+          "text": "Senjälkeen hän pestyään kasvonsa tuli ulos, hillitsi itsensä ja käski: \"Tarjotkaa ruokaa\"."
+        },
+        {
+          "c": 43,
+          "v": 32,
+          "text": "Ja tarjottiin erikseen hänelle ja erikseen heille ja erikseen egyptiläisille, jotka aterioivat hänen kanssaan; egyptiläiset näet eivät saata syödä yhdessä hebrealaisten kanssa, sillä se on egyptiläisille kauhistus."
+        },
+        {
+          "c": 43,
+          "v": 33,
+          "text": "He istuivat vastapäätä häntä iän mukaan, esikoinen ensimmäisenä ja nuorin viimeisenä; ja ihmetellen miehet katselivat toisiaan."
+        },
+        {
+          "c": 43,
+          "v": 34,
+          "text": "Ja hän antoi kantaa omasta pöydästään ruokia heille, ja Benjaminin annos oli viisi kertaa suurempi kuin kaikkien muiden. Ja he joivat hänen kanssaan ja juopuivat."
+        }
+      ]
+    },
+    {
+      "book": "GEN",
+      "label": "1. Mooseksen kirja 45:1–16",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 45,
+          "v": 1,
+          "text": "Silloin Joosef ei voinut kauemmin hillitä itseään kaikkien niiden nähden, jotka seisoivat hänen ympärillään. Hän huusi: \"Antakaa kaikkien mennä pois minun luotani!\" Niin ei ollut ketään saapuvilla, kun Joosef ilmaisi itsensä veljilleen."
+        },
+        {
+          "c": 45,
+          "v": 2,
+          "text": "Ja hän purskahti ääneensä itkemään, niin että egyptiläiset ja faraon hoviväki sen kuulivat."
+        },
+        {
+          "c": 45,
+          "v": 3,
+          "text": "Ja Joosef sanoi veljilleen: \"Minä olen Joosef. Vieläkö minun isäni elää?\" Mutta hänen veljensä eivät voineet vastata hänelle, niin hämmästyksissään he olivat hänen edessään."
+        },
+        {
+          "c": 45,
+          "v": 4,
+          "text": "Mutta Joosef sanoi veljilleen: \"Tulkaa tänne luokseni\". Ja he tulivat. Niin hän sanoi: \"Minä olen Joosef, teidän veljenne, jonka myitte Egyptiin."
+        },
+        {
+          "c": 45,
+          "v": 5,
+          "text": "Mutta älkää nyt olko murheissanne älkääkä pahoitelko sitä, että olette myyneet minut tänne, sillä Jumala on minut lähettänyt teidän edellänne pitääkseen teidät hengissä."
+        },
+        {
+          "c": 45,
+          "v": 6,
+          "text": "Kaksi vuotta on nyt nälänhätä ollut maassa, ja vielä on jäljellä viisi vuotta, joina ei kynnetä eikä eloa korjata."
+        },
+        {
+          "c": 45,
+          "v": 7,
+          "text": "Niin Jumala lähetti minut teidän edellänne säilyttääkseen teille jälkeläisiä maan päällä ja pitääkseen teidät hengissä, pelastukseksi monille."
+        },
+        {
+          "c": 45,
+          "v": 8,
+          "text": "Ette siis te ole lähettäneet minua tänne, vaan Jumala; hän asetti minut faraon neuvonantajaksi ja koko hänen hovinsa herraksi ja koko Egyptin maan valtiaaksi."
+        },
+        {
+          "c": 45,
+          "v": 9,
+          "text": "Menkää, rientäkää minun isäni tykö ja sanokaa hänelle: 'Näin sanoo poikasi Joosef: Jumala on asettanut minut koko Egyptin herraksi, tule luokseni, älä viivyttele!"
+        },
+        {
+          "c": 45,
+          "v": 10,
+          "text": "Sinä saat asettua Goosenin maakuntaan ja olla minun läheisyydessäni, sinä ja sinun lapsesi ja lastesi lapset, pikkukarjasi ja raavaskarjasi, kaikki, mitä sinulla on."
+        },
+        {
+          "c": 45,
+          "v": 11,
+          "text": "Minä elätän sinua siellä-vielä on näet viisi nälkävuotta-niin ettet sinä eikä sinun perheesi eikä kukaan omaisistasi ole sortuva puutteeseen.'"
+        },
+        {
+          "c": 45,
+          "v": 12,
+          "text": "Te näette omin silmin, ja myöskin veljeni Benjamin näkee, että minä itse teille puhun."
+        },
+        {
+          "c": 45,
+          "v": 13,
+          "text": "Kertokaa siis isällenne kaikesta siitä kunniasta, joka on tullut minun osakseni Egyptissä, ja kaikesta, mitä olette nähneet, ja rientäkää ja tuokaa isäni tänne.\""
+        },
+        {
+          "c": 45,
+          "v": 14,
+          "text": "Ja hän lankesi veljensä Benjaminin kaulaan ja itki, ja myöskin Benjamin itki hänen kaulassaan."
+        },
+        {
+          "c": 45,
+          "v": 15,
+          "text": "Ja hän suuteli kaikkia veljiään ja itki heidän rinnoillaan. Senjälkeen hänen veljensä puhelivat hänen kanssaan."
+        },
+        {
+          "c": 45,
+          "v": 16,
+          "text": "Kun sanoma siitä, että Joosefin veljet olivat saapuneet, kuului faraon hoviin, oli se faraon ja kaikkien hänen palvelijainsa mieleen."
+        }
+      ]
+    }
+  ]
+}

@@ -49,6 +49,11 @@ const strings = {
     nextDay: 'Next day',
     readingPending: 'The reading for this day is being prepared.',
     pagePending: 'This page is being prepared.',
+    bibleText: 'Bible text',
+    source_web: 'World English Bible (public domain)',
+    source_pr1933: 'Pyhä Raamattu 1933/1938 (public domain)',
+    source_biblia1776: 'Biblia 1776 (public domain)',
+    missingPart: 'Part of this reading is not yet available in this translation: {refs}.',
 
     notFoundTitle: 'Page not found',
     notFoundText: 'The page you were looking for does not exist.',
@@ -98,6 +103,11 @@ const strings = {
     nextDay: 'Seuraava päivä',
     readingPending: 'Tämän päivän lukukappaletta valmistellaan.',
     pagePending: 'Tätä sivua valmistellaan.',
+    bibleText: 'Raamatunteksti',
+    source_web: 'World English Bible (tekijänoikeusvapaa)',
+    source_pr1933: 'Pyhä Raamattu 1933/1938 (tekijänoikeusvapaa)',
+    source_biblia1776: 'Biblia 1776 (tekijänoikeusvapaa)',
+    missingPart: 'Osa tästä lukukappaleesta ei ole vielä saatavilla tässä käännöksessä: {refs}.',
 
     notFoundTitle: 'Sivua ei löytynyt',
     notFoundText: 'Etsimääsi sivua ei ole olemassa.',

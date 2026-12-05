@@ -1,0 +1,63 @@
+{
+  "lang": "en",
+  "reference": "Daniel 2:31–36; 2:44–45",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "DAN",
+      "label": "Daniel 2:31–36",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 31,
+          "text": "“You, O king, saw, and behold, a great image. This image, which was mighty, and whose brightness was excellent, stood before you; and its appearance was terrifying."
+        },
+        {
+          "c": 2,
+          "v": 32,
+          "text": "As for this image, its head was of fine gold, its chest and its arms of silver, its belly and its thighs of bronze,"
+        },
+        {
+          "c": 2,
+          "v": 33,
+          "text": "its legs of iron, its feet part of iron and part of clay."
+        },
+        {
+          "c": 2,
+          "v": 34,
+          "text": "You saw until a stone was cut out without hands, which struck the image on its feet that were of iron and clay, and broke them in pieces."
+        },
+        {
+          "c": 2,
+          "v": 35,
+          "text": "Then the iron, the clay, the bronze, the silver, and the gold were broken in pieces together, and became like the chaff of the summer threshing floors. The wind carried them away, so that no place was found for them. The stone that struck the image became a great mountain and filled the whole earth."
+        },
+        {
+          "c": 2,
+          "v": 36,
+          "text": "“This is the dream; and we will tell its interpretation before the king."
+        }
+      ]
+    },
+    {
+      "book": "DAN",
+      "label": "Daniel 2:44–45",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 44,
+          "text": "“In the days of those kings the God of heaven will set up a kingdom which will never be destroyed, nor will its sovereignty be left to another people; but it will break in pieces and consume all these kingdoms, and it will stand forever."
+        },
+        {
+          "c": 2,
+          "v": 45,
+          "text": "Because you saw that a stone was cut out of the mountain without hands, and that it broke in pieces the iron, the bronze, the clay, the silver, and the gold, the great God has made known to the king what will happen hereafter. The dream is certain, and its interpretation sure.”"
+        }
+      ]
+    }
+  ]
+}

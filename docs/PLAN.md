@@ -19,6 +19,20 @@ Status: **planning** — open questions are listed in section 12.
 - Address: **https://santerijps.github.io/tree-of-jesse/** (Astro `base: '/tree-of-jesse/'`).
 - Extras (progress tracking, printable ornaments, children's version): **later**.
 - Missing symbols: **C7 = palace**, **C9 = three gifts**.
+- Package manager and script runner: **Bun**; Astro and Playwright run on Node.
+
+### Bible text sources (milestone 2)
+- English: **World English Bible Updated** (eBible.org `engwebu`, public domain, uses "the LORD").
+  Daniel 3:1–88 comes from its Greek Daniel, which has Septuagint numbering.
+- Finnish: **Pyhä Raamattu 1933/38** and **Biblia 1776** from getBible.net (`pyharaamattu1933`,
+  `finnish1776`), both listed as public domain by CrossWire. The 1933/38 file also contains
+  deuterocanonical books of unknown origin; they are **not** used.
+- Lookup uses English (NRSVA) numbering; Finnish pages show the original Finnish numbering.
+- **Known gaps in Finnish** (shown on the page as "not yet available"): Baruch 3:36–38 (Day 34)
+  and Tobit 12:15 (Day 26). Both the getBible file and CrossWire's FinBiblia module have these
+  defects, and their original source (finbible.fi) is gone. The verses can be typed into
+  `scripts/manual-verses.json` from a printed or scanned Biblia 1776.
+  Biblia 1776's Tobit follows a different textual tradition, so its verse numbers differ slightly.
 
 ---
 

@@ -1,0 +1,41 @@
+{
+  "lang": "en",
+  "reference": "Luke 2:16–20",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luke 2:16–20",
+      "source": "web",
+      "verses": [
+        {
+          "c": 2,
+          "v": 16,
+          "text": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough."
+        },
+        {
+          "c": 2,
+          "v": 17,
+          "text": "When they saw it, they publicized widely the saying which was spoken to them about this child."
+        },
+        {
+          "c": 2,
+          "v": 18,
+          "text": "All who heard it wondered at the things which were spoken to them by the shepherds."
+        },
+        {
+          "c": 2,
+          "v": 19,
+          "text": "But Mary kept all these sayings, pondering them in her heart."
+        },
+        {
+          "c": 2,
+          "v": 20,
+          "text": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them."
+        }
+      ]
+    }
+  ]
+}

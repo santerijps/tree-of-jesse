@@ -5,6 +5,7 @@ import { allSeasonDays } from '../lib/season';
 import { dayDate, dayLabel } from '../lib/days';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { rawStrings, useStrings } from '../i18n/ui';
+import { findDay } from '../data/days';
 
 interface Props {
   lang: Lang;
@@ -17,7 +18,12 @@ const s = rawStrings(lang);
 const days = Object.fromEntries(
   allSeasonDays().map((d) => [
     `${d.kind}-${d.n}`,
-    { label: dayLabel(lang, d), date: dayDate(lang, d), href: pathFor(lang, dayRoute(d)) },
+    {
+      label: dayLabel(lang, d),
+      date: dayDate(lang, d),
+      title: findDay(d.kind, d.n).title[lang],
+      href: pathFor(lang, dayRoute(d)),
+    },
   ]),
 );
 const homeData = {
@@ -52,6 +58,7 @@ const homeData = {
           <Ornament name="flower" size={28} class="today-flower" />
           <p class="eyebrow" data-slot="date"></p>
           <h1 id="today-heading" data-slot="label"></h1>
+          <p class="today-title" data-slot="title"></p>
           <p class="cta-row">
             <a class="button cta" data-slot="link">
               {t('readToday')} <span aria-hidden="true">→</span>
@@ -97,7 +104,7 @@ const homeData = {
 
   type HomeData = {
     lang: string;
-    days: Record<string, { label: string; date: string; href: string }>;
+    days: Record<string, { label: string; date: string; title: string; href: string }>;
     strings: Record<string, string>;
   };
 
@@ -119,6 +126,7 @@ const homeData = {
       const info = data.days[`${today.kind}-${today.n}`];
       slot('date')!.textContent = info.date;
       slot('label')!.textContent = info.label;
+      slot('title')!.textContent = info.title;
       slot<HTMLAnchorElement>('link')!.href = info.href;
       const until = daysUntilNativity(now);
       if (today.kind === 'fast') {
@@ -164,6 +172,10 @@ const homeData = {
   }
   .lead {
     font-size: 1.15em;
+  }
+  .today-title {
+    font-size: 1.4em;
+    font-style: italic;
   }
   .cta-row {
     display: flex;

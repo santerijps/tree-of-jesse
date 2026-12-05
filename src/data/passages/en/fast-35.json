@@ -1,0 +1,36 @@
+{
+  "lang": "en",
+  "reference": "Micah 5:2–5",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "MIC",
+      "label": "Micah 5:2–5",
+      "source": "web",
+      "verses": [
+        {
+          "c": 5,
+          "v": 2,
+          "text": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times."
+        },
+        {
+          "c": 5,
+          "v": 3,
+          "text": "Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel."
+        },
+        {
+          "c": 5,
+          "v": 4,
+          "text": "He shall stand, and shall shepherd in the strength of the LORD, in the majesty of the name of the LORD his God. They will live, for then he will be great to the ends of the earth."
+        },
+        {
+          "c": 5,
+          "v": 5,
+          "text": "He will be our peace when Assyria invades our land and when he marches through our fortresses, then we will raise against him seven shepherds, and eight leaders of men."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_about": "Verses typed in by hand where the digital sources are defective. Key: 'BOOK chapter:verse' in the source's own numbering. An empty string means 'not yet entered': the verse is then shown as missing on the site. Transcribe from a printed or scanned Biblia 1776 (e.g. the National Library of Finland's digitised copy), keep the original spelling, then run `bun run passages <sources-dir>`.",
+  "biblia1776": {
+    "BAR 3:36": "",
+    "BAR 3:37": "",
+    "BAR 3:38": "",
+    "TOB 12:15": ""
+  }
+}

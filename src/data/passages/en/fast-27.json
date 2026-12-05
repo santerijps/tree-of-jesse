@@ -1,0 +1,100 @@
+{
+  "lang": "en",
+  "reference": "Isaiah 7:10–16; 8:1–4; 8:8–10",
+  "sources": [
+    "web"
+  ],
+  "sections": [
+    {
+      "book": "ISA",
+      "label": "Isaiah 7:10–16",
+      "source": "web",
+      "verses": [
+        {
+          "c": 7,
+          "v": 10,
+          "text": "The LORD spoke again to Ahaz, saying,"
+        },
+        {
+          "c": 7,
+          "v": 11,
+          "text": "“Ask a sign of the LORD your God; ask it either in the depth, or in the height above.”"
+        },
+        {
+          "c": 7,
+          "v": 12,
+          "text": "But Ahaz said, “I won’t ask. I won’t tempt the LORD.”"
+        },
+        {
+          "c": 7,
+          "v": 13,
+          "text": "He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?"
+        },
+        {
+          "c": 7,
+          "v": 14,
+          "text": "Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel."
+        },
+        {
+          "c": 7,
+          "v": 15,
+          "text": "He shall eat butter and honey when he knows to refuse the evil and choose the good."
+        },
+        {
+          "c": 7,
+          "v": 16,
+          "text": "For before the child knows to refuse the evil and choose the good, the land whose two kings you abhor shall be forsaken."
+        }
+      ]
+    },
+    {
+      "book": "ISA",
+      "label": "Isaiah 8:1–4",
+      "source": "web",
+      "verses": [
+        {
+          "c": 8,
+          "v": 1,
+          "text": "The LORD said to me, “Take a large tablet, and write on it with a man’s pen, ‘For Maher Shalal Hash Baz’;"
+        },
+        {
+          "c": 8,
+          "v": 2,
+          "text": "and I will take for myself faithful witnesses to testify: Uriah the priest, and Zechariah the son of Jeberechiah.”"
+        },
+        {
+          "c": 8,
+          "v": 3,
+          "text": "I went to the prophetess, and she conceived, and bore a son. Then the LORD said to me, “Call his name ‘Maher Shalal Hash Baz.’"
+        },
+        {
+          "c": 8,
+          "v": 4,
+          "text": "For before the child knows how to say, ‘My father’ and ‘My mother,’ the riches of Damascus and the plunder of Samaria will be carried away by the king of Assyria.”"
+        }
+      ]
+    },
+    {
+      "book": "ISA",
+      "label": "Isaiah 8:8–10",
+      "source": "web",
+      "verses": [
+        {
+          "c": 8,
+          "v": 8,
+          "text": "It will sweep onward into Judah. It will overflow and pass through. It will reach even to the neck. The stretching out of its wings will fill the width of your land, O Immanuel."
+        },
+        {
+          "c": 8,
+          "v": 9,
+          "text": "Make an uproar, you peoples, and be broken in pieces! Listen, all you from far countries: dress for battle, and be shattered! Dress for battle, and be shattered!"
+        },
+        {
+          "c": 8,
+          "v": 10,
+          "text": "Take counsel together, and it will be brought to nothing; speak the word, and it will not stand, for God is with us.”"
+        }
+      ]
+    }
+  ]
+}

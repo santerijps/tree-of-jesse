@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { useStrings } from '../i18n/ui';
 import { dayDate, dayLabel, stages } from '../lib/days';
+import { findDay } from '../data/days';
 
 interface Props {
   lang: Lang;
@@ -23,8 +24,10 @@ const t = useStrings(lang);
               const day = { kind: stage.kind, n: stage.from + i };
               return (
                 <li>
-                  <a href={pathFor(lang, dayRoute(day))}>{dayLabel(lang, day, 'short')}</a>
-                  <span class="date">{dayDate(lang, day)}</span>
+                  <span class="meta">
+                    {dayLabel(lang, day, 'short')} · {dayDate(lang, day)}
+                  </span>
+                  <a href={pathFor(lang, dayRoute(day))}>{findDay(day.kind, day.n).title[lang]}</a>
                 </li>
               );
             })}
@@ -49,19 +52,21 @@ const t = useStrings(lang);
     list-style: none;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
     gap: var(--space-2) var(--space-5);
   }
   .day-list li {
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0 var(--space-3);
-    min-height: var(--target);
+    flex-direction: column;
+    padding-block: var(--space-2);
     border-bottom: 1px solid var(--rule);
   }
-  .date {
+  .day-list a {
+    font-size: 1.1em;
+  }
+  .meta {
     color: var(--text-soft);
+    font-size: 0.9rem;
     font-style: italic;
   }
 </style>

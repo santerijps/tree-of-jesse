@@ -1,0 +1,42 @@
+{
+  "lang": "fi",
+  "reference": "Barukin kirja 4:1–4",
+  "sources": [
+    "biblia1776"
+  ],
+  "sections": [
+    {
+      "book": "BAR",
+      "label": "Barukin kirja 4:1–4",
+      "source": "biblia1776",
+      "verses": [
+        {
+          "c": 4,
+          "v": 1,
+          "text": "Tämä on Jumalan käskysanain kirja ja laki, joka ijankaikkisesti pysyy. Kaikki, jotka sen pitävät, saavat elää, mutta jotka sen hylkäävät, niiden pitää kuoleman."
+        },
+        {
+          "c": 4,
+          "v": 2,
+          "text": "Palaja siihen, Jakob, jälleen ja rupee siihen, vaella sen valkeuden jälkeen, joka edessäs paistaa."
+        },
+        {
+          "c": 4,
+          "v": 3,
+          "text": "Älä muille jätä kunniaas ja sinun tavaraas muukalaiselle kansalle."
+        },
+        {
+          "c": 4,
+          "v": 4,
+          "text": "Oi autuaat me Israelissa! sillä Jumala on meille tahtonsa ilmoittanut."
+        }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "ref": "BAR 3:36-38",
+      "reason": "the digital Biblia 1776 repeats Baruch 3:1 for every verse of chapter 3"
+    }
+  ]
+}

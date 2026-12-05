@@ -1,0 +1,41 @@
+{
+  "lang": "fi",
+  "reference": "Luukas 2:1–5",
+  "sources": [
+    "pr1933"
+  ],
+  "sections": [
+    {
+      "book": "LUK",
+      "label": "Luukas 2:1–5",
+      "source": "pr1933",
+      "verses": [
+        {
+          "c": 2,
+          "v": 1,
+          "text": "Ja tapahtui niinä päivinä, että keisari Augustukselta kävi käsky, että kaikki maailma oli verolle pantava."
+        },
+        {
+          "c": 2,
+          "v": 2,
+          "text": "Tämä verollepano oli ensimmäinen ja tapahtui Kyreniuksen ollessa Syyrian maaherrana."
+        },
+        {
+          "c": 2,
+          "v": 3,
+          "text": "Ja kaikki menivät verolle pantaviksi, kukin omaan kaupunkiinsa."
+        },
+        {
+          "c": 2,
+          "v": 4,
+          "text": "Niin Joosefkin lähti Galileasta, Nasaretin kaupungista, ylös Juudeaan, Daavidin kaupunkiin, jonka nimi on Beetlehem, hän kun oli Daavidin huonetta ja sukua,"
+        },
+        {
+          "c": 2,
+          "v": 5,
+          "text": "verolle pantavaksi Marian, kihlattunsa, kanssa, joka oli raskaana."
+        }
+      ]
+    }
+  ]
+}
