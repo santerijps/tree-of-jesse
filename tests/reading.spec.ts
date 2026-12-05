@@ -30,7 +30,7 @@ test.describe('reading page', () => {
   });
 
   test('a day without a commentary has no commentary section', async ({ page }) => {
-    await page.goto('/tree-of-jesse/en/day/30/');
+    await page.goto('/tree-of-jesse/en/christmas/12/');
     await expect(page.getByRole('heading', { name: 'About this reading' })).toHaveCount(0);
   });
 
