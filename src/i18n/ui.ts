@@ -44,6 +44,19 @@ const strings = {
     progressLabel: 'Progress through the fast',
     browseAll: 'Browse all readings',
 
+    today: 'Today',
+    legendHeading: 'Key',
+    legendPast: 'Days already passed',
+    legendToday: 'Today',
+    legendFuture: 'Days to come',
+    calendarIntro:
+      'The Nativity Fast runs from 15 November to 24 December, followed by the Twelve Days of Christmas until 5 January. Choose a day to read its passage.',
+    treeIntro:
+      "From the root of Jesse to the Nativity: one ornament for each day, from the Creation at the root to the Twelve Days of Christmas at the top. Choose an ornament to read that day's passage.",
+    treeGoToday: "Go to today's ornament",
+    treeGoRoot: 'Start from the root (day 1)',
+    treeListLabel: 'Days on the Tree of Jesse',
+
     dayNav: 'Days',
     previousDay: 'Previous day',
     nextDay: 'Next day',
@@ -105,6 +118,19 @@ const strings = {
     fastBeginsToday: 'Joulupaasto alkaa tänään.',
     progressLabel: 'Joulupaaston eteneminen',
     browseAll: 'Selaa kaikkia lukukappaleita',
+
+    today: 'Tänään',
+    legendHeading: 'Selitteet',
+    legendPast: 'Menneet päivät',
+    legendToday: 'Tänään',
+    legendFuture: 'Tulevat päivät',
+    calendarIntro:
+      'Joulupaasto kestää 15. marraskuuta – 24. joulukuuta, ja sitä seuraavat joulun kaksitoista päivää 5. tammikuuta asti. Valitse päivä lukeaksesi sen lukukappaleen.',
+    treeIntro:
+      'Iisain juuresta Kristuksen syntymään: jokaiselle päivälle oma koriste, luomisesta puun juurella joulun kahteentoista päivään latvassa. Valitse koriste lukeaksesi päivän lukukappaleen.',
+    treeGoToday: 'Siirry tämän päivän koristeeseen',
+    treeGoRoot: 'Aloita juurelta (päivä 1)',
+    treeListLabel: 'Iisain puun päivät',
 
     dayNav: 'Päivät',
     previousDay: 'Edellinen päivä',

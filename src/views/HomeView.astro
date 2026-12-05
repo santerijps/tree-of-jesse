@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ornament from '../components/Ornament.astro';
+import JesseTree from '../components/JesseTree.astro';
+import StateLegend from '../components/StateLegend.astro';
 import { allSeasonDays } from '../lib/season';
 import { dayDate, dayLabel } from '../lib/days';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
@@ -87,11 +89,21 @@ const homeData = {
 
     <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
 
-    <section class="intro prose" aria-labelledby="intro-heading">
-      <h2 id="intro-heading">{t('navTreeOfJesse')}</h2>
-      <p class="lead">
-        <a href={pathFor(lang, { key: 'treeOfJesse' })}>{t('navTreeOfJesse')}</a> ·
+    <section class="tree-section" aria-labelledby="tree-heading">
+      <h2 id="tree-heading">{t('navTreeOfJesse')}</h2>
+      <p class="tree-intro">{t('treeIntro')}</p>
+      <p class="tree-jumps">
+        <a href="#" data-tree-today hidden>{t('treeGoToday')}</a>
+        <a href="#tree-fast-1">{t('treeGoRoot')}</a>
+      </p>
+      <StateLegend lang={lang} />
+      <JesseTree lang={lang} />
+      <p class="more">
+        <a href={pathFor(lang, { key: 'treeOfJesse' })}>{t('navTreeOfJesse')}</a>
+        <span aria-hidden="true"> · </span>
         <a href={pathFor(lang, { key: 'nativityFast' })}>{t('navNativityFast')}</a>
+        <span aria-hidden="true"> · </span>
+        <a href={pathFor(lang, { key: 'calendar' })}>{t('navCalendar')}</a>
       </p>
     </section>
   </div>
@@ -101,6 +113,15 @@ const homeData = {
 
 <script>
   import { daysUntilNativity, daysUntilNextFast, seasonDayFor } from '../lib/season';
+  import { initDayStates } from '../lib/dayStates';
+
+  initDayStates();
+  const todayOnTree = seasonDayFor(new Date());
+  const jump = document.querySelector<HTMLAnchorElement>('[data-tree-today]');
+  if (todayOnTree && jump) {
+    jump.href = `#tree-${todayOnTree.kind}-${todayOnTree.n}`;
+    jump.hidden = false;
+  }
 
   type HomeData = {
     lang: string;
@@ -212,8 +233,31 @@ const homeData = {
   progress::-moz-progress-bar {
     background: var(--ornament);
   }
-  .intro {
+  .tree-section {
+    margin-top: var(--space-6);
+  }
+  .tree-section > h2,
+  .tree-intro,
+  .tree-jumps,
+  .more {
+    max-width: 44rem;
     margin-inline: auto;
     text-align: center;
+  }
+  .tree-intro {
+    margin-top: var(--space-3);
+  }
+  .tree-jumps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-5);
+    margin-block: var(--space-4) var(--space-5);
+  }
+  .tree-jumps a[hidden] {
+    display: none;
+  }
+  .more {
+    margin-top: var(--space-6);
   }
 </style>

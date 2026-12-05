@@ -15,6 +15,7 @@ const pages = [
   '/tree-of-jesse/en/christmas/1/',
   '/tree-of-jesse/fi/joulu/12/',
   '/tree-of-jesse/en/calendar/',
+  '/tree-of-jesse/fi/kalenteri/',
   '/tree-of-jesse/fi/joulupaasto/',
   '/tree-of-jesse/en/about/',
   '/tree-of-jesse/404.html',

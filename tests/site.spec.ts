@@ -5,7 +5,7 @@ test.describe('home page "today" logic', () => {
     await page.clock.setFixedTime(new Date('2026-12-05T10:00:00'));
     await page.goto('/tree-of-jesse/en/');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Day 21 of the Nativity Fast');
-    await expect(page.getByText('David and Goliath')).toBeVisible();
+    await expect(page.locator('[data-today]').getByText('David and Goliath')).toBeVisible();
     await expect(page.getByRole('link', { name: "Read today's passage" })).toHaveAttribute(
       'href',
       '/tree-of-jesse/en/day/21/',

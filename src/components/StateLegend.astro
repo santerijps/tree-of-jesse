@@ -1,0 +1,45 @@
+---
+/** Key to the past / today / future looks. Shown only during the season (see base.css). */
+import DaySymbol from './DaySymbol.astro';
+import { type Lang } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const t = useStrings(Astro.props.lang);
+const items = [
+  { state: 'past', label: t('legendPast') },
+  { state: 'today', label: t('legendToday') },
+  { state: 'future', label: t('legendFuture') },
+];
+---
+
+<ul class="state-legend" aria-label={t('legendHeading')}>
+  {
+    items.map(({ state, label }) => (
+      <li data-state={state}>
+        <DaySymbol name="star-bethlehem" size={28} />
+        {label}
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .state-legend {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3) var(--space-6);
+    margin: 0 0 var(--space-6);
+    padding: 0;
+    list-style: none;
+    font-size: 0.95rem;
+    color: var(--text-soft);
+  }
+  li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+</style>

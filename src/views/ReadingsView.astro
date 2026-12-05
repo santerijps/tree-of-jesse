@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import DaySymbol from '../components/DaySymbol.astro';
+import StateLegend from '../components/StateLegend.astro';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { useStrings } from '../i18n/ui';
 import { dayDate, dayLabel, stages } from '../lib/days';
 import { findDay } from '../data/days';
+import { dayKey } from '../lib/calendar';
 
 interface Props {
   lang: Lang;
@@ -15,6 +18,7 @@ const t = useStrings(lang);
 <Base lang={lang} route={{ key: 'readings' }} title={t('navReadings')}>
   <div class="wrap">
     <h1>{t('navReadings')}</h1>
+    <StateLegend lang={lang} />
     {
       stages.map((stage) => (
         <section aria-labelledby={`stage-${stage.kind}-${stage.from}`}>
@@ -22,12 +26,19 @@ const t = useStrings(lang);
           <ol class="day-list" start={stage.from}>
             {Array.from({ length: stage.to - stage.from + 1 }, (_, i) => {
               const day = { kind: stage.kind, n: stage.from + i };
+              const entry = findDay(day.kind, day.n);
               return (
-                <li>
-                  <span class="meta">
-                    {dayLabel(lang, day, 'short')} · {dayDate(lang, day)}
+                <li data-day={dayKey(day)}>
+                  <DaySymbol name={entry.symbol} size={56} />
+                  <span class="text">
+                    <span class="meta">
+                      {dayLabel(lang, day, 'short')} · {dayDate(lang, day)}{' '}
+                      <span class="today-badge" aria-hidden="true">
+                        {t('today')}
+                      </span>
+                    </span>
+                    <a href={pathFor(lang, dayRoute(day))}>{entry.title[lang]}</a>
                   </span>
-                  <a href={pathFor(lang, dayRoute(day))}>{findDay(day.kind, day.n).title[lang]}</a>
                 </li>
               );
             })}
@@ -38,9 +49,15 @@ const t = useStrings(lang);
   </div>
 </Base>
 
+<script>
+  import { initDayStates } from '../lib/dayStates';
+  initDayStates();
+</script>
+
 <style>
   h1 {
     margin-bottom: var(--space-5);
+    text-align: center;
   }
   section + section {
     margin-top: var(--space-6);
@@ -57,9 +74,22 @@ const t = useStrings(lang);
   }
   .day-list li {
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
     padding-block: var(--space-2);
     border-bottom: 1px solid var(--rule);
+  }
+  .day-list :global(.day-symbol) {
+    flex: none;
+    width: 3.5rem;
+    height: auto;
+  }
+  .text {
+    display: flex;
+    flex-direction: column;
+  }
+  .day-list li[data-state='today'] {
+    border-bottom: 2px solid var(--accent);
   }
   .day-list a {
     font-size: 1.1em;

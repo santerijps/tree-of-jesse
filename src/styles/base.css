@@ -199,6 +199,42 @@
     text-transform: uppercase;
     color: var(--gold-text);
   }
+
+  /* Day states, set by initDayStates() in season: past and today in full colour, days to come
+     dimmed. Only the symbol changes; text keeps its contrast. Today also gets a visible badge. */
+  [data-state='future'] .day-symbol {
+    filter: grayscale(1);
+    opacity: 0.45;
+  }
+  [data-state='today'] .day-symbol {
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 3px var(--bg),
+      0 0 0 6px var(--accent),
+      0 0 18px 8px color-mix(in srgb, var(--ornament) 55%, transparent);
+  }
+  .today-badge {
+    display: none;
+  }
+  [data-state='today'] .today-badge {
+    display: inline-block;
+    padding: 0 0.5em;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--bg);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    text-transform: uppercase;
+  }
+  .state-legend {
+    display: none;
+  }
+  [data-in-season] .state-legend {
+    display: flex;
+  }
 }
 
 @layer utilities {

@@ -1,0 +1,301 @@
+---
+/**
+ * The Tree of Jesse: the 52 days as ornaments on a vine growing from the root of Jesse
+ * (Isaiah 11:1), Day 1 at the root and the Twelve Days of Christmas at the top.
+ *
+ * It is an ordered list of links in day order, so keyboard and screen-reader users get
+ * "Day 1 … Christmas 12". CSS grid places the items bottom-up in a serpentine, 2 per row on
+ * narrow screens and 4 on wider ones; the vine and root drawings behind them are decorative.
+ */
+import DaySymbol from './DaySymbol.astro';
+import { dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+import { dayDate, dayLabel } from '../lib/days';
+import { dayKey } from '../lib/calendar';
+import { allSeasonDays } from '../lib/season';
+import { findDay } from '../data/days';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useStrings(lang);
+const days = allSeasonDays();
+const COLUMNS = [2, 4] as const;
+
+/** Grid cell of the i-th day (0-based) with `cols` columns: bottom-up, alternating direction. */
+function place(i: number, cols: number) {
+  const rows = Math.ceil(days.length / cols);
+  const fromBottom = Math.floor(i / cols);
+  const pos = i % cols;
+  const col = fromBottom % 2 === 0 ? pos : cols - 1 - pos;
+  return { row: rows - fromBottom, col: col + 1, rows };
+}
+
+/** The vine through every ornament, in grid units (1 unit = 1 cell). */
+function vine(cols: number): string {
+  const rows = Math.ceil(days.length / cols);
+  const cy = 0.32; // where the medallion sits within its cell, from the top
+  const pts = days.map((_, i) => {
+    const { row, col } = place(i, cols);
+    return [col - 0.5, row - 1 + cy] as const;
+  });
+  const n = (v: number) => Number(v.toFixed(3));
+  let d = `M${n(pts[0][0])},${rows} L${n(pts[0][0])},${n(pts[0][1])}`;
+  for (let i = 1; i < pts.length; i++) {
+    const [x0, y0] = pts[i - 1];
+    const [x1, y1] = pts[i];
+    if (y0 === y1) {
+      // along a branch: a gentle wave
+      const sag = i % 2 ? 0.14 : -0.14;
+      d += ` Q${n((x0 + x1) / 2)},${n(y0 + sag)} ${n(x1)},${n(y1)}`;
+    } else {
+      // turning up to the next row, bowing outwards
+      const out = x0 > cols / 2 ? 0.42 : -0.42;
+      d += ` C${n(x0 + out)},${n(y0)} ${n(x1 + out)},${n(y1)} ${n(x1)},${n(y1)}`;
+    }
+  }
+  const last = pts[pts.length - 1];
+  return `${d} L${n(last[0])},0`;
+}
+
+const styleFor = (i: number) =>
+  COLUMNS.map((c) => {
+    const { row, col } = place(i, c);
+    return `--r${c}:${row};--c${c}:${col}`;
+  }).join(';');
+const topCol = (c: number) => place(days.length - 1, c).col;
+---
+
+<div class="tree" style={COLUMNS.map((c) => `--top${c}:${topCol(c)}`).join(';')}>
+  <svg class="crown" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false">
+    <polygon
+      points="20,1 23.5,12 34,8 27.5,17 39,20 27.5,23 34,32 23.5,28 20,39 16.5,28 6,32 12.5,23 1,20 12.5,17 6,8 16.5,12"
+      fill="#f3dcaa"
+      stroke="#7a5a12"
+      stroke-width="1.5"
+      stroke-linejoin="round"></polygon>
+    <circle cx="20" cy="20" r="5" fill="#e9b23c"></circle>
+  </svg>
+
+  <div class="branches">
+  {
+      COLUMNS.map((c) => (
+        <svg
+          class={`vine vine-${c}`}
+          viewBox={`0 0 ${c} ${Math.ceil(days.length / c)}`}
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false">
+          <path d={vine(c)} class="vine-ink" />
+          <path d={vine(c)} class="vine-green" />
+        </svg>
+      ))
+    }
+  <ol class="ornaments" aria-label={t('treeListLabel')}>
+    {
+      days.map((day, i) => {
+        const entry = findDay(day.kind, day.n);
+        return (
+          <li id={`tree-${dayKey(day)}`} data-day={dayKey(day)} style={styleFor(i)}>
+            <a href={pathFor(lang, dayRoute(day))}>
+              <DaySymbol name={entry.symbol} size={72} />
+              {/* Screen readers get "Day 1, 15 November:" as one piece (a hidden span inside the
+                  visible label would be read with a stray space before the comma). */}
+              <span class="num" aria-hidden="true">
+                {dayLabel(lang, day, 'short')}
+              </span>
+              <span class="visually-hidden">
+                {dayLabel(lang, day, 'short')}, {dayDate(lang, day)}:
+              </span>
+              <span class="title">{entry.title[lang]}</span>
+              <span class="today-badge" aria-hidden="true">
+                {t('today')}
+              </span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ol>
+  </div>
+
+  <svg class="root" viewBox="0 0 120 70" aria-hidden="true" focusable="false">
+    <path
+      d="M44,6 C46,20 42,30 36,36 L84,36 C78,30 74,20 76,6 Z"
+      fill="#7a4a26"
+      stroke="#2b1d14"
+      stroke-width="2"
+      stroke-linejoin="round"></path>
+    <ellipse cx="60" cy="6" rx="16" ry="4" fill="#c9905a" stroke="#2b1d14" stroke-width="2"></ellipse>
+    <path d="M52,6 Q60,9 68,6 M56,5 Q60,7 64,5" fill="none" stroke="#7a4a26" stroke-width="1.2"></path>
+    <path
+      d="M36,36 C26,40 14,44 4,58 M46,36 C42,46 34,54 26,66 M60,36 C60,48 58,58 56,68 M74,36 C80,46 88,54 96,66 M84,36 C94,40 106,44 116,58"
+      fill="none"
+      stroke="#2b1d14"
+      stroke-width="5"
+      stroke-linecap="round"></path>
+    <path
+      d="M36,36 C26,40 14,44 4,58 M46,36 C42,46 34,54 26,66 M60,36 C60,48 58,58 56,68 M74,36 C80,46 88,54 96,66 M84,36 C94,40 106,44 116,58"
+      fill="none"
+      stroke="#a0673a"
+      stroke-width="2.4"
+      stroke-linecap="round"></path>
+  </svg>
+</div>
+
+<style>
+  .tree {
+    --cols: 2;
+    --row: var(--r2);
+    position: relative;
+    max-width: 56rem;
+    margin-inline: auto;
+    padding-top: 3.5rem; /* room for the crowning star */
+  }
+  .ornaments {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(var(--cols), 1fr);
+    grid-auto-rows: 1fr;
+    gap: var(--space-2) var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ornaments li {
+    grid-row: var(--r2);
+    grid-column: var(--c2);
+    display: flex;
+    justify-content: center;
+    scroll-margin-block: 30vh; /* the jump links bring an ornament to mid-screen, not the edge */
+  }
+  .ornaments a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    width: 100%;
+    max-width: 12rem;
+    padding: var(--space-2);
+    border-radius: var(--radius);
+    color: var(--text);
+    text-align: center;
+    text-decoration: none;
+  }
+  .ornaments a:hover .title {
+    color: var(--link-hover);
+  }
+  .ornaments :global(.day-symbol) {
+    width: 4.5rem;
+    height: auto;
+    margin-bottom: var(--space-1);
+    filter: drop-shadow(0 2px 4px rgb(43 29 20 / 0.3));
+    transition: transform 150ms ease;
+  }
+  .ornaments a:hover :global(.day-symbol) {
+    transform: scale(1.06);
+  }
+  .num {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    color: var(--gold-text);
+    /* a vellum backing so the label stays readable where the vine runs behind it */
+    background: color-mix(in srgb, var(--bg) 95%, transparent);
+    border-radius: 0.25rem;
+    padding-inline: 0.3em;
+  }
+  .title {
+    font-size: 0.98rem;
+    line-height: 1.25;
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.16em;
+    background: color-mix(in srgb, var(--bg) 95%, transparent);
+    border-radius: 0.25rem;
+    padding-inline: 0.3em;
+  }
+  /* Days to come: greyed out but opaque, so the vine does not show through the medallion. */
+  li[data-state='future'] :global(.day-symbol) {
+    filter: grayscale(1) contrast(0.6) brightness(1.15);
+    opacity: 1;
+  }
+
+  .branches {
+    position: relative;
+  }
+  .vine {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .vine path {
+    fill: none;
+    vector-effect: non-scaling-stroke;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .vine-ink {
+    stroke: var(--text);
+    stroke-width: 9;
+    opacity: 0.55;
+  }
+  .vine-green {
+    stroke: #6f8f3e;
+    stroke-width: 5;
+  }
+  .vine-4 {
+    display: none;
+  }
+  .crown {
+    position: absolute;
+    top: 0.75rem;
+    left: calc((var(--top2) - 0.5) / 2 * 100% - 20px);
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--ornament) 70%, transparent));
+  }
+  .root {
+    display: block;
+    width: calc(100% / var(--cols));
+    max-width: 10rem;
+    height: auto;
+    margin-left: calc(50% / var(--cols));
+    transform: translateX(-50%);
+    margin-top: -2px;
+  }
+
+  @media (min-width: 44rem) {
+    .tree {
+      --cols: 4;
+    }
+    .ornaments li {
+      grid-row: var(--r4);
+      grid-column: var(--c4);
+    }
+    .vine-2 {
+      display: none;
+    }
+    .vine-4 {
+      display: block;
+    }
+    .crown {
+      left: calc((var(--top4) - 0.5) / 4 * 100% - 20px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ornaments :global(.day-symbol) {
+      transition: none;
+    }
+  }
+  @media print {
+    .vine,
+    .root,
+    .crown {
+      display: none;
+    }
+  }
+</style>

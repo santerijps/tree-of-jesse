@@ -1,0 +1,217 @@
+---
+import Base from '../layouts/Base.astro';
+import DaySymbol from '../components/DaySymbol.astro';
+import StateLegend from '../components/StateLegend.astro';
+import { dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { locale, useStrings } from '../i18n/ui';
+import { dayDate, dayLabel } from '../lib/days';
+import { dayKey, monthWeeks, seasonYear, SEASON_MONTHS } from '../lib/calendar';
+import { findDay } from '../data/days';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useStrings(lang);
+
+// Laid out for the season of the build date; the script below re-lays the weeks if the
+// visitor's season year differs (the site is not rebuilt every year).
+const year = seasonYear(new Date());
+const monthName = (month: number) =>
+  new Intl.DateTimeFormat(locale(lang), { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2001, month - 1, 1)));
+// 1 January 2001 was a Monday.
+const weekdays = Array.from({ length: 7 }, (_, i) => {
+  const date = new Date(Date.UTC(2001, 0, 1 + i));
+  const fmt = (weekday: 'short' | 'long') =>
+    new Intl.DateTimeFormat(locale(lang), { weekday, timeZone: 'UTC' }).format(date);
+  return { short: fmt('short').replace('.', ''), long: fmt('long') };
+});
+---
+
+<Base lang={lang} route={{ key: 'calendar' }} title={t('navCalendar')}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{t('navCalendar')}</h1>
+      <p class="lead">{t('calendarIntro')}</p>
+    </header>
+
+    <StateLegend lang={lang} />
+
+    <div class="months" data-calendar data-year={year}>
+      {
+        SEASON_MONTHS.map(([month, offset]) => (
+          <table class="month" data-month={month} data-year-offset={offset}>
+            <caption>
+              {monthName(month)} <span data-caption-year>{year + offset}</span>
+            </caption>
+            <thead>
+              <tr>
+                {weekdays.map((w) => (
+                  <th scope="col">
+                    <span aria-hidden="true">{w.short}</span>
+                    <span class="visually-hidden">{w.long}</span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {monthWeeks(year + offset, month).map((week) => (
+                <tr>
+                  {week.map((cell) =>
+                    cell === null ? (
+                      <td />
+                    ) : cell.season ? (
+                      <td class="in-season" data-day={dayKey(cell.season)}>
+                        <a href={pathFor(lang, dayRoute(cell.season))}>
+                          <span class="date" aria-hidden="true">
+                            {cell.day}
+                          </span>
+                          <DaySymbol name={findDay(cell.season.kind, cell.season.n).symbol} size={40} />
+                          <span class="visually-hidden">
+                            {dayLabel(lang, cell.season, 'short')}, {dayDate(lang, cell.season)}:{' '}
+                            {findDay(cell.season.kind, cell.season.n).title[lang]}
+                          </span>
+                        </a>
+                      </td>
+                    ) : (
+                      <td class="off" data-date={cell.day}>
+                        {cell.day}
+                      </td>
+                    ),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ))
+      }
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { initDayStates } from '../lib/dayStates';
+  import { monthWeeks, seasonYear } from '../lib/calendar';
+
+  /** Re-lays the weeks for this year's weekdays, moving the pre-rendered day cells. */
+  function relayout(year: number) {
+    document.querySelectorAll<HTMLTableElement>('[data-calendar] table').forEach((table) => {
+      const month = Number(table.dataset.month);
+      const y = year + Number(table.dataset.yearOffset);
+      const cells = new Map<string, HTMLTableCellElement>();
+      table.querySelectorAll<HTMLTableCellElement>('td[data-day]').forEach((td) => cells.set(td.dataset.day!, td));
+      const body = document.createElement('tbody');
+      for (const week of monthWeeks(y, month)) {
+        const row = body.insertRow();
+        for (const cell of week) {
+          if (cell?.season) {
+            row.append(cells.get(`${cell.season.kind}-${cell.season.n}`)!);
+          } else {
+            const td = row.insertCell();
+            if (cell) {
+              td.className = 'off';
+              td.textContent = String(cell.day);
+            }
+          }
+        }
+      }
+      table.tBodies[0].replaceWith(body);
+      table.querySelector('[data-caption-year]')!.textContent = String(y);
+    });
+  }
+
+  const root = document.querySelector<HTMLElement>('[data-calendar]');
+  const now = new Date();
+  if (root && Number(root.dataset.year) !== seasonYear(now)) relayout(seasonYear(now));
+  initDayStates(now);
+</script>
+
+<style>
+  .page-head {
+    max-width: 46rem;
+    margin: 0 auto var(--space-5);
+    text-align: center;
+  }
+  .page-head > * + * {
+    margin-top: var(--space-3);
+  }
+  .lead {
+    font-size: 1.1em;
+  }
+  .months {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    gap: var(--space-6) var(--space-5);
+    align-items: start;
+  }
+  .month {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 2px;
+    table-layout: fixed;
+  }
+  caption {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--heading);
+    padding-bottom: var(--space-2);
+    text-transform: capitalize;
+  }
+  th {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    padding-bottom: var(--space-1);
+    text-transform: capitalize;
+  }
+  td {
+    height: 3.6rem;
+    text-align: center;
+    vertical-align: middle;
+    padding: 0;
+  }
+  td.off {
+    color: var(--text-soft);
+    font-size: 0.9rem;
+  }
+  td.in-season a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    height: 100%;
+    min-height: var(--target);
+    padding: 2px 0;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--bg-raised);
+    color: var(--text);
+    text-decoration: none;
+  }
+  td.in-season a:hover {
+    border-color: var(--ornament);
+    background: var(--bg-sunk);
+  }
+  .date {
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+  td :global(.day-symbol) {
+    width: min(2.1rem, 80%);
+    height: auto;
+  }
+  td[data-state='today'] a {
+    border: 2px solid var(--accent);
+    font-weight: 600;
+  }
+  td[data-state='today'] :global(.day-symbol) {
+    box-shadow: 0 0 10px 3px color-mix(in srgb, var(--ornament) 60%, transparent);
+  }
+  @media print {
+    .months {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>
