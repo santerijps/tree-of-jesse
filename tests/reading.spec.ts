@@ -29,9 +29,14 @@ test.describe('reading page', () => {
     await expect(section.getByText(/luonnos/)).toBeVisible();
   });
 
-  test('a day without a commentary has no commentary section', async ({ page }) => {
+  test('the Twelve Days of Christmas have commentaries too', async ({ page }) => {
     await page.goto('/tree-of-jesse/en/christmas/12/');
-    await expect(page.getByRole('heading', { name: 'About this reading' })).toHaveCount(0);
+    const section = page.getByRole('region', { name: 'About this reading' });
+    await expect(section.getByRole('heading', { level: 3 })).toHaveText([
+      'The story',
+      'How it points to Christ',
+      'The symbol',
+    ]);
   });
 
   test('the illuminated initial keeps the first word whole', async ({ page }) => {
