@@ -385,12 +385,31 @@ const nextLink = neighbour(next);
     }
   }
 
+  /* Print: the text and the commentary share one centred column, narrower than the page, so
+     both keep a margin even when the browser's own page margins are turned off. The commentary
+     starts on a page of its own. */
   @media print {
     .day-header {
       margin-bottom: 1.2em;
     }
-    .reading {
-      max-width: none;
+    .reading,
+    .commentary {
+      max-width: 15cm;
+      margin-inline: auto;
+    }
+    .commentary {
+      break-before: page;
+      margin-top: 0;
+    }
+    .commentary > .rule:first-child {
+      margin-top: 0;
+    }
+    .commentary .prose :global(p) {
+      orphans: 3;
+      widows: 3;
+    }
+    .day > .rule {
+      display: none;
     }
     .missing {
       border-left-color: #000;

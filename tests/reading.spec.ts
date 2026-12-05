@@ -108,4 +108,17 @@ test.describe('reading page', () => {
     await expect(page.getByRole('button', { name: 'Print' })).toBeHidden();
     await expect(page.locator('.passage')).toBeVisible();
   });
+
+  test('print view gives the text and the commentary the same margins, commentary on its own page', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/17/');
+    await page.emulateMedia({ media: 'print' });
+    const reading = await page.locator('.reading').boundingBox();
+    const commentary = await page.locator('.commentary').boundingBox();
+    const pageWidth = await page.evaluate(() => document.documentElement.clientWidth);
+    expect(reading!.width).toBeLessThan(pageWidth - 40);
+    expect(reading!.x).toBeGreaterThan(20);
+    expect(Math.abs(reading!.x - commentary!.x)).toBeLessThan(2);
+    expect(Math.abs(reading!.width - commentary!.width)).toBeLessThan(2);
+    expect(await page.locator('.commentary').evaluate((el) => getComputedStyle(el).breakBefore)).toBe('page');
+  });
 });
