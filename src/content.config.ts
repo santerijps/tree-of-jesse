@@ -13,4 +13,17 @@ const commentary = defineCollection({
   }),
 });
 
-export const collections = { commentary };
+/**
+ * Information pages: src/content/pages/{en,fi}/{nativity-fast,tree-of-jesse,about}.md
+ * `reviewed: false` marks a page whose theological content still waits for the clergy review.
+ */
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    reviewed: z.boolean().optional(),
+  }),
+});
+
+export const collections = { commentary, pages };

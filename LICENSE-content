@@ -1,0 +1,24 @@
+The Tree of Jesse · Iisain puu: content licence
+
+The source code of this site is under the MIT License (see LICENSE).
+
+The following content made for this site is licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
+
+- the 52 day symbols and other drawings (public/symbols/, scripts/symbols/ and the
+  ornaments in src/components/)
+- the daily commentaries (src/content/commentary/)
+- the information pages (src/content/pages/)
+
+Attribution: "The Tree of Jesse (https://santerijps.github.io/tree-of-jesse/)".
+
+Licence text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Summary:      https://creativecommons.org/licenses/by-sa/4.0/
+
+Not covered by these licences:
+
+- Bible texts in src/data/passages/: World English Bible Updated, Pyhä Raamattu 1933/38 and
+  Biblia 1776, all in the public domain.
+- Fonts: EB Garamond and Cinzel, under the SIL Open Font License, installed from npm.
+- The reading plan "Advent Reading for the Jesse Tree" belongs to the Antiochian Orthodox
+  Christian Archdiocese of North America; this site follows its order of readings and symbols.

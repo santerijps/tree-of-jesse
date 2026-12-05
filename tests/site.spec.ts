@@ -143,3 +143,24 @@ test('dark mode toggle is remembered', async ({ page }) => {
   await page.goto('/tree-of-jesse/en/readings/');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 });
+
+test.describe('information pages', () => {
+  test('About has a table of contents and the accessibility statement', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/about/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('About this site');
+    const toc = page.getByRole('navigation', { name: 'On this page' });
+    await toc.getByRole('link', { name: 'Accessibility statement' }).click();
+    await expect(page).toHaveURL(/#accessibility-statement$/);
+    await expect(page.getByRole('heading', { name: 'Accessibility statement', level: 2 })).toBeInViewport();
+    await expect(page.getByText(/draft awaiting review/)).toHaveCount(0);
+  });
+
+  test('the Nativity Fast and the Tree of Jesse are marked as drafts until reviewed', async ({ page }) => {
+    await page.goto('/tree-of-jesse/fi/joulupaasto/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Joulupaasto');
+    await expect(page.getByText(/luonnos/)).toBeVisible();
+    await page.goto('/tree-of-jesse/en/tree-of-jesse/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('The Tree of Jesse');
+    await expect(page.getByRole('link', { name: 'PDF', exact: true }).first()).toHaveAttribute('href', /antiochian/);
+  });
+});

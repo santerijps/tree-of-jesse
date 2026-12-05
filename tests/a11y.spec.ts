@@ -17,7 +17,10 @@ const pages = [
   '/tree-of-jesse/en/calendar/',
   '/tree-of-jesse/fi/kalenteri/',
   '/tree-of-jesse/fi/joulupaasto/',
+  '/tree-of-jesse/en/nativity-fast/',
+  '/tree-of-jesse/fi/iisain-puu/',
   '/tree-of-jesse/en/about/',
+  '/tree-of-jesse/fi/tietoa/',
   '/tree-of-jesse/404.html',
 ];
 

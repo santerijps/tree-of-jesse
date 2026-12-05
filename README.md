@@ -37,6 +37,12 @@ bun run test       # accessibility (axe, WCAG 2.2 AA) and behaviour tests, again
 `.github/workflows/deploy.yml` builds, tests and deploys to GitHub Pages on every push to `main`.
 In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
 
+## Licences
+
+- Code: MIT (see `LICENSE`).
+- Symbols, commentaries and page texts: CC BY-SA 4.0 (see `LICENSE-content`).
+- Bible texts: public domain (World English Bible Updated, Pyhä Raamattu 1933/38, Biblia 1776).
+
 ## Credits
 
 - Reading plan: "Advent Reading for the Jesse Tree", Antiochian Orthodox Christian Archdiocese of
