@@ -1,0 +1,139 @@
+import type { Lang } from './routes';
+
+/**
+ * UI strings. `{n}` is replaced with a number. Plural forms: `_one` / `_other`.
+ * Finnish strings are to be reviewed by a native speaker before launch.
+ */
+const strings = {
+  en: {
+    siteTitle: 'The Tree of Jesse',
+    siteTagline: 'Daily readings for the Nativity Fast',
+    skipToContent: 'Skip to content',
+    mainNav: 'Main',
+    navHome: 'Home',
+    navCalendar: 'Calendar',
+    navReadings: 'All readings',
+    navNativityFast: 'The Nativity Fast',
+    navTreeOfJesse: 'The Tree of Jesse',
+    navAbout: 'About',
+    switchLanguage: 'Suomeksi',
+    darkMode: 'Dark mode',
+    footerSource: 'Reading plan: Antiochian Orthodox Christian Archdiocese of North America.',
+    footerAbout: 'Sources, credits and accessibility',
+
+    fastDayLong: 'Day {n} of the Nativity Fast',
+    fastDayShort: 'Day {n}',
+    christmasDayLong: 'Day {n} of the Twelve Days of Christmas',
+    christmasDayShort: 'Christmas, day {n}',
+    fastName: 'The Nativity Fast',
+    christmasName: 'The Twelve Days of Christmas',
+
+    todayHeading: "Today's reading",
+    readToday: "Read today's passage",
+    chooseDay: 'Choose a day',
+    chooseDayIntro: 'Read the passage for any day of the Nativity Fast and the Twelve Days of Christmas.',
+    untilNativity_one: '{n} day until the Nativity of Christ',
+    untilNativity_other: '{n} days until the Nativity of Christ',
+    nativityToday: 'Christ is born! Glorify Him!',
+    outOfSeasonHeading: 'The Nativity Fast begins on 15 November',
+    outOfSeasonText:
+      'Forty days of fasting, prayer and Scripture lead the Church to the Nativity of Christ. Until then, you can read any day of the Tree of Jesse.',
+    untilFast_one: '{n} day until the fast begins',
+    untilFast_other: '{n} days until the fast begins',
+    fastBeginsToday: 'The Nativity Fast begins today.',
+    progressLabel: 'Progress through the fast',
+    browseAll: 'Browse all readings',
+
+    dayNav: 'Days',
+    previousDay: 'Previous day',
+    nextDay: 'Next day',
+    readingPending: 'The reading for this day is being prepared.',
+    pagePending: 'This page is being prepared.',
+
+    notFoundTitle: 'Page not found',
+    notFoundText: 'The page you were looking for does not exist.',
+    backHome: 'Go to the home page',
+  },
+  fi: {
+    siteTitle: 'Iisain puu',
+    siteTagline: 'Päivittäiset lukukappaleet joulupaaston ajaksi',
+    skipToContent: 'Siirry sisältöön',
+    mainNav: 'Päävalikko',
+    navHome: 'Etusivu',
+    navCalendar: 'Kalenteri',
+    navReadings: 'Kaikki lukukappaleet',
+    navNativityFast: 'Joulupaasto',
+    navTreeOfJesse: 'Iisain puu',
+    navAbout: 'Tietoa',
+    switchLanguage: 'In English',
+    darkMode: 'Tumma tila',
+    footerSource: 'Lukusuunnitelma: Pohjois-Amerikan antiokialainen ortodoksinen arkkihiippakunta.',
+    footerAbout: 'Lähteet, tekijät ja saavutettavuus',
+
+    fastDayLong: 'Joulupaaston {n}. päivä',
+    fastDayShort: '{n}. päivä',
+    christmasDayLong: 'Joulun {n}. päivä',
+    christmasDayShort: 'Joulun {n}. päivä',
+    fastName: 'Joulupaasto',
+    christmasName: 'Joulun kaksitoista päivää',
+
+    todayHeading: 'Päivän lukukappale',
+    readToday: 'Lue päivän lukukappale',
+    chooseDay: 'Valitse päivä',
+    chooseDayIntro: 'Lue minkä tahansa joulupaaston tai joulun kahdentoista päivän lukukappale.',
+    untilNativity_one: '{n} päivä Kristuksen syntymän juhlaan',
+    untilNativity_other: '{n} päivää Kristuksen syntymän juhlaan',
+    nativityToday: 'Kristus syntyy, kiittäkää!',
+    outOfSeasonHeading: 'Joulupaasto alkaa 15. marraskuuta',
+    outOfSeasonText:
+      'Neljäkymmentä päivää paastoa, rukousta ja pyhien kirjoitusten lukemista valmistaa kirkkoa Kristuksen syntymän juhlaan. Sitä odotellessa voit lukea Iisain puun minkä tahansa päivän.',
+    untilFast_one: '{n} päivä joulupaaston alkuun',
+    untilFast_other: '{n} päivää joulupaaston alkuun',
+    fastBeginsToday: 'Joulupaasto alkaa tänään.',
+    progressLabel: 'Joulupaaston eteneminen',
+    browseAll: 'Selaa kaikkia lukukappaleita',
+
+    dayNav: 'Päivät',
+    previousDay: 'Edellinen päivä',
+    nextDay: 'Seuraava päivä',
+    readingPending: 'Tämän päivän lukukappaletta valmistellaan.',
+    pagePending: 'Tätä sivua valmistellaan.',
+
+    notFoundTitle: 'Sivua ei löytynyt',
+    notFoundText: 'Etsimääsi sivua ei ole olemassa.',
+    backHome: 'Siirry etusivulle',
+  },
+} as const;
+
+export type UiKey = keyof (typeof strings)['en'];
+
+export function useStrings(lang: Lang) {
+  const dict = strings[lang];
+  return function t(key: UiKey, n?: number): string {
+    return n === undefined ? dict[key] : dict[key].replace('{n}', String(n));
+  };
+}
+
+/** Picks `${key}_one` or `${key}_other` and fills in n. */
+export function plural(lang: Lang, key: string, n: number): string {
+  const dict = strings[lang] as Record<string, string>;
+  const form = new Intl.PluralRules(lang).select(n) === 'one' ? 'one' : 'other';
+  return (dict[`${key}_${form}`] ?? '').replace('{n}', String(n));
+}
+
+export function rawStrings(lang: Lang) {
+  return strings[lang];
+}
+
+const locales: Record<Lang, string> = { en: 'en-GB', fi: 'fi-FI' };
+
+/** "15 November" / "15. marraskuuta" — no year, since the dates repeat every year. */
+export function formatMonthDay(lang: Lang, month: number, day: number): string {
+  return new Intl.DateTimeFormat(locales[lang], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+    new Date(Date.UTC(2001, month - 1, day)),
+  );
+}
+
+export function locale(lang: Lang): string {
+  return locales[lang];
+}

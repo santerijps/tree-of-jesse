@@ -1,0 +1,61 @@
+---
+/** GitHub Pages serves this for unknown URLs. Bilingual, since the language is unknown. */
+import '../styles/base.css';
+import '../styles/tokens.css';
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/cinzel/600.css';
+import Ornament from '../components/Ornament.astro';
+import { base, pathFor } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+
+const en = useStrings('en');
+const fi = useStrings('fi');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · Sivua ei löytynyt</title>
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <script is:inline>
+      try {
+        const t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <main class="notfound">
+      <Ornament name="shoot" size={64} />
+      <section>
+        <h1>{en('notFoundTitle')}</h1>
+        <p>{en('notFoundText')}</p>
+        <p><a class="button" href={pathFor('en', { key: 'home' })}>{en('backHome')}</a></p>
+      </section>
+      <section lang="fi">
+        <h2>{fi('notFoundTitle')}</h2>
+        <p>{fi('notFoundText')}</p>
+        <p><a class="button" href={pathFor('fi', { key: 'home' })}>{fi('backHome')}</a></p>
+      </section>
+    </main>
+  </body>
+</html>
+
+<style>
+  .notfound {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-6);
+    min-height: 100vh;
+    padding: var(--gutter);
+    text-align: center;
+  }
+  section > * + * {
+    margin-top: var(--space-3);
+  }
+</style>

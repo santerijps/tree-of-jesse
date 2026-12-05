@@ -1,0 +1,107 @@
+/*
+ * Design tokens: "an illuminated manuscript by candlelight".
+ * Light = vellum and ink. Dark = candlelit night.
+ * Gold is decorative only; text-sized gold uses --gold-text.
+ */
+@layer tokens {
+  :root {
+    color-scheme: light;
+
+    /* Light palette */
+    --vellum: #f6eedc;
+    --vellum-deep: #ecdfc2;
+    --ink: #2b1d14;
+    --ink-soft: #5a4636;
+    --violet: #4b2a5c;
+    --cinnabar: #9e2b25;
+    --lapis: #1f3f73;
+    --gold: #b8892b;
+    --gold-text: #7a5a12;
+
+    /* Roles */
+    --bg: var(--vellum);
+    --bg-raised: #fbf6ea;
+    --bg-sunk: var(--vellum-deep);
+    --text: var(--ink);
+    --text-soft: var(--ink-soft);
+    --heading: var(--violet);
+    --link: var(--lapis);
+    --link-hover: var(--cinnabar);
+    --accent: var(--cinnabar);
+    --ornament: var(--gold);
+    --rule: color-mix(in srgb, var(--gold) 55%, transparent);
+    --focus: var(--lapis);
+    --focus-halo: var(--vellum);
+    --button-bg: var(--violet);
+    --button-text: #fbf6ea;
+    --button-bg-hover: #3a1f48;
+    --shadow: 0 1px 2px rgb(43 29 20 / 0.12), 0 6px 24px rgb(43 29 20 / 0.08);
+
+    /* Type */
+    --font-body: 'EB Garamond', 'Garamond', 'Georgia', serif;
+    --font-display: 'Cinzel', 'Trajan Pro', 'EB Garamond', serif;
+    --text-base: clamp(1.125rem, 1.05rem + 0.35vw, 1.3rem);
+    --leading: 1.6;
+    --measure: 68ch;
+
+    /* Space */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4.5rem;
+    --gutter: clamp(1rem, 4vw, 2.5rem);
+    --radius: 0.375rem;
+    --target: 2.75rem; /* 44px minimum for primary controls */
+  }
+
+  /* Dark palette ("candlelit"), defined twice: system preference and manual toggle. */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      color-scheme: dark;
+      --bg: #121a2b;
+      --bg-raised: #1a2338;
+      --bg-sunk: #0d1320;
+      --text: #f1e6cf;
+      --text-soft: #cdbfa4;
+      --heading: #e3c98f;
+      --link: #9cc0f0;
+      --link-hover: #f0b39c;
+      --accent: #f0a08f;
+      --ornament: #d9b36a;
+      --gold-text: #e3c98f;
+      --rule: color-mix(in srgb, #d9b36a 45%, transparent);
+      --focus: #f6d78b;
+      --focus-halo: #121a2b;
+      --button-bg: #e3c98f;
+      --button-text: #1a1206;
+      --button-bg-hover: #f3dcaa;
+      --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 24px rgb(0 0 0 / 0.35);
+    }
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --bg: #121a2b;
+    --bg-raised: #1a2338;
+    --bg-sunk: #0d1320;
+    --text: #f1e6cf;
+    --text-soft: #cdbfa4;
+    --heading: #e3c98f;
+    --link: #9cc0f0;
+    --link-hover: #f0b39c;
+    --accent: #f0a08f;
+    --ornament: #d9b36a;
+    --gold-text: #e3c98f;
+    --rule: color-mix(in srgb, #d9b36a 45%, transparent);
+    --focus: #f6d78b;
+    --focus-halo: #121a2b;
+    --button-bg: #e3c98f;
+    --button-text: #1a1206;
+    --button-bg-hover: #f3dcaa;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 24px rgb(0 0 0 / 0.35);
+  }
+}

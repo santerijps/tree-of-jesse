@@ -1,0 +1,92 @@
+---
+/**
+ * Root page: sends the visitor to /en/ or /fi/.
+ * Order: remembered choice → browser languages → English.
+ * Without JavaScript the two links are shown.
+ */
+import '../styles/base.css';
+import '../styles/tokens.css';
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/cinzel/600.css';
+import Ornament from '../components/Ornament.astro';
+import { base, pathFor } from '../i18n/routes';
+
+const site = Astro.site ?? new URL('https://santerijps.github.io');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Tree of Jesse · Iisain puu</title>
+    <meta name="description" content="Daily readings for the Nativity Fast · Päivittäiset lukukappaleet joulupaaston ajaksi" />
+    <link rel="alternate" hreflang="en" href={new URL(pathFor('en', { key: 'home' }), site).href} />
+    <link rel="alternate" hreflang="fi" href={new URL(pathFor('fi', { key: 'home' }), site).href} />
+    <link rel="alternate" hreflang="x-default" href={new URL(base, site).href} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <script is:inline define:vars={{ en: pathFor('en', { key: 'home' }), fi: pathFor('fi', { key: 'home' }) }}>
+      (function () {
+        var target = null;
+        try {
+          var saved = localStorage.getItem('lang');
+          if (saved === 'en' || saved === 'fi') target = saved;
+          var theme = localStorage.getItem('theme');
+          if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+        if (!target) {
+          var langs = navigator.languages || [navigator.language || ''];
+          for (var i = 0; i < langs.length; i++) {
+            var code = String(langs[i]).toLowerCase().slice(0, 2);
+            if (code === 'fi' || code === 'en') { target = code; break; }
+          }
+        }
+        location.replace(target === 'fi' ? fi : en);
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="picker">
+      <Ornament name="shoot" size={72} />
+      <h1>
+        <span lang="en">The Tree of Jesse</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span lang="fi">Iisain puu</span>
+      </h1>
+      <ul>
+        <li><a class="button" href={pathFor('en', { key: 'home' })} hreflang="en" lang="en">In English</a></li>
+        <li><a class="button" href={pathFor('fi', { key: 'home' })} hreflang="fi" lang="fi">Suomeksi</a></li>
+      </ul>
+    </main>
+  </body>
+</html>
+
+<style>
+  .picker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-5);
+    min-height: 100vh;
+    padding: var(--gutter);
+    text-align: center;
+  }
+  h1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 var(--space-3);
+  }
+  .sep {
+    color: var(--ornament);
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+  }
+</style>

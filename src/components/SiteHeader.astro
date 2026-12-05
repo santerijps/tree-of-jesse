@@ -1,0 +1,193 @@
+---
+import Ornament from './Ornament.astro';
+import { pathFor, otherLang, type Lang, type Route, type RouteKey } from '../i18n/routes';
+import { useStrings, type UiKey } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  route: Route;
+}
+const { lang, route } = Astro.props;
+const t = useStrings(lang);
+const other = otherLang(lang);
+
+const nav: { key: RouteKey; label: UiKey }[] = [
+  { key: 'home', label: 'navHome' },
+  { key: 'calendar', label: 'navCalendar' },
+  { key: 'readings', label: 'navReadings' },
+  { key: 'nativityFast', label: 'navNativityFast' },
+  { key: 'treeOfJesse', label: 'navTreeOfJesse' },
+];
+// Day pages belong under "All readings" for the current-page marker.
+const section: RouteKey =
+  route.key === 'fastDay' || route.key === 'christmasDay' ? 'readings' : route.key;
+---
+
+<header class="site-header">
+  <div class="wrap utility no-print">
+    <a
+      class="lang-switch"
+      href={pathFor(other, route)}
+      hreflang={other}
+      lang={other}
+      data-set-lang={other}
+    >
+      {t('switchLanguage')}
+    </a>
+    <!-- Icon-only toggle: the name comes from aria-label, the tooltip from title. -->
+    <button
+      type="button"
+      class="theme-toggle"
+      aria-pressed="false"
+      aria-label={t('darkMode')}
+      title={t('darkMode')}
+      data-theme-toggle
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="wrap brand">
+    <a class="brand-link" href={pathFor(lang, { key: 'home' })}>
+      <Ornament name="shoot" size={56} class="brand-mark" />
+      <span class="brand-text">
+        <span class="brand-title">{t('siteTitle')}</span>
+        <span class="brand-tagline">{t('siteTagline')}</span>
+      </span>
+    </a>
+  </div>
+
+  <nav class="wrap main-nav no-print" aria-label={t('mainNav')}>
+    <ul>
+      {
+        nav.map((item) => (
+          <li>
+            <a
+              href={pathFor(lang, { key: item.key })}
+              aria-current={section === item.key ? (route.key === item.key ? 'page' : 'true') : undefined}
+            >
+              {t(item.label)}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  <div class="wrap header-rule" aria-hidden="true">
+    <span class="rule"><Ornament name="flower" size={18} /></span>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    padding-top: var(--space-3);
+  }
+  .utility {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: 1rem;
+  }
+  .lang-switch,
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--target);
+    padding-inline: var(--space-3);
+    border-radius: var(--radius);
+  }
+  .lang-switch {
+    font-weight: 500;
+  }
+  .theme-toggle {
+    justify-content: center;
+    width: var(--target);
+    padding: 0;
+    border: 1px solid var(--rule);
+    background: transparent;
+    cursor: pointer;
+    color: var(--text);
+  }
+  /* Outline moon in light mode, filled gold moon in dark mode. */
+  .theme-toggle path {
+    fill: none;
+  }
+  .theme-toggle[aria-pressed='true'] {
+    background: color-mix(in srgb, var(--ornament) 18%, transparent);
+    border-color: var(--ornament);
+    color: var(--ornament);
+  }
+  .theme-toggle[aria-pressed='true'] path {
+    fill: currentColor;
+  }
+
+  .brand {
+    display: flex;
+    justify-content: center;
+    padding-block: var(--space-3) var(--space-4);
+  }
+  .brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    text-decoration: none;
+    color: inherit;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.4rem);
+    color: var(--heading);
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+  }
+  .brand-tagline {
+    font-style: italic;
+    color: var(--text-soft);
+    font-size: 1.05rem;
+  }
+
+  .main-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-1) var(--space-2);
+  }
+  .main-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--target);
+    padding-inline: var(--space-3);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+  }
+  .main-nav a:hover {
+    color: var(--link-hover);
+    border-bottom-color: currentColor;
+  }
+  .main-nav a[aria-current] {
+    color: var(--heading);
+    border-bottom-color: var(--ornament);
+  }
+  .header-rule .rule {
+    margin-block: var(--space-2) 0;
+  }
+</style>

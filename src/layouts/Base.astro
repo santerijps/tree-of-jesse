@@ -1,0 +1,104 @@
+---
+import '../styles/base.css';
+import '../styles/tokens.css';
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/eb-garamond/400-italic.css';
+import '@fontsource/eb-garamond/500.css';
+import '@fontsource/eb-garamond/600.css';
+import '@fontsource/cinzel/400.css';
+import '@fontsource/cinzel/600.css';
+
+// Preloaded so the header text is drawn in its final font on first paint (no reflow on swap).
+import cinzel400 from '@fontsource/cinzel/files/cinzel-latin-400-normal.woff2?url';
+import cinzel600 from '@fontsource/cinzel/files/cinzel-latin-600-normal.woff2?url';
+import garamond400 from '@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2?url';
+
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { base, languages, pathFor, type Lang, type Route } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  route: Route;
+  /** Page title, without the site name. Omit on the home page. */
+  title?: string;
+  description?: string;
+}
+
+const { lang, route, title, description } = Astro.props;
+const t = useStrings(lang);
+const fullTitle = title ? `${title} · ${t('siteTitle')}` : `${t('siteTitle')} · ${t('siteTagline')}`;
+const site = Astro.site ?? new URL('https://santerijps.github.io');
+const canonical = new URL(pathFor(lang, route), site).href;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description ?? t('siteTagline')} />
+    <link rel="canonical" href={canonical} />
+    {
+      languages.map((l) => (
+        <link rel="alternate" hreflang={l} href={new URL(pathFor(l, route), site).href} />
+      ))
+    }
+    <link rel="alternate" hreflang="x-default" href={new URL(base, site).href} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    {
+      [cinzel400, cinzel600, garamond400].map((href) => (
+        <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />
+      ))
+    }
+    <meta name="theme-color" content="#f6eedc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121a2b" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description ?? t('siteTagline')} />
+    <meta property="og:locale" content={lang === 'fi' ? 'fi_FI' : 'en_GB'} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+
+    <!-- Apply the saved theme before first paint to avoid a flash. -->
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t('skipToContent')}</a>
+    <SiteHeader lang={lang} route={route} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <SiteFooter lang={lang} />
+
+    <script>
+      import { initThemeToggle, initLanguageMemory } from '../lib/client';
+      initThemeToggle();
+      initLanguageMemory();
+    </script>
+  </body>
+</html>
+
+<style>
+  .skip-link {
+    position: absolute;
+    left: var(--space-4);
+    top: var(--space-4);
+    z-index: 10;
+    padding: var(--space-3) var(--space-4);
+    background: var(--button-bg);
+    color: var(--button-text);
+    font-weight: 600;
+    border-radius: var(--radius);
+    transform: translateY(-200%);
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+</style>

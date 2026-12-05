@@ -1,0 +1,9 @@
+---
+import DayView from '../../../views/DayView.astro';
+
+export function getStaticPaths() {
+  return Array.from({ length: 40 }, (_, i) => ({ params: { n: String(i + 1) } }));
+}
+---
+
+<DayView lang="fi" day={{ kind: 'fast', n: Number(Astro.params.n) }} />

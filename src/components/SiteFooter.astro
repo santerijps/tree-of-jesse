@@ -1,0 +1,35 @@
+---
+import Ornament from './Ornament.astro';
+import { pathFor, type Lang } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useStrings(lang);
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="rule" aria-hidden="true"><Ornament name="flower" size={16} /></span>
+    <p>{t('footerSource')}</p>
+    <p><a href={pathFor(lang, { key: 'about' })}>{t('footerAbout')}</a></p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    padding-block: 0 var(--space-6);
+    color: var(--text-soft);
+    font-size: 1rem;
+    text-align: center;
+  }
+  .site-footer .rule {
+    margin-top: 0;
+    margin-bottom: var(--space-4);
+  }
+  .site-footer p + p {
+    margin-top: var(--space-2);
+  }
+</style>

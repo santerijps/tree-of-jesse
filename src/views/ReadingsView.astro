@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import { dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+import { dayDate, dayLabel, stages } from '../lib/days';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useStrings(lang);
+---
+
+<Base lang={lang} route={{ key: 'readings' }} title={t('navReadings')}>
+  <div class="wrap">
+    <h1>{t('navReadings')}</h1>
+    {
+      stages.map((stage) => (
+        <section aria-labelledby={`stage-${stage.kind}-${stage.from}`}>
+          <h2 id={`stage-${stage.kind}-${stage.from}`}>{stage.title[lang]}</h2>
+          <ol class="day-list" start={stage.from}>
+            {Array.from({ length: stage.to - stage.from + 1 }, (_, i) => {
+              const day = { kind: stage.kind, n: stage.from + i };
+              return (
+                <li>
+                  <a href={pathFor(lang, dayRoute(day))}>{dayLabel(lang, day, 'short')}</a>
+                  <span class="date">{dayDate(lang, day)}</span>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      ))
+    }
+  </div>
+</Base>
+
+<style>
+  h1 {
+    margin-bottom: var(--space-5);
+  }
+  section + section {
+    margin-top: var(--space-6);
+  }
+  h2 {
+    margin-bottom: var(--space-3);
+  }
+  .day-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: var(--space-2) var(--space-5);
+  }
+  .day-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 var(--space-3);
+    min-height: var(--target);
+    border-bottom: 1px solid var(--rule);
+  }
+  .date {
+    color: var(--text-soft);
+    font-style: italic;
+  }
+</style>

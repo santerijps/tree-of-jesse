@@ -1,0 +1,26 @@
+{
+  "name": "tree-of-jesse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily Tree of Jesse readings for the Orthodox Nativity Fast, in English and Finnish.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/eb-garamond": "^5.3.0",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "24",
+    "typescript": "^6.0.3"
+  }
+}

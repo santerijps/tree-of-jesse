@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import Ornament from '../components/Ornament.astro';
+import { dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { useStrings } from '../i18n/ui';
+import { dayDate, dayLabel } from '../lib/days';
+import { neighbours, type SeasonDay } from '../lib/season';
+
+interface Props {
+  lang: Lang;
+  day: SeasonDay;
+}
+const { lang, day } = Astro.props;
+const t = useStrings(lang);
+const { prev, next } = neighbours(day);
+const label = dayLabel(lang, day);
+---
+
+<Base lang={lang} route={dayRoute(day)} title={label}>
+  <article class="wrap day">
+    <header class="day-header">
+      <p class="eyebrow">{dayDate(lang, day)}</p>
+      <h1>{label}</h1>
+    </header>
+
+    <div class="prose day-body">
+      <p>{t('readingPending')}</p>
+    </div>
+
+    <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
+
+    <nav class="day-nav no-print" aria-label={t('dayNav')}>
+      {
+        prev && (
+          <a class="button button--quiet" rel="prev" href={pathFor(lang, dayRoute(prev))}>
+            <span aria-hidden="true">←</span>
+            <span>
+              <span class="visually-hidden">{t('previousDay')}: </span>
+              {dayLabel(lang, prev, 'short')}
+            </span>
+          </a>
+        )
+      }
+      {
+        next && (
+          <a class="button button--quiet next" rel="next" href={pathFor(lang, dayRoute(next))}>
+            <span>
+              <span class="visually-hidden">{t('nextDay')}: </span>
+              {dayLabel(lang, next, 'short')}
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+        )
+      }
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .day-header {
+    text-align: center;
+    margin-bottom: var(--space-6);
+  }
+  .day-body {
+    margin-inline: auto;
+  }
+  .day-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-3);
+  }
+  .day-nav .next {
+    margin-left: auto;
+  }
+</style>

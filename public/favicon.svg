@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>The Tree of Jesse</title>
+  <circle cx="24" cy="24" r="23" fill="#4b2a5c"/>
+  <circle cx="24" cy="24" r="20.5" fill="none" stroke="#d9b36a" stroke-width="1.2"/>
+  <path d="M24 6l1.4 3.8 3.8 1.4-3.8 1.4L24 16.4l-1.4-3.8-3.8-1.4 3.8-1.4Z" fill="#f3dcaa"/>
+  <path d="M24 34c0-6 .4-10 0-15" fill="none" stroke="#d9b36a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 27c-4.5-1-7-3.6-7.8-7.2 4.4 0 7.1 2.7 7.8 7.2Z" fill="#d9b36a"/>
+  <path d="M24 23.5c3.6-1 6.2-3.6 6.7-6.7-3.8.2-6.1 2.9-6.7 6.7Z" fill="#d9b36a"/>
+  <path d="M16.5 42c1.6-2.4 2.4-5.4 2.4-8.6h10.2c0 3.2.8 6.2 2.4 8.6Z" fill="#f3dcaa"/>
+</svg>

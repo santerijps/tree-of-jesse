@@ -1,0 +1,207 @@
+---
+import Base from '../layouts/Base.astro';
+import Ornament from '../components/Ornament.astro';
+import { allSeasonDays } from '../lib/season';
+import { dayDate, dayLabel } from '../lib/days';
+import { dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { rawStrings, useStrings } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useStrings(lang);
+const s = rawStrings(lang);
+
+/** Everything the "today" script needs, rendered at build time in this page's language. */
+const days = Object.fromEntries(
+  allSeasonDays().map((d) => [
+    `${d.kind}-${d.n}`,
+    { label: dayLabel(lang, d), date: dayDate(lang, d), href: pathFor(lang, dayRoute(d)) },
+  ]),
+);
+const homeData = {
+  lang,
+  days,
+  strings: {
+    untilNativity_one: s.untilNativity_one,
+    untilNativity_other: s.untilNativity_other,
+    untilFast_one: s.untilFast_one,
+    untilFast_other: s.untilFast_other,
+    nativityToday: s.nativityToday,
+    fastBeginsToday: s.fastBeginsToday,
+  },
+};
+---
+
+<Base lang={lang} route={{ key: 'home' }}>
+  <div class="wrap home">
+    <section class="today" aria-labelledby="today-heading" data-today>
+      <!-- Shown without JavaScript, and replaced by the script below. -->
+      <div class="today-card" data-today-fallback>
+        <h1 id="today-heading">{t('chooseDay')}</h1>
+        <p class="lead">{t('chooseDayIntro')}</p>
+        <p>
+          <a class="button" href={pathFor(lang, { key: 'calendar' })}>{t('navCalendar')}</a>
+          <a class="button button--quiet" href={pathFor(lang, { key: 'readings' })}>{t('browseAll')}</a>
+        </p>
+      </div>
+
+      <template id="tpl-in-season">
+        <div class="today-card">
+          <Ornament name="flower" size={28} class="today-flower" />
+          <p class="eyebrow" data-slot="date"></p>
+          <h1 id="today-heading" data-slot="label"></h1>
+          <p class="cta-row">
+            <a class="button cta" data-slot="link">
+              {t('readToday')} <span aria-hidden="true">→</span>
+            </a>
+          </p>
+          <p class="countdown" data-slot="countdown"></p>
+          <div class="progress" data-slot="progress-wrap">
+            <span class="visually-hidden" id="progress-label">{t('progressLabel')}</span>
+            <progress max="40" aria-labelledby="progress-label" data-slot="progress"></progress>
+          </div>
+        </div>
+      </template>
+
+      <template id="tpl-out-of-season">
+        <div class="today-card">
+          <Ornament name="flower" size={28} class="today-flower" />
+          <h1 id="today-heading">{t('outOfSeasonHeading')}</h1>
+          <p class="lead">{t('outOfSeasonText')}</p>
+          <p class="countdown" data-slot="countdown"></p>
+          <p class="cta-row">
+            <a class="button" href={pathFor(lang, { key: 'calendar' })}>{t('chooseDay')}</a>
+          </p>
+        </div>
+      </template>
+    </section>
+
+    <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
+
+    <section class="intro prose" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">{t('navTreeOfJesse')}</h2>
+      <p class="lead">
+        <a href={pathFor(lang, { key: 'treeOfJesse' })}>{t('navTreeOfJesse')}</a> ·
+        <a href={pathFor(lang, { key: 'nativityFast' })}>{t('navNativityFast')}</a>
+      </p>
+    </section>
+  </div>
+
+  <script type="application/json" id="home-data" set:html={JSON.stringify(homeData)} />
+</Base>
+
+<script>
+  import { daysUntilNativity, daysUntilNextFast, seasonDayFor } from '../lib/season';
+
+  type HomeData = {
+    lang: string;
+    days: Record<string, { label: string; date: string; href: string }>;
+    strings: Record<string, string>;
+  };
+
+  const root = document.querySelector<HTMLElement>('[data-today]');
+  const dataEl = document.getElementById('home-data');
+  if (root && dataEl) {
+    const data = JSON.parse(dataEl.textContent ?? '{}') as HomeData;
+    const plural = (key: string, n: number) => {
+      const form = new Intl.PluralRules(data.lang).select(n) === 'one' ? 'one' : 'other';
+      return (data.strings[`${key}_${form}`] ?? '').replace('{n}', String(n));
+    };
+    const now = new Date();
+    const today = seasonDayFor(now);
+    const tpl = document.getElementById(today ? 'tpl-in-season' : 'tpl-out-of-season') as HTMLTemplateElement;
+    const card = tpl.content.cloneNode(true) as DocumentFragment;
+    const slot = <T extends HTMLElement>(name: string) => card.querySelector<T>(`[data-slot="${name}"]`);
+
+    if (today) {
+      const info = data.days[`${today.kind}-${today.n}`];
+      slot('date')!.textContent = info.date;
+      slot('label')!.textContent = info.label;
+      slot<HTMLAnchorElement>('link')!.href = info.href;
+      const until = daysUntilNativity(now);
+      if (today.kind === 'fast') {
+        slot('countdown')!.textContent = plural('untilNativity', until);
+        slot<HTMLProgressElement>('progress')!.value = today.n;
+      } else {
+        slot('countdown')!.textContent = today.n === 1 ? data.strings.nativityToday : '';
+        slot('progress-wrap')!.remove();
+      }
+    } else {
+      const until = daysUntilNextFast(now);
+      slot('countdown')!.textContent = until === 0 ? data.strings.fastBeginsToday : plural('untilFast', until);
+    }
+
+    root.querySelector('[data-today-fallback]')?.remove();
+    root.prepend(card);
+  }
+</script>
+
+<style>
+  .today {
+    display: flex;
+    justify-content: center;
+  }
+  .today-card {
+    width: 100%;
+    max-width: 40rem;
+    padding: var(--space-6) var(--space-5);
+    text-align: center;
+    background: var(--bg-raised);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    outline: 1px solid var(--rule);
+    outline-offset: -8px;
+  }
+  .today-card > * + * {
+    margin-top: var(--space-4);
+  }
+  .today-card :global(.today-flower) {
+    margin-inline: auto;
+    color: var(--ornament);
+  }
+  .lead {
+    font-size: 1.15em;
+  }
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+  }
+  .cta {
+    font-size: 1.2rem;
+    padding-inline: var(--space-6);
+  }
+  .countdown {
+    font-style: italic;
+    color: var(--text-soft);
+  }
+  .countdown:empty {
+    display: none;
+  }
+  progress {
+    width: min(100%, 20rem);
+    height: 0.6rem;
+    appearance: none;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--bg-sunk);
+    overflow: hidden;
+  }
+  progress::-webkit-progress-bar {
+    background: var(--bg-sunk);
+  }
+  progress::-webkit-progress-value {
+    background: var(--ornament);
+  }
+  progress::-moz-progress-bar {
+    background: var(--ornament);
+  }
+  .intro {
+    margin-inline: auto;
+    text-align: center;
+  }
+</style>
