@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Christ Child</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<rect x="0" y="0" width="128" height="128" fill="#f3dcaa" opacity="0.5"/>
+<path d="M33.85,128 L14,60 Q22,18 64,14 Q106,18 114,60 L94.15,128 Z" fill="#7d7262" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28,128 L28,76 Q30,38 64,36 Q98,38 100,76 L100,128 Z" fill="#1f1712" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64,0 L64,40 M60,0 L50,40 M68,0 L78,40" stroke="#f3dcaa" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+<polygon points="64,2 65.15,7.23 69.66,4.34 66.77,8.85 72,10 66.77,11.15 69.66,15.66 65.15,12.77 64,18 62.85,12.77 58.34,15.66 61.23,11.15 56,10 61.23,8.85 58.34,4.34 62.85,7.23" fill="#f3dcaa" stroke="#2b1d14" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30,98 L98,98 L94,114 L34,114 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34,104 L94,104" stroke="#7d7262" stroke-width="1.4"/>
+<path d="M40,96 C38,84 46,70 58,68 C72,66 86,80 90,96 Z" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48,74 Q60,70 80,80" fill="none" stroke="#7d7262" stroke-width="1.6" stroke-linecap="round"/><path d="M46,82 Q62,76 82,88" fill="none" stroke="#7d7262" stroke-width="1.6" stroke-linecap="round"/><path d="M48,90 Q64,84 80,94" fill="none" stroke="#7d7262" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="46" cy="66" r="14" fill="#d4a845" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><polygon points="43.9,57.58 43.74,53.2 48.26,53.2 48.1,57.58" fill="#b3362d"/><polygon points="37.58,68.1 33.2,68.26 33.2,63.74 37.58,63.9" fill="#b3362d"/><polygon points="54.42,63.9 58.8,63.74 58.8,68.26 54.42,68.1" fill="#b3362d"/>
+<g transform="translate(46 67) scale(0.68) translate(-64 -46)">
+<ellipse cx="64" cy="46" rx="9.5" ry="11.5" fill="#e2b48c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57.5,42.5 Q60,40.5 62.5,42.5 M65.5,42.5 Q68,40.5 70.5,42.5" fill="none" stroke="#7a4a26" stroke-width="1.2" stroke-linecap="round"/>
+<ellipse cx="60.5" cy="45" rx="1.3" ry="1.1" fill="#2b1d14"/>
+<ellipse cx="68.5" cy="45" rx="1.3" ry="1.1" fill="#2b1d14"/>
+<path d="M64,44 L63,50 L65,50.5" fill="none" stroke="#7a4a26" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61.8,53.2 Q64,54.2 66.2,53.2" fill="none" stroke="#b3362d" stroke-width="1.4" stroke-linecap="round"/></g>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

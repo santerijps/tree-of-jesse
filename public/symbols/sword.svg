@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Sword</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="64" r="56" fill="#b3362d" opacity="0.15"/>
+<path d="M58,40 L70,40 L70,104 L64,116 L58,104 Z" fill="#d7dbe0" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64,42 L64,108" stroke="#a5adb6" stroke-width="2.4"/>
+<path d="M60,46 L60,100" stroke="#fffaf0" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="38" y="32" width="52" height="9" rx="4.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38" cy="36.5" r="5.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="36.5" r="5.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="59" y="12" width="10" height="20" rx="2" fill="#7a4a26" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59,18 L69,16 M59,24 L69,22 M59,30 L69,28" stroke="#a0673a" stroke-width="1.6"/>
+<circle cx="64" cy="10" r="5.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="36.5" r="2.6" fill="#b3362d"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

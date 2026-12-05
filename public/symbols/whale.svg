@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Whale</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<rect x="0" y="0" width="128" height="128" fill="#9cc0e6" opacity="0.35"/>
+<path d="M8.03,46 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 L127.97,128 L0.02999999999999936,128 Z" fill="#2f5596" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M9.15,60 q8,-3 16,0 M80,72 q8,-3 16,0 M24,96 q8,-3 16,0 M70,112 q8,-3 16,0" fill="none" stroke="#9cc0e6" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M22,78 C24,58 50,50 72,56 C88,60 96,68 100,72 L114,58 C118,66 116,76 110,80 C116,84 118,94 114,102 L100,88 C92,96 76,102 58,100 C36,98 20,92 22,78 Z" fill="#5d7fa8" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24,82 C34,94 56,96 78,90 C86,88 94,84 100,80 C92,94 72,100 56,98 C38,97 26,92 24,82 Z" fill="#c9d8e8"/>
+<path d="M30,84 L34,92 M38,86 L42,94 M46,88 L50,96 M54,88 L58,96 M62,88 L66,96" stroke="#8aa3c0" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="36" cy="70" r="3.4" fill="#2b1d14"/>
+<circle cx="37" cy="69" r="1" fill="#fffaf0"/>
+<path d="M22,80 Q30,82 40,80" fill="none" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,82 C66,80 72,84 70,90 C62,90 60,86 60,82 Z" fill="#4b6a90" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50,52 C48,42 44,36 40,30 M50,52 C52,42 58,36 64,32 M50,52 C50,40 50,32 50,24" fill="none" stroke="#fffaf0" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

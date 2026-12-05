@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Ornament from '../components/Ornament.astro';
 import Passage from '../components/Passage.astro';
+import DaySymbol from '../components/DaySymbol.astro';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { useStrings } from '../i18n/ui';
 import { bookNames, parseRef } from '../lib/bible';
@@ -46,6 +47,7 @@ const nextLink = neighbour(next);
 <Base lang={lang} route={dayRoute(day)} title={`${dayLabel(lang, day, 'short')}: ${title}`}>
   <article class="wrap day" aria-labelledby="day-title">
     <header class="day-header">
+      <DaySymbol name={entry.symbol} size={160} class="header-symbol" loading="eager" />
       <p class="eyebrow">{dayLabel(lang, day)} · {dayDate(lang, day)}</p>
       <h1 id="day-title">{title}</h1>
       <p class="reference">{passage.reference}</p>
@@ -156,6 +158,18 @@ const nextLink = neighbour(next);
   }
   .day-header > * + * {
     margin-top: var(--space-3);
+  }
+  .day-header :global(.header-symbol) {
+    width: clamp(7.5rem, 30vw, 10rem);
+    height: auto;
+    margin: 0 auto var(--space-4);
+    filter: drop-shadow(0 4px 10px rgb(43 29 20 / 0.25));
+  }
+  @media print {
+    .day-header :global(.header-symbol) {
+      width: 3.2cm;
+      filter: none;
+    }
   }
   .reference {
     font-size: 1.2em;

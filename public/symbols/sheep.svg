@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Sheep</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<path d="M20.77,98 Q64,90 107.23,98 L120,128 L8,128 Z" fill="#8bb05a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48,90 L48,106 M58,92 L58,108 M78,92 L78,108 M88,88 L88,104" fill="none" stroke="#2b1d14" stroke-width="5.5" stroke-linecap="round"/>
+<circle cx="44" cy="64" r="11" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="58" cy="58" r="12" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="74" cy="58" r="12" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="88" cy="64" r="11" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="92" cy="78" r="10" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78" cy="84" r="12" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="62" cy="86" r="12" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="46" cy="80" r="11" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="66" cy="70" r="16" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66" cy="70" r="14" fill="#fffaf0"/>
+<path d="M28,58 C22,58 20,66 22,74 C24,82 34,84 38,78 C42,72 40,60 28,58 Z" fill="#3b2a20" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28,62 C20,58 14,60 12,64 C16,68 22,68 26,66 Z" fill="#3b2a20" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36,62 C42,58 46,58 48,62 C44,66 40,66 36,66 Z" fill="#3b2a20" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="32" cy="62" r="5" fill="#fffaf0" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="27" cy="69" r="1.8" fill="#fffaf0"/>
+<circle cx="35" cy="70" r="1.8" fill="#fffaf0"/>
+<path d="M29,78 Q31,80 33,78" fill="none" stroke="#fffaf0" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

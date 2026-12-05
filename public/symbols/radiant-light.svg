@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Radiant light</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="64" r="56" fill="#0e1530"/>
+<circle cx="64" cy="64" r="50" fill="#1f3366"/>
+<circle cx="64" cy="64" r="40" fill="#2f5596" opacity="0.7"/>
+<polygon points="62.26,44.08 64,10 65.74,44.08" fill="#f3dcaa" opacity="1"/><polygon points="67.82,44.37 74.35,25.36 70.51,45.09" fill="#e9b23c" opacity="0.85"/><polygon points="72.45,45.87 91,17.23 75.47,47.62" fill="#f3dcaa" opacity="1"/><polygon points="77.12,48.91 92.28,35.72 79.09,50.88" fill="#e9b23c" opacity="0.85"/><polygon points="80.38,52.53 110.77,37 82.13,55.55" fill="#f3dcaa" opacity="1"/><polygon points="82.91,57.49 102.64,53.65 83.63,60.18" fill="#e9b23c" opacity="0.85"/><polygon points="83.92,62.26 118,64 83.92,65.74" fill="#f3dcaa" opacity="1"/><polygon points="83.63,67.82 102.64,74.35 82.91,70.51" fill="#e9b23c" opacity="0.85"/><polygon points="82.13,72.45 110.77,91 80.38,75.47" fill="#f3dcaa" opacity="1"/><polygon points="79.09,77.12 92.28,92.28 77.12,79.09" fill="#e9b23c" opacity="0.85"/><polygon points="75.47,80.38 91,110.77 72.45,82.13" fill="#f3dcaa" opacity="1"/><polygon points="70.51,82.91 74.35,102.64 67.82,83.63" fill="#e9b23c" opacity="0.85"/><polygon points="65.74,83.92 64,118 62.26,83.92" fill="#f3dcaa" opacity="1"/><polygon points="60.18,83.63 53.65,102.64 57.49,82.91" fill="#e9b23c" opacity="0.85"/><polygon points="55.55,82.13 37,110.77 52.53,80.38" fill="#f3dcaa" opacity="1"/><polygon points="50.88,79.09 35.72,92.28 48.91,77.12" fill="#e9b23c" opacity="0.85"/><polygon points="47.62,75.47 17.23,91 45.87,72.45" fill="#f3dcaa" opacity="1"/><polygon points="45.09,70.51 25.36,74.35 44.37,67.82" fill="#e9b23c" opacity="0.85"/><polygon points="44.08,65.74 10,64 44.08,62.26" fill="#f3dcaa" opacity="1"/><polygon points="44.37,60.18 25.36,53.65 45.09,57.49" fill="#e9b23c" opacity="0.85"/><polygon points="45.87,55.55 17.23,37 47.62,52.53" fill="#f3dcaa" opacity="1"/><polygon points="48.91,50.88 35.72,35.72 50.88,48.91" fill="#e9b23c" opacity="0.85"/><polygon points="52.53,47.62 37,17.23 55.55,45.87" fill="#f3dcaa" opacity="1"/><polygon points="57.49,45.09 53.65,25.36 60.18,44.37" fill="#e9b23c" opacity="0.85"/>
+<circle cx="64" cy="64" r="22" fill="#f3dcaa" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64" cy="64" r="16" fill="#fffaf0"/>
+<path d="M64,52 L64,76 M52,64 L76,64" stroke="#e9b23c" stroke-width="3.4" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Mountain with a cave</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="64" r="56" fill="#9cc0e6" opacity="0.4"/>
+<path d="M9,128 L20,86 L34,62 L48,38 L58,26 Q64,20 70,26 L84,46 L96,62 L112,90 L119,128 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58,26 L52,44 L60,52 L54,72 M70,26 L78,48 L72,62 L80,80 M34,62 L42,72 M96,62 L88,74" fill="none" stroke="#7d7262" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52,30 Q64,18 76,32 L70,26 Q64,20 58,26 Z" fill="#fffaf0" opacity="0.8"/>
+<circle cx="30" cy="84" r="7" fill="#4f7a3a" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="76" r="6" fill="#4f7a3a" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="90" cy="78" r="6.5" fill="#4f7a3a" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="90" r="7" fill="#4f7a3a" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="98" r="6" fill="#4f7a3a" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46,110 L46,94 Q46,78 64,78 Q82,78 82,94 L82,110 Z" fill="#2b1d14" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54,110 L54,98 Q54,88 64,88 Q74,88 74,98 L74,110 Z" fill="#e9b23c" opacity="0.55"/>
+<polygon points="64,94 64.77,97.15 67.54,95.46 65.85,98.23 69,99 65.85,99.77 67.54,102.54 64.77,100.85 64,104 63.23,100.85 60.46,102.54 62.15,99.77 59,99 62.15,98.23 60.46,95.46 63.23,97.15" fill="#f3dcaa"/>
+<path d="M33.85,110 Q64,104 94.15,110 L120,128 L8,128 Z" fill="#8bb05a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

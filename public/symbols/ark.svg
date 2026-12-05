@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Ark of the Covenant</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="44" r="40" fill="#f3dcaa" opacity="0.6"/>
+<path d="M31,108 Q64,108 97,108 L120,128 L8,128 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58,52 C50,30 34,22 20,26 C28,32 34,40 36,52 Z" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54,48 C46,36 36,30 26,29 M48,50 C42,42 36,38 30,36" fill="none" stroke="#7a5a12" stroke-width="1.2"/>
+<circle cx="40" cy="48" r="5.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M70,52 C78,30 94,22 108,26 C100,32 94,40 92,52 Z" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74,48 C82,36 92,30 102,29 M80,50 C86,42 92,38 98,36" fill="none" stroke="#7a5a12" stroke-width="1.2"/>
+<circle cx="88" cy="48" r="5.5" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="26" y="52" width="76" height="8" rx="1.5" fill="#d4a845" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="60" width="68" height="36" fill="#e9b23c" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="66" width="56" height="24" fill="none" stroke="#7a5a12" stroke-width="1.6"/>
+<polygon points="64,72 65.77,76.23 70,78 65.77,79.77 64,84 62.23,79.77 58,78 62.23,76.23" fill="#7a5a12"/>
+<path d="M14,84 L114,84" fill="none" stroke="#2b1d14" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14,84 L114,84" fill="none" stroke="#a0673a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="96" width="8" height="10" fill="#7a5a12" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="88" y="96" width="8" height="10" fill="#7a5a12" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

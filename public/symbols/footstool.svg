@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Footstool</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="40" r="44" fill="#f3dcaa" opacity="0.45"/>
+<path d="M26.25,104 Q64,104 101.75,104 L120,128 L8,128 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26,64 L102,64 L108,74 L20,74 Z" fill="#b3362d" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30,60 Q64,52 98,60 L102,64 L26,64 Z" fill="#e0786a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="22" y="74" width="84" height="14" fill="#d4a845" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="32.83,78.17 31.8,81 32.83,83.83 30,82.8 27.17,83.83 28.2,81 27.17,78.17 30,79.2" fill="#7a5a12"/><polygon points="46.43,78.17 45.4,81 46.43,83.83 43.6,82.8 40.77,83.83 41.8,81 40.77,78.17 43.6,79.2" fill="#7a5a12"/><polygon points="60.03,78.17 59,81 60.03,83.83 57.2,82.8 54.37,83.83 55.4,81 54.37,78.17 57.2,79.2" fill="#7a5a12"/><polygon points="73.63,78.17 72.6,81 73.63,83.83 70.8,82.8 67.97,83.83 69,81 67.97,78.17 70.8,79.2" fill="#7a5a12"/><polygon points="87.23,78.17 86.2,81 87.23,83.83 84.4,82.8 81.57,83.83 82.6,81 81.57,78.17 84.4,79.2" fill="#7a5a12"/><polygon points="100.83,78.17 99.8,81 100.83,83.83 98,82.8 95.17,83.83 96.2,81 95.17,78.17 98,79.2" fill="#7a5a12"/>
+<path d="M28,88 L28,104 L36,104 L38,88 M90,88 L92,104 L100,104 L100,88" fill="#7a5a12" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="30" cy="64" r="2" fill="#e9b23c"/>
+<circle cx="98" cy="64" r="2" fill="#e9b23c"/>
+<path d="M40,20 l2,-5 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 Z M86,24 l1.4,-3.4 l1.4,3.4 l3.4,1.4 l-3.4,1.4 l-1.4,3.4 l-1.4,-3.4 l-3.4,-1.4 Z M64,34 l1.6,-4 l1.6,4 l4,1.6 l-4,1.6 l-1.6,4 l-1.6,-4 l-4,-1.6 Z" fill="#e9b23c"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

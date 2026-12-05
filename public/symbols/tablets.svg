@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Stone tablets</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="60" r="48" fill="#f3dcaa" opacity="0.5"/>
+<line x1="64" y1="64" x2="6.04" y2="48.47" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="12.04" y2="34" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="21.57" y2="21.57" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="34" y2="12.04" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="48.47" y2="6.04" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="64" y2="4" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="79.53" y2="6.04" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="94" y2="12.04" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="106.43" y2="21.57" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="115.96" y2="34" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/><line x1="64" y1="64" x2="121.96" y2="48.47" stroke="#e9b23c" stroke-width="2.2" opacity="0.55"/>
+<path d="M33,104 L33,44 Q33,30 47,30 Q61,30 61,44 L61,104 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M37,100 L37,45 Q37,34 47,34" fill="none" stroke="#c4b9a6" stroke-width="2" stroke-linecap="round"/>
+<line x1="39" y1="60" x2="55" y2="60" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="39" y1="69" x2="50" y2="69" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="39" y1="78" x2="55" y2="78" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="39" y1="87" x2="50" y2="87" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="39" y1="96" x2="55" y2="96" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><path d="M67,104 L67,44 Q67,30 81,30 Q95,30 95,44 L95,104 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71,100 L71,45 Q71,34 81,34" fill="none" stroke="#c4b9a6" stroke-width="2" stroke-linecap="round"/>
+<line x1="73" y1="60" x2="89" y2="60" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="73" y1="69" x2="84" y2="69" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="73" y1="78" x2="89" y2="78" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="73" y1="87" x2="84" y2="87" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/><line x1="73" y1="96" x2="89" y2="96" stroke="#7a5a12" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M28.49,108 Q64,100 99.51,108 L120,128 L8,128 Z" fill="#7d7262" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

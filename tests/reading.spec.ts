@@ -9,6 +9,14 @@ test.describe('reading page', () => {
     await expect(page.locator('.passage')).toContainText('Goliath');
   });
 
+  test('shows the day symbol as a decorative image', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/10/');
+    const img = page.locator('img.header-symbol');
+    await expect(img).toHaveAttribute('alt', '');
+    await expect(img).toHaveAttribute('src', '/tree-of-jesse/symbols/lion.svg');
+    expect(await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
+  });
+
   test('the illuminated initial keeps the first word whole', async ({ page }) => {
     await page.goto('/tree-of-jesse/en/day/1/');
     const first = page.locator('.has-initial').first();
@@ -46,6 +54,7 @@ test.describe('reading page', () => {
     await page.goto('/tree-of-jesse/fi/paiva/10/');
     await page.keyboard.press('ArrowRight');
     await expect(page).toHaveURL(/\/fi\/paiva\/11\/$/);
+    await page.waitForLoadState('load'); // the key handler is attached by the new page's script
     await page.keyboard.press('ArrowLeft');
     await expect(page).toHaveURL(/\/fi\/paiva\/10\/$/);
   });

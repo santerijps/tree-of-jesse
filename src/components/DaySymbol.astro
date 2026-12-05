@@ -1,0 +1,35 @@
+---
+/**
+ * A day's symbol (public/symbols/<name>.svg, made by scripts/build-symbols.ts).
+ * Decorative by default (alt=""): pages always show the symbol's name as text nearby.
+ * Renders nothing if the symbol has not been drawn yet.
+ */
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { base } from '../i18n/routes';
+
+interface Props {
+  name: string;
+  size: number;
+  alt?: string;
+  class?: string;
+  loading?: 'eager' | 'lazy';
+}
+const { name, size, alt = '', class: className, loading = 'lazy' } = Astro.props;
+// Builds run from the project root (bun run build / astro dev).
+const exists = existsSync(join(process.cwd(), 'public', 'symbols', `${name}.svg`));
+---
+
+{
+  exists && (
+    <img
+      class:list={['day-symbol', className]}
+      src={`${base}symbols/${name}.svg`}
+      width={size}
+      height={size}
+      alt={alt}
+      loading={loading}
+      decoding="async"
+    />
+  )
+}

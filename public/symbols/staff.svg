@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Moses' staff</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<path d="M14,100 L20,56 Q26,40 44,38 L70,36 Q92,38 98,56 L104,100 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30,60 L44,56 M80,52 L92,62 M26,84 L38,80 M88,86 L98,82" stroke="#7d7262" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M60,58 L66,58 L64,72 Z" fill="#2b1d14"/>
+<path d="M62,66 C60,80 52,90 44,100 L84,100 C76,90 68,80 66,66 Z" fill="#9cc0e6" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64,70 C63,82 60,90 56,98 M66,72 C68,84 72,92 76,98" fill="none" stroke="#fffaf0" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M18.42,100 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 q4,-4 8,0 t8,0 L117.58,128 L10.420000000000002,128 Z" fill="#2f5596" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28,110 q5,-3 10,0 M86,112 q5,-3 10,0" fill="none" stroke="#9cc0e6" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M90,18 L66,62" fill="none" stroke="#2b1d14" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M90,18 L66,62" fill="none" stroke="#7a4a26" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,18 Q96,10 104,14 Q108,20 102,24" fill="none" stroke="#2b1d14" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M90,18 Q96,10 104,14 Q108,20 102,24" fill="none" stroke="#7a4a26" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,54 l-6,-4 M58,60 l-8,0 M72,52 l4,-6" stroke="#e9b23c" stroke-width="2" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>

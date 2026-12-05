@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Throne</title>
+<defs>
+<clipPath id="inside"><circle cx="64" cy="64" r="55"/></clipPath>
+<radialGradient id="ground" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#f6eedc"/></radialGradient>
+</defs>
+<circle cx="64" cy="64" r="63" fill="#7a5a12"/>
+<circle cx="64" cy="64" r="61" fill="#d4a845"/>
+<circle cx="122.20" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="122.20" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="117.77" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="105.15" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="86.27" r="1.5" fill="#f3dcaa"/><circle cx="5.80" cy="64.00" r="1.5" fill="#f3dcaa"/><circle cx="10.23" cy="41.73" r="1.5" fill="#f3dcaa"/><circle cx="22.85" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="41.73" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="64.00" cy="5.80" r="1.5" fill="#f3dcaa"/><circle cx="86.27" cy="10.23" r="1.5" fill="#f3dcaa"/><circle cx="105.15" cy="22.85" r="1.5" fill="#f3dcaa"/><circle cx="117.77" cy="41.73" r="1.5" fill="#f3dcaa"/>
+<circle cx="64" cy="64" r="55.5" fill="url(#ground)" stroke="#7a5a12" stroke-width="1.5"/>
+<g clip-path="url(#inside)">
+<circle cx="64" cy="54" r="46" fill="#f3dcaa" opacity="0.45"/>
+<path d="M31,108 Q64,108 97,108 L120,128 L8,128 Z" fill="#a89c8a" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38,96 L90,96 L94,108 L34,108 Z" fill="#7a5a12" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40,26 Q64,10 88,26 L88,78 L40,78 Z" fill="#b3362d" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46,30 Q64,18 82,30 L82,72 L46,72 Z" fill="#e0786a" opacity="0.5"/>
+<polygon points="64,32 65.3,36.86 69.66,34.34 67.14,38.7 72,40 67.14,41.3 69.66,45.66 65.3,43.14 64,48 62.7,43.14 58.34,45.66 60.86,41.3 56,40 60.86,38.7 58.34,34.34 62.7,36.86" fill="#e9b23c" stroke="#2b1d14" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="22" width="9" height="76" rx="2" fill="#d4a845" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="87" y="22" width="9" height="76" rx="2" fill="#d4a845" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="36.5" cy="20" r="6" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="91.5" cy="20" r="6" fill="#e9b23c" stroke="#2b1d14" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28,76 Q64,70 100,76 L100,86 Q64,92 28,86 Z" fill="#2f5596" stroke="#2b1d14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30,86 L98,86 L96,96 L32,96 Z" fill="#d4a845" stroke="#2b1d14" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40" cy="91" r="2" fill="#7a5a12"/><circle cx="52" cy="91" r="2" fill="#7a5a12"/><circle cx="64" cy="91" r="2" fill="#7a5a12"/><circle cx="76" cy="91" r="2" fill="#7a5a12"/><circle cx="88" cy="91" r="2" fill="#7a5a12"/>
+<path d="M40,80 Q64,76 88,80" fill="none" stroke="#9cc0e6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<circle cx="64" cy="64" r="55.5" fill="none" stroke="#7a5a12" stroke-width="1.5"/>
+</svg>
