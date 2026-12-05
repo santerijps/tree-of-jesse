@@ -11,7 +11,8 @@
     "check": "astro check",
     "test": "playwright test",
     "passages": "bun scripts/build-passages.ts",
-    "symbols": "bun scripts/build-symbols.ts"
+    "symbols": "bun scripts/build-symbols.ts",
+    "review": "bun scripts/review.ts"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",

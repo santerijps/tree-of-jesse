@@ -10,6 +10,7 @@ import { dayDate, dayLabel } from '../lib/days';
 import { getPassage } from '../lib/passages';
 import { neighbours, type SeasonDay } from '../lib/season';
 import { findDay } from '../data/days';
+import { getEntry, render } from 'astro:content';
 
 interface Props {
   lang: Lang;
@@ -21,6 +22,10 @@ const { prev, next } = neighbours(day);
 const entry = findDay(day.kind, day.n);
 const passage = getPassage(lang, day);
 const title = entry.title[lang];
+
+const commentaryId = `${lang}/${day.kind === 'fast' ? 'day' : 'christmas'}-${String(day.n).padStart(2, '0')}`;
+const commentary = await getEntry('commentary', commentaryId);
+const Commentary = commentary ? (await render(commentary)).Content : null;
 
 const words = passage.sections.flatMap((s) => s.verses).reduce((n, v) => n + v.text.split(/\s+/).length, 0);
 const minutes = Math.max(1, Math.round(words / 180));
@@ -102,6 +107,21 @@ const nextLink = neighbour(next);
         {t('bibleText')}: {passage.sources.map((s) => t(`source_${s}`)).join(' · ')}
       </p>
     </div>
+
+    {
+      Commentary && (
+        <section class="commentary" aria-labelledby="commentary-heading">
+          <span class="rule" aria-hidden="true">
+            <Ornament name="flower" size={18} />
+          </span>
+          <h2 id="commentary-heading">{t('commentaryHeading')}</h2>
+          {!commentary?.data.reviewed && <p class="draft-note">{t('commentaryDraft')}</p>}
+          <div class="prose">
+            <Commentary />
+          </div>
+        </section>
+      )
+    }
 
     <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
 
@@ -268,6 +288,39 @@ const nextLink = neighbour(next);
     color: var(--text-soft);
   }
 
+  .commentary {
+    max-width: var(--measure);
+    margin: var(--space-6) auto 0;
+  }
+  .commentary h2 {
+    text-align: center;
+    margin-top: var(--space-5);
+  }
+  .draft-note {
+    margin-top: var(--space-4);
+    padding: var(--space-2) var(--space-4);
+    border-left: 3px solid var(--ornament);
+    background: var(--bg-sunk);
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--text-soft);
+  }
+  .commentary .prose {
+    margin-top: var(--space-4);
+  }
+  .commentary .prose :global(h3) {
+    margin-top: var(--space-5);
+    font-size: 1.15rem;
+  }
+  .commentary .prose :global(* + p) {
+    margin-top: var(--space-3);
+  }
+  .commentary .prose :global(blockquote) {
+    margin: var(--space-4) 0;
+    padding-left: var(--space-4);
+    border-left: 2px solid var(--ornament);
+    font-style: italic;
+  }
   .day-nav {
     max-width: 52rem;
     margin-inline: auto;

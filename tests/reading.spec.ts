@@ -17,6 +17,23 @@ test.describe('reading page', () => {
     expect(await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
   });
 
+  test('shows the commentary after the text, marked as a draft until reviewed', async ({ page }) => {
+    await page.goto('/tree-of-jesse/fi/paiva/6/');
+    const section = page.getByRole('region', { name: 'Lukukappaleesta' });
+    await expect(section).toBeVisible();
+    await expect(section.getByRole('heading', { level: 3 })).toHaveText([
+      'Kertomus lyhyesti',
+      'Miten se viittaa Kristukseen',
+      'Symboli',
+    ]);
+    await expect(section.getByText(/luonnos/)).toBeVisible();
+  });
+
+  test('a day without a commentary has no commentary section', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/30/');
+    await expect(page.getByRole('heading', { name: 'About this reading' })).toHaveCount(0);
+  });
+
   test('the illuminated initial keeps the first word whole', async ({ page }) => {
     await page.goto('/tree-of-jesse/en/day/1/');
     const first = page.locator('.has-initial').first();

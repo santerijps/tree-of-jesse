@@ -58,7 +58,7 @@ export const days: DayEntry[] = [
 
   // Noah and the Patriarchs
   fast(4, 'rainbow', ['Noah', 'Nooa'], ['a rainbow', 'sateenkaari'], ['GEN 6:9-22', 'GEN 7', 'GEN 8']),
-  fast(5, 'stars', ['Abraham', 'Abraham'], ['a sky full of stars', 'tähtitaivas'], [
+  fast(5, 'stars', ['Abraham', 'Aabraham'], ['a sky full of stars', 'tähtitaivas'], [
     'GEN 12:1-7',
     'GEN 15:1-6',
     'GEN 17:1-9',
