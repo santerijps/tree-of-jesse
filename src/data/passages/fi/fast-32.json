@@ -38,6 +38,7 @@
         {
           "c": 40,
           "v": 6,
+          "p": true,
           "text": "Ja polttouhrialttari sijoita asumuksen, ilmestysmajan, oven eteen."
         },
         {
@@ -53,6 +54,7 @@
         {
           "c": 40,
           "v": 9,
+          "p": true,
           "text": "Ota sitten voiteluöljyä ja voitele asumus ja kaikki, mitä siinä on, ja pyhitä se kalustoineen, että se tulisi pyhäksi."
         },
         {
@@ -68,6 +70,7 @@
         {
           "c": 40,
           "v": 12,
+          "p": true,
           "text": "Tuo sitten Aaron poikineen ilmestysmajan ovelle ja pese heidät vedellä."
         },
         {
@@ -93,6 +96,7 @@
         {
           "c": 40,
           "v": 17,
+          "p": true,
           "text": "Ja asumus pystytettiin toisen vuoden ensimmäisessä kuussa, kuukauden ensimmäisenä päivänä."
         },
         {
@@ -128,6 +132,7 @@
         {
           "c": 40,
           "v": 24,
+          "p": true,
           "text": "Ja hän asetti seitsenhaaraisen lampun ilmestysmajaan, vastapäätä pöytää, asumuksen eteläsivulle,"
         },
         {
@@ -178,6 +183,7 @@
         {
           "c": 40,
           "v": 34,
+          "p": true,
           "text": "Sitten pilvi peitti ilmestysmajan, ja Herran kirkkaus täytti asumuksen;"
         },
         {
@@ -235,6 +241,7 @@
         {
           "c": 8,
           "v": 6,
+          "p": true,
           "text": "Ja papit toivat Herran liitonarkin paikoilleen temppelin kuoriin, kaikkeinpyhimpään, kerubien siipien alle."
         },
         {
@@ -265,6 +272,7 @@
         {
           "c": 8,
           "v": 12,
+          "p": true,
           "text": "Silloin Salomo sanoi: \"Herra on sanonut tahtovansa asua pimeässä."
         },
         {
@@ -275,6 +283,7 @@
         {
           "c": 8,
           "v": 14,
+          "p": true,
           "text": "Sitten kuningas käänsi kasvonsa ja siunasi koko Israelin seurakunnan; ja koko Israelin seurakunta seisoi."
         },
         {
@@ -290,6 +299,7 @@
         {
           "c": 8,
           "v": 17,
+          "p": true,
           "text": "Ja minun isäni Daavid aikoi rakentaa temppelin Herran, Israelin Jumalan, nimelle."
         },
         {
@@ -315,6 +325,7 @@
         {
           "c": 8,
           "v": 22,
+          "p": true,
           "text": "Sitten Salomo astui Herran alttarin eteen koko Israelin seurakunnan nähden, ojensi kätensä taivasta kohti"
         },
         {
@@ -335,6 +346,7 @@
         {
           "c": 8,
           "v": 26,
+          "p": true,
           "text": "Niin toteutukoot nyt, Israelin Jumala, sinun sanasi, jotka puhuit palvelijallesi Daavidille, minun isälleni."
         },
         {
@@ -360,6 +372,7 @@
         {
           "c": 8,
           "v": 31,
+          "p": true,
           "text": "Jos joku rikkoo lähimmäistänsä vastaan ja hänet pannaan valalle ja vannotetaan, ja jos hän tulee ja vannoo sinun alttarisi edessä tässä temppelissä,"
         },
         {
@@ -370,6 +383,7 @@
         {
           "c": 8,
           "v": 33,
+          "p": true,
           "text": "Jos vihollinen voittaa sinun kansasi, Israelin, sentähden että he ovat tehneet syntiä sinua vastaan, mutta he palajavat sinun tykösi, kiittävät sinun nimeäsi, rukoilevat sinua ja anovat sinulta armoa tässä temppelissä,"
         },
         {
@@ -380,6 +394,7 @@
         {
           "c": 8,
           "v": 35,
+          "p": true,
           "text": "Jos taivas suljetaan, niin ettei tule sadetta, koska he ovat tehneet syntiä sinua vastaan, mutta he rukoilevat kääntyneinä tähän paikkaan päin, ja kiittävät sinun nimeäsi ja kääntyvät synnistään, koska sinä kuulet heitä,"
         },
         {
@@ -390,6 +405,7 @@
         {
           "c": 8,
           "v": 37,
+          "p": true,
           "text": "Jos maahan tulee nälänhätä, rutto, jos tulee nokitähkä ja viljanruoste, jos tulevat heinäsirkat ja tuhosirkat, jos vihollinen ahdistaa sitä maassa, jossa sen portit ovat, jos tulee mikä tahansa vitsaus tai vaiva,"
         },
         {
@@ -410,6 +426,7 @@
         {
           "c": 8,
           "v": 41,
+          "p": true,
           "text": "Myös jos joku muukalainen, joka ei ole sinun kansaasi Israelia, tulee kaukaisesta maasta sinun nimesi tähden-"
         },
         {
@@ -425,6 +442,7 @@
         {
           "c": 8,
           "v": 44,
+          "p": true,
           "text": "Jos sinun kansasi lähtee sotaan vihollistansa vastaan sitä tietä, jota sinä heidät lähetät, ja he rukoilevat Herraa kääntyneinä tähän kaupunkiin päin, jonka sinä olet valinnut, ja tähän temppeliin päin, jonka minä olen sinun nimellesi rakentanut,"
         },
         {
@@ -460,6 +478,7 @@
         {
           "c": 8,
           "v": 51,
+          "p": true,
           "text": "Sillä ovathan he sinun kansasi ja sinun perintöosasi, jonka olet vienyt pois Egyptistä, rautapätsistä."
         },
         {
@@ -475,6 +494,7 @@
         {
           "c": 8,
           "v": 54,
+          "p": true,
           "text": "Ja kun Salomo oli lakannut rukoilemasta ja anomasta Herralta kaikkea tätä, nousi hän Herran alttarin edestä, jossa hän oli ollut polvillaan kädet ojennettuina taivasta kohti,"
         },
         {
@@ -500,6 +520,7 @@
         {
           "c": 8,
           "v": 59,
+          "p": true,
           "text": "Ja olkoot nämä minun sanani, joilla minä olen armoa anonut Herran edessä, päivät ja yöt likellä Herraa, meidän Jumalaamme, että hän hankkisi oikeuden palvelijallensa ja kansallensa Israelille, kunkin päivän tarpeen mukaan,"
         },
         {
@@ -510,11 +531,13 @@
         {
           "c": 8,
           "v": 61,
+          "p": true,
           "text": "Ja antautukaa te ehyin sydämin Herralle, Jumalallenne, niin että vaellatte hänen säädöksiensä mukaan ja noudatatte hänen käskyjänsä samoin kuin nytkin.\""
         },
         {
           "c": 8,
           "v": 62,
+          "p": true,
           "text": "Sitten kuningas ja koko Israel hänen kanssansa uhrasivat teurasuhrin Herran edessä."
         },
         {
@@ -530,6 +553,7 @@
         {
           "c": 8,
           "v": 65,
+          "p": true,
           "text": "Näin Salomo siihen aikaan vietti juhlaa, ja koko Israel hänen kanssansa, Herran, meidän Jumalamme, edessä seitsemän päivää ja vielä toiset seitsemän päivää, yhteensä neljätoista päivää. Se oli suuri kokous, johon kokoonnuttiin aina sieltä, mistä mennään Hamatiin, ja aina Egyptin purolta asti."
         },
         {

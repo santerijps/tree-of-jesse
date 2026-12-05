@@ -18,6 +18,7 @@
         {
           "c": 6,
           "v": 30,
+          "p": true,
           "text": "Mutta Mooses vastasi Herran edessä: \"Katso, minä olen huuliltani ympärileikkaamaton, kuinka siis farao kuulisi minua?\""
         },
         {
@@ -48,6 +49,7 @@
         {
           "c": 7,
           "v": 6,
+          "p": true,
           "text": "Ja Mooses ja Aaron tekivät, niinkuin Herra oli heitä käskenyt; niin he tekivät."
         }
       ]
@@ -90,6 +92,7 @@
         {
           "c": 7,
           "v": 20,
+          "p": true,
           "text": "Ja Mooses ja Aaron tekivät, niinkuin Herra oli käskenyt. Hän kohotti sauvan ja löi Niilivirran veteen faraon ja hänen palvelijainsa nähden; ja kaikki vesi, joka virrassa oli, muuttui vereksi."
         },
         {
@@ -155,26 +158,31 @@
         {
           "c": 8,
           "v": 8,
+          "p": true,
           "text": "Niin farao kutsui Mooseksen ja Aaronin ja sanoi: \"Rukoilkaa Herraa, että hän ottaisi pois sammakot vaivaamasta minua ja minun kansaani, niin minä päästän kansan uhraamaan Herralle\"."
         },
         {
           "c": 8,
           "v": 9,
+          "p": true,
           "text": "Mooses sanoi faraolle: \"Suvaitse määrätä minulle aika, jonka kuluessa minun on rukoiltava, sinun itsesi, sinun palvelijaisi ja kansasi puolesta, sammakot hävitettäviksi luotasi ja taloistasi, niin että niitä jää ainoastaan Niilivirtaan\"."
         },
         {
           "c": 8,
           "v": 10,
+          "p": true,
           "text": "Hän vastasi: \"Huomiseksi\". Niin Mooses sanoi: \"Tapahtukoon, niinkuin sanoit, tietääksesi, ettei kukaan ole niinkuin Herra, meidän Jumalamme."
         },
         {
           "c": 8,
           "v": 11,
+          "p": true,
           "text": "Sammakot katoavat luotasi ja taloistasi ja sinun palvelijaisi ja kansasi luota, ja niitä jää ainoastaan Niilivirtaan.\""
         },
         {
           "c": 8,
           "v": 12,
+          "p": true,
           "text": "Niin Mooses ja Aaron lähtivät faraon luota. Ja Mooses huusi Herran puoleen sammakkojen tähden, jotka hän oli pannut faraon vaivaksi."
         },
         {
@@ -244,6 +252,7 @@
         {
           "c": 12,
           "v": 7,
+          "p": true,
           "text": "Ja he ottakoot sen verta ja sivelkööt sillä molemmat pihtipielet ja ovenpäällisen niissä taloissa, joissa he sitä syövät."
         },
         {
@@ -291,6 +300,7 @@
         {
           "c": 12,
           "v": 29,
+          "p": true,
           "text": "Ja puoliyön aikana tapahtui, että Herra surmasi kaikki Egyptin maan esikoiset, valtaistuimellaan istuvan faraon esikoisesta vankikuopassa olevan vangin esikoiseen asti, ynnä kaikki karjan esikoiset."
         },
         {

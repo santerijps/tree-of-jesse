@@ -23,11 +23,13 @@
         {
           "c": 7,
           "v": 12,
+          "p": true,
           "text": "But Ahaz said, “I won’t ask. I won’t tempt the LORD.”"
         },
         {
           "c": 7,
           "v": 13,
+          "p": true,
           "text": "He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?"
         },
         {
@@ -65,6 +67,7 @@
         {
           "c": 8,
           "v": 3,
+          "p": true,
           "text": "I went to the prophetess, and she conceived, and bore a son. Then the LORD said to me, “Call his name ‘Maher Shalal Hash Baz.’"
         },
         {
@@ -87,6 +90,7 @@
         {
           "c": 8,
           "v": 9,
+          "p": true,
           "text": "Make an uproar, you peoples, and be broken in pieces! Listen, all you from far countries: dress for battle, and be shattered! Dress for battle, and be shattered!"
         },
         {

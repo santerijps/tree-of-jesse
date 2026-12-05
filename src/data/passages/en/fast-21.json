@@ -33,6 +33,7 @@
         {
           "c": 17,
           "v": 5,
+          "p": true,
           "text": "He had a helmet of bronze on his head, and he wore a coat of mail; and the weight of the coat was five thousand shekels of bronze."
         },
         {
@@ -53,6 +54,7 @@
         {
           "c": 17,
           "v": 9,
+          "p": true,
           "text": "If he is able to fight with me and kill me, then will we be your servants; but if I prevail against him and kill him, then you will be our servants and serve us.”"
         },
         {
@@ -63,6 +65,7 @@
         {
           "c": 17,
           "v": 11,
+          "p": true,
           "text": "When Saul and all Israel heard those words of the Philistine, they were dismayed and greatly afraid."
         }
       ]
@@ -80,11 +83,13 @@
         {
           "c": 17,
           "v": 33,
+          "p": true,
           "text": "Saul said to David, “You are not able to go against this Philistine to fight with him; for you are but a youth, and he a man of war from his youth.”"
         },
         {
           "c": 17,
           "v": 34,
+          "p": true,
           "text": "David said to Saul, “Your servant was keeping his father’s sheep; and when a lion or a bear came and took a lamb out of the flock,"
         },
         {
@@ -105,6 +110,7 @@
         {
           "c": 17,
           "v": 38,
+          "p": true,
           "text": "Saul dressed David with his clothing. He put a helmet of bronze on his head, and he clad him with a coat of mail."
         },
         {
@@ -115,6 +121,7 @@
         {
           "c": 17,
           "v": 40,
+          "p": true,
           "text": "He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine."
         },
         {
@@ -140,6 +147,7 @@
         {
           "c": 17,
           "v": 45,
+          "p": true,
           "text": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied."
         },
         {
@@ -155,6 +163,7 @@
         {
           "c": 17,
           "v": 48,
+          "p": true,
           "text": "When the Philistine arose, and walked and came near to meet David, David hurried and ran toward the army to meet the Philistine."
         },
         {
@@ -175,6 +184,7 @@
         {
           "c": 17,
           "v": 52,
+          "p": true,
           "text": "The men of Israel and of Judah arose and shouted, and pursued the Philistines as far as Gai and to the gates of Ekron. The wounded of the Philistines fell down by the way to Shaaraim, even to Gath and to Ekron."
         },
         {

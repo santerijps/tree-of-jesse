@@ -18,6 +18,7 @@
         {
           "c": 2,
           "v": 21,
+          "p": true,
           "text": "Kun sitten kahdeksan päivää oli kulunut ja lapsi oli ympärileikattava, annettiin hänelle nimi Jeesus, jonka enkeli oli hänelle antanut, ennenkuin hän sikisi äitinsä kohdussa."
         }
       ]
@@ -40,6 +41,7 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "Ja Abram lankesi kasvoilleen, ja Jumala puhui hänelle sanoen:"
         },
         {
@@ -70,6 +72,7 @@
         {
           "c": 17,
           "v": 9,
+          "p": true,
           "text": "Ja Jumala sanoi Aabrahamille: \"Mutta sinä pidä minun liittoni, sinä ja sinun jälkeläisesi, sukupolvesta sukupolveen."
         },
         {

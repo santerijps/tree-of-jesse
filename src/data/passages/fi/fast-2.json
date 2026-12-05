@@ -38,6 +38,7 @@
         {
           "c": 2,
           "v": 9,
+          "p": true,
           "text": "Ja Herra Jumala kasvatti maasta kaikkinaisia puita, ihania nähdä ja hyviä syödä, ja elämän puun keskelle paratiisia, niin myös hyvän-ja pahantiedon puun."
         },
         {
@@ -83,6 +84,7 @@
         {
           "c": 2,
           "v": 18,
+          "p": true,
           "text": "Ja Herra Jumala sanoi: \"Ei ole ihmisen hyvä olla yksinänsä, minä teen hänelle avun, joka on hänelle sopiva\"."
         },
         {
@@ -103,6 +105,7 @@
         {
           "c": 2,
           "v": 22,
+          "p": true,
           "text": "Ja Herra Jumala rakensi vaimon siitä kylkiluusta, jonka hän oli ottanut miehestä, ja toi hänet miehen luo."
         },
         {

@@ -33,16 +33,19 @@
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "Ja hän riensi Eelin tykö ja sanoi: \"Tässä olen, sinä kutsuit minua\". Mutta hän vastasi: \"En minä kutsunut; pane jälleen maata\". Ja hän meni ja pani maata."
         },
         {
           "c": 3,
           "v": 6,
+          "p": true,
           "text": "Mutta Herra kutsui taas Samuelia; ja Samuel nousi ja meni Eelin tykö ja sanoi: \"Tässä olen, sinä kutsuit minua\". Mutta tämä vastasi: \"En minä kutsunut, poikani; pane jälleen maata\"."
         },
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "Mutta Samuel ei silloin vielä tuntenut Herraa, eikä Herran sana ollut vielä ilmestynyt hänelle."
         },
         {
@@ -53,6 +56,7 @@
         {
           "c": 3,
           "v": 9,
+          "p": true,
           "text": "Ja Eeli sanoi Samuelille: \"Mene ja pane maata; ja jos sinua vielä kutsutaan, niin sano: 'Puhu, Herra; palvelijasi kuulee'\". Samuel meni ja pani maata sijallensa."
         },
         {
@@ -63,6 +67,7 @@
         {
           "c": 3,
           "v": 11,
+          "p": true,
           "text": "Ja Herra sanoi Samuelille: \"Katso, minä teen Israelissa sellaisen teon, että joka sen kuulee, sen molemmat korvat soivat."
         },
         {
@@ -83,6 +88,7 @@
         {
           "c": 3,
           "v": 15,
+          "p": true,
           "text": "Ja Samuel makasi aamuun asti ja avasi sitten Herran huoneen ovet. Eikä Samuel uskaltanut kertoa Eelille sitä ilmestystä."
         },
         {
@@ -93,16 +99,19 @@
         {
           "c": 3,
           "v": 17,
+          "p": true,
           "text": "Hän sanoi: \"Mikä oli asia, josta hän sinulle puhui? Älä salaa sitä minulta. Jumala rangaiskoon sinua nyt ja vasta, jos salaat minulta mitään siitä, mitä hän sinulle puhui.\""
         },
         {
           "c": 3,
           "v": 18,
+          "p": true,
           "text": "Niin Samuel kertoi hänelle kaiken eikä salannut häneltä mitään. Mutta hän sanoi: \"Hän on Herra; hän tehköön, minkä hyväksi näkee\"."
         },
         {
           "c": 3,
           "v": 19,
+          "p": true,
           "text": "Ja Samuel kasvoi, ja Herra oli hänen kanssansa eikä antanut yhdenkään sanoistansa varista maahan."
         },
         {

@@ -38,6 +38,7 @@
         {
           "c": 1,
           "v": 13,
+          "p": true,
           "text": "The Egyptians ruthlessly made the children of Israel serve,"
         },
         {
@@ -48,6 +49,7 @@
         {
           "c": 1,
           "v": 15,
+          "p": true,
           "text": "The king of Egypt spoke to the Hebrew midwives, of whom the name of the one was Shiphrah, and the name of the other Puah,"
         },
         {
@@ -68,11 +70,13 @@
         {
           "c": 1,
           "v": 19,
+          "p": true,
           "text": "The midwives said to Pharaoh, “Because the Hebrew women aren’t like the Egyptian women; for they are vigorous and give birth before the midwife comes to them.”"
         },
         {
           "c": 1,
           "v": 20,
+          "p": true,
           "text": "God dealt well with the midwives, and the people multiplied, and grew very mighty."
         },
         {
@@ -125,21 +129,25 @@
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "Then his sister said to Pharaoh’s daughter, “Should I go and call a nurse for you from the Hebrew women, that she may nurse the child for you?”"
         },
         {
           "c": 2,
           "v": 8,
+          "p": true,
           "text": "Pharaoh’s daughter said to her, “Go.” The young woman went and called the child’s mother."
         },
         {
           "c": 2,
           "v": 9,
+          "p": true,
           "text": "Pharaoh’s daughter said to her, “Take this child away, and nurse him for me, and I will give you your wages.” The woman took the child, and nursed him."
         },
         {
           "c": 2,
           "v": 10,
+          "p": true,
           "text": "The child grew, and she brought him to Pharaoh’s daughter, and he became her son. She named him Moses, and said, “Because I drew him out of the water.”"
         }
       ]

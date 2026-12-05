@@ -18,6 +18,7 @@
         {
           "c": 18,
           "v": 2,
+          "p": true,
           "text": "Niin Elia meni näyttäytymään Ahabille. Mutta Samariassa oli kova nälänhätä."
         },
         {
@@ -38,6 +39,7 @@
         {
           "c": 18,
           "v": 6,
+          "p": true,
           "text": "Ja he jakoivat keskenään kuljettavansa maan. Ahab kulki toista tietä yksinänsä, ja Obadja kulki toista tietä yksinänsä."
         },
         {
@@ -48,11 +50,13 @@
         {
           "c": 18,
           "v": 8,
+          "p": true,
           "text": "Tämä vastasi hänelle: \"Minä. Mene ja sano herrallesi: 'Katso, Elia on täällä'.\""
         },
         {
           "c": 18,
           "v": 9,
+          "p": true,
           "text": "Niin hän sanoi: \"Mitä minä olen rikkonut, koska annat palvelijasi Ahabin käsiin, hänen surmattavakseen?"
         },
         {
@@ -83,6 +87,7 @@
         {
           "c": 18,
           "v": 15,
+          "p": true,
           "text": "Mutta Elia sanoi: \"Niin totta kuin Herra Sebaot elää, jonka edessä minä seison, minä näyttäydyn tänä päivänä hänelle\"."
         },
         {
@@ -93,11 +98,13 @@
         {
           "c": 18,
           "v": 17,
+          "p": true,
           "text": "Ja nähdessään Elian Ahab sanoi hänelle: \"Siinäkö sinä olet, sinä, joka syökset Israelin onnettomuuteen?\""
         },
         {
           "c": 18,
           "v": 18,
+          "p": true,
           "text": "Tämä vastasi: \"En minä syökse Israelia onnettomuuteen, vaan sinä ja sinun isäsi suku, koska te hylkäätte Herran käskyt ja koska sinä seuraat baaleja."
         },
         {
@@ -108,6 +115,7 @@
         {
           "c": 18,
           "v": 20,
+          "p": true,
           "text": "Niin Ahab lähetti sanan kaikille israelilaisille ja kokosi profeetat Karmel-vuorelle."
         },
         {
@@ -118,6 +126,7 @@
         {
           "c": 18,
           "v": 22,
+          "p": true,
           "text": "Niin Elia sanoi kansalle: \"Minä olen ainoa jäljelle jäänyt Herran profeetta, mutta Baalin profeettoja on neljäsataa viisikymmentä."
         },
         {
@@ -133,21 +142,25 @@
         {
           "c": 18,
           "v": 25,
+          "p": true,
           "text": "Ja Elia sanoi Baalin profeetoille: \"Valitkaa itsellenne toinen mullikka ja valmistakaa se ensin, sillä teitä on enemmän. Huutakaa sitten jumalanne nimeä, mutta älkää panko tulta\"."
         },
         {
           "c": 18,
           "v": 26,
+          "p": true,
           "text": "Niin he ottivat sen mullikan, jonka hän antoi heille, ja valmistivat sen. Sitten he huusivat Baalin nimeä aamusta puolipäivään asti, sanoen: \"Baal, vastaa meille!\" Mutta ei ääntä, ei vastausta! Ja he hyppelivät alttarin ääressä, joka oli tehty."
         },
         {
           "c": 18,
           "v": 27,
+          "p": true,
           "text": "Puolipäivän aikana Elia pilkkasi heitä ja sanoi: \"Huutakaa kovemmin; hän on tosin jumala, mutta hänellä voi olla jotakin toimittamista, tahi hän on poistunut johonkin, tahi on matkalla; kenties hän nukkuu, mutta kyllä hän herää\"."
         },
         {
           "c": 18,
           "v": 28,
+          "p": true,
           "text": "Niin he huusivat vielä kovemmin ja viileksivät itseään tapansa mukaan miekoilla ja keihäillä, niin että heistä vuoti verta."
         },
         {
@@ -158,6 +171,7 @@
         {
           "c": 18,
           "v": 30,
+          "p": true,
           "text": "Niin Elia sanoi kaikelle kansalle: \"Astukaa minun luokseni\". Ja kaikki kansa astui hänen luoksensa. Niin hän korjasi Herran alttarin, joka oli hajotettu."
         },
         {
@@ -188,6 +202,7 @@
         {
           "c": 18,
           "v": 36,
+          "p": true,
           "text": "Ja kun oli tullut hetki, jolloin ruokauhri uhrataan, astui profeetta Elia esille ja sanoi: \"Herra, Aabrahamin, Iisakin ja Israelin Jumala, tulkoon tänä päivänä tiettäväksi, että sinä olet Jumala Israelissa ja että minä olen sinun palvelijasi ja että minä olen sinun käskystäsi tehnyt kaiken tämän."
         },
         {
@@ -198,6 +213,7 @@
         {
           "c": 18,
           "v": 38,
+          "p": true,
           "text": "Silloin Herran tuli iski alas ja kulutti polttouhrin, puut, kivet ja mullan sekä nuoli veden, joka oli ojassa."
         },
         {
@@ -208,16 +224,19 @@
         {
           "c": 18,
           "v": 40,
+          "p": true,
           "text": "Mutta Elia sanoi heille: \"Ottakaa Baalin profeetat kiinni; älköön yksikään heistä pääskö pakoon\". Ja he ottivat heidät kiinni. Ja Elia vei heidät Kiisonin purolle ja tappoi heidät siellä."
         },
         {
           "c": 18,
           "v": 41,
+          "p": true,
           "text": "Ja Elia sanoi Ahabille: \"Nouse, syö ja juo, sillä sateen kohina kuuluu\"."
         },
         {
           "c": 18,
           "v": 42,
+          "p": true,
           "text": "Niin Ahab nousi syömään ja juomaan. Mutta Elia nousi Karmelin huipulle, kumartui maahan ja painoi kasvonsa polviensa väliin."
         },
         {
@@ -228,11 +247,13 @@
         {
           "c": 18,
           "v": 44,
+          "p": true,
           "text": "Seitsemännellä kerralla palvelija sanoi: \"Katso, pieni pilvi, miehen kämmenen kokoinen, nousee merestä\". Niin Elia sanoi: \"Nouse ja sano Ahabille: 'Valjasta ja lähde alas, ettei sade sinua pidättäisi'\"."
         },
         {
           "c": 18,
           "v": 45,
+          "p": true,
           "text": "Ja tuossa tuokiossa taivas kävi mustaksi pilvistä ja myrskytuulesta, ja tuli ankara sade. Mutta Ahab nousi vaunuihinsa ja lähti Jisreeliin."
         },
         {
@@ -253,6 +274,7 @@
         {
           "c": 19,
           "v": 3,
+          "p": true,
           "text": "Kun tämä näki sen, nousi hän ja lähti matkaan pelastaakseen henkensä ja tuli Beersebaan, joka on Juudan aluetta."
         },
         {
@@ -263,11 +285,13 @@
         {
           "c": 19,
           "v": 5,
+          "p": true,
           "text": "Ja hän paneutui maata ja nukkui kinsteripensaan juurelle. Mutta katso, enkeli kosketti häntä ja sanoi hänelle: \"Nouse ja syö\"."
         },
         {
           "c": 19,
           "v": 6,
+          "p": true,
           "text": "Ja kun hän katsahti, niin katso, hänen päänsä pohjissa oli kuumennetuilla kivillä paistettu kaltiainen ja vesiastia. Niin hän söi ja joi ja paneutui jälleen maata."
         },
         {
@@ -278,6 +302,7 @@
         {
           "c": 19,
           "v": 8,
+          "p": true,
           "text": "Niin hän nousi ja söi ja joi. Ja hän kulki sen ruuan voimalla neljäkymmentä päivää ja neljäkymmentä yötä Jumalan vuorelle, Hoorebille, asti."
         },
         {
@@ -288,16 +313,19 @@
         {
           "c": 19,
           "v": 10,
+          "p": true,
           "text": "Hän vastasi: \"Minä olen kiivailemalla kiivaillut Herran, Jumalan Sebaotin, puolesta. Sillä israelilaiset ovat hyljänneet sinun liittosi, hajottaneet sinun alttarisi ja tappaneet miekalla sinun profeettasi. Minä yksin olen jäänyt jäljelle, mutta minunkin henkeäni he väijyvät, ottaaksensa sen.\""
         },
         {
           "c": 19,
           "v": 11,
+          "p": true,
           "text": "Hän sanoi: \"Mene ulos ja asetu vuorelle Herran eteen\". Ja katso, Herra kulki ohitse, ja suuri ja raju myrsky, joka halkoi vuoret ja särki kalliot, kävi Herran edellä; mutta ei Herra ollut myrskyssä. Myrskyn jälkeen tuli maanjäristys; mutta ei Herra ollut maanjäristyksessä."
         },
         {
           "c": 19,
           "v": 12,
+          "p": true,
           "text": "Maanjäristyksen jälkeen tuli tulta; mutta ei Herra ollut tulessa. Tulen jälkeen tuli hiljainen tuulen hyminä."
         },
         {
@@ -308,11 +336,13 @@
         {
           "c": 19,
           "v": 14,
+          "p": true,
           "text": "Hän vastasi: \"Minä olen kiivailemalla kiivaillut Herran, Jumalan Sebaotin, puolesta. Sillä israelilaiset ovat hyljänneet sinun liittosi, hajottaneet sinun alttarisi ja tappaneet miekalla sinun profeettasi. Minä yksin olen jäänyt jäljelle, mutta minunkin henkeäni he väijyvät, ottaaksensa sen.\""
         },
         {
           "c": 19,
           "v": 15,
+          "p": true,
           "text": "Herra sanoi hänelle: \"Lähde takaisin samaa tietä, jota tulit, erämaan kautta Damaskoon. Mene ja voitele Hasael Aramin kuninkaaksi."
         },
         {
@@ -333,6 +363,7 @@
         {
           "c": 19,
           "v": 19,
+          "p": true,
           "text": "Niin hän lähti sieltä ja kohtasi Elisan, Saafatin pojan, kun tämä oli kyntämässä; kaksitoista härkäparia kulki hänen edellänsä, ja itse hän ajoi kahdettatoista. Kulkiessaan hänen ohitsensa Elia heitti vaippansa hänen päällensä."
         },
         {
@@ -343,6 +374,7 @@
         {
           "c": 19,
           "v": 21,
+          "p": true,
           "text": "Niin hän meni hänen luotaan takaisin, otti härkäparinsa ja teurasti sen, ja härkäin ikeellä hän keitti lihat; ne hän antoi väelle, ja he söivät. Sitten hän nousi ja seurasi Eliaa ja palveli häntä."
         }
       ]
@@ -365,26 +397,31 @@
         {
           "c": 2,
           "v": 3,
+          "p": true,
           "text": "Niin Beetelissä olevat profeetanoppilaat tulivat Elisan tykö ja sanoivat hänelle: \"Tiedätkö, että Herra tänä päivänä ottaa sinun herrasi pois sinun pääsi ylitse?\" Hän vastasi: \"Tiedän kyllä; olkaa vaiti\"."
         },
         {
           "c": 2,
           "v": 4,
+          "p": true,
           "text": "Ja Elia sanoi hänelle: \"Elisa, jää tähän, sillä Herra on lähettänyt minut Jerikoon\". Mutta hän vastasi: \"Niin totta kuin Herra elää, ja niin totta kuin sinun sielusi elää: minä en jätä sinua\". Ja he tulivat Jerikoon."
         },
         {
           "c": 2,
           "v": 5,
+          "p": true,
           "text": "Niin Jerikossa olevat profeetanoppilaat astuivat Elisan tykö ja sanoivat hänelle: \"Tiedätkö, että Herra tänä päivänä ottaa herrasi pois sinun pääsi ylitse?\" Hän vastasi: \"Tiedän kyllä; olkaa vaiti\"."
         },
         {
           "c": 2,
           "v": 6,
+          "p": true,
           "text": "Ja Elia sanoi hänelle: \"Jää tähän, sillä Herra on lähettänyt minut Jordanille\". Mutta hän vastasi: \"Niin totta kuin Herra elää, ja niin totta kuin sinun sielusi elää: minä en jätä sinua\". Niin he kulkivat molemmat yhdessä."
         },
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "Mutta myös profeetanoppilaita lähti matkaan viisikymmentä miestä, ja he asettuivat syrjään jonkun matkan päähän näiden kahden pysähtyessä Jordanille."
         },
         {
@@ -400,11 +437,13 @@
         {
           "c": 2,
           "v": 10,
+          "p": true,
           "text": "Hän vastasi: \"Pyyntösi on vaikea täyttää. Mutta jos näet, kuinka minut otetaan pois sinun tyköäsi, niin se täytetään; jollet, niin se jää täyttämättä.\""
         },
         {
           "c": 2,
           "v": 11,
+          "p": true,
           "text": "Kun he niin kulkivat ja puhelivat, niin katso, äkkiä ilmestyivät tuliset vaunut ja tuliset hevoset, ja ne erottivat heidät toisistansa, ja Elia nousi tuulispäässä taivaaseen."
         },
         {
@@ -415,6 +454,7 @@
         {
           "c": 2,
           "v": 13,
+          "p": true,
           "text": "Sitten hän otti maasta Elian vaipan, joka oli pudonnut hänen päältään, palasi takaisin ja pysähtyi Jordanin rannalle."
         },
         {

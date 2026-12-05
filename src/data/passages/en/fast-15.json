@@ -23,6 +23,7 @@
         {
           "c": 15,
           "v": 22,
+          "p": true,
           "text": "Moses led Israel onward from the Red Sea, and they went out into the wilderness of Shur; and they went three days in the wilderness, and found no water."
         },
         {
@@ -43,11 +44,13 @@
         {
           "c": 15,
           "v": 26,
+          "p": true,
           "text": "He said, “If you will diligently listen to the LORD your God’s voice, and will do that which is right in his eyes, and will pay attention to his commandments, and keep all his statutes, I will put none of the diseases on you which I have put on the Egyptians; for I am the LORD who heals you.”"
         },
         {
           "c": 15,
           "v": 27,
+          "p": true,
           "text": "They came to Elim, where there were twelve springs of water and seventy palm trees. They encamped there by the waters."
         },
         {
@@ -75,16 +78,19 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "The people were thirsty for water there; so the people murmured against Moses, and said, “Why have you brought us up out of Egypt, to kill us, our children, and our livestock with thirst?”"
         },
         {
           "c": 17,
           "v": 4,
+          "p": true,
           "text": "Moses cried to the LORD, saying, “What shall I do with these people? They are almost ready to stone me.”"
         },
         {
           "c": 17,
           "v": 5,
+          "p": true,
           "text": "The LORD said to Moses, “Walk on before the people, and take the elders of Israel with you, and take the rod in your hand with which you struck the Nile, and go."
         },
         {

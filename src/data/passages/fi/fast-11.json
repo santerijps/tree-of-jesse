@@ -48,6 +48,7 @@
         {
           "c": 1,
           "v": 15,
+          "p": true,
           "text": "Ja Egyptin kuningas puhui hebrealaisille kätilövaimoille, joista toisen nimi oli Sifra ja toisen Puua;"
         },
         {
@@ -68,11 +69,13 @@
         {
           "c": 1,
           "v": 19,
+          "p": true,
           "text": "Kätilövaimot vastasivat faraolle: \"Hebrealaiset vaimot eivät ole niinkuin egyptiläiset. He ovat voimakkaita; ennenkuin kätilövaimo tulee heidän luoksensa, ovat he jo synnyttäneet.\""
         },
         {
           "c": 1,
           "v": 20,
+          "p": true,
           "text": "Mutta Jumala salli kätilövaimojen menestyä, ja kansa lisääntyi ja eneni suurilukuiseksi."
         },
         {
@@ -125,21 +128,25 @@
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "Niin lapsen sisar sanoi faraon tyttärelle: \"Menenkö kutsumaan sinulle hebrealaisen imettäjän, joka voi imettää sen lapsen sinulle?\""
         },
         {
           "c": 2,
           "v": 8,
+          "p": true,
           "text": "Faraon tytär vastasi hänelle: \"Mene!\" Niin tyttö meni ja kutsui lapsen äidin."
         },
         {
           "c": 2,
           "v": 9,
+          "p": true,
           "text": "Ja faraon tytär sanoi hänelle: \"Ota tämä lapsi ja imetä se minulle, niin minä maksan sinulle siitä palkan\". Ja vaimo otti lapsen ja imetti sen."
         },
         {
           "c": 2,
           "v": 10,
+          "p": true,
           "text": "Mutta kun lapsi oli kasvanut, toi hän sen faraon tyttärelle, ja tämä otti sen pojaksensa ja antoi hänelle nimen Mooses, sillä hän sanoi: \"Minä olen vetänyt hänet ylös vedestä\"."
         }
       ]

@@ -28,11 +28,13 @@
         {
           "c": 2,
           "v": 6,
+          "p": true,
           "text": "‘You Bethlehem, land of Judah, are in no way least among the princes of Judah; for out of you shall come a governor who shall shepherd my people, Israel.’”"
         },
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "Then Herod secretly called the wise men, and learned from them exactly what time the star appeared."
         }
       ]

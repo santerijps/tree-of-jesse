@@ -65,6 +65,8 @@ export function parseRef(ref: string): Range {
 export interface Verse {
   c: number;
   v: number;
+  /** Starts a new paragraph within its chapter (a new chapter always starts one). */
+  p?: true;
   text: string;
 }
 

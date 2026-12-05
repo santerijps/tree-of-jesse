@@ -28,6 +28,7 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "Then the herald cried aloud, “To you it is commanded, peoples, nations, and languages,"
         },
         {
@@ -43,11 +44,13 @@
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "Therefore at that time, when all the peoples heard the sound of the horn, flute, zither, lyre, harp, pipe, and all kinds of music, all the peoples, the nations, and the languages, fell down and worshiped the golden image that Nebuchadnezzar the king had set up."
         },
         {
           "c": 3,
           "v": 8,
+          "p": true,
           "text": "Therefore at that time certain Chaldeans came near, and brought accusation against the Jews."
         },
         {
@@ -73,6 +76,7 @@
         {
           "c": 3,
           "v": 13,
+          "p": true,
           "text": "Then Nebuchadnezzar in rage and fury commanded that Shadrach, Meshach, and Abednego be brought. Then these men were brought before the king."
         },
         {
@@ -88,6 +92,7 @@
         {
           "c": 3,
           "v": 16,
+          "p": true,
           "text": "Shadrach, Meshach, and Abednego answered the king, “Nebuchadnezzar, we have no need to answer you in this matter."
         },
         {
@@ -103,6 +108,7 @@
         {
           "c": 3,
           "v": 19,
+          "p": true,
           "text": "Then Nebuchadnezzar was full of fury, and the form of his appearance was changed against Shadrach, Meshach, and Abednego. He spoke, and commanded that they should heat the furnace seven times more than it was usually heated."
         },
         {
@@ -128,6 +134,7 @@
         {
           "c": 3,
           "v": 24,
+          "p": true,
           "text": "They walked in the midst of the fire, praising God, and blessing the Lord."
         },
         {
@@ -153,6 +160,7 @@
         {
           "c": 3,
           "v": 29,
+          "p": true,
           "text": "For we have sinned and committed iniquity in departing from you."
         },
         {
@@ -178,6 +186,7 @@
         {
           "c": 3,
           "v": 34,
+          "p": true,
           "text": "Don’t utterly deliver us up, for your name’s sake. Don’t annul your covenant."
         },
         {
@@ -198,6 +207,7 @@
         {
           "c": 3,
           "v": 38,
+          "p": true,
           "text": "There isn’t at this time prince, or prophet, or leader, or burnt offering, or sacrifice, or oblation, or incense, or place to offer before you, and to find mercy."
         },
         {
@@ -218,6 +228,7 @@
         {
           "c": 3,
           "v": 42,
+          "p": true,
           "text": "Put us not to shame; but deal with us after your kindness, and according to the multitude of your mercy."
         },
         {
@@ -238,6 +249,7 @@
         {
           "c": 3,
           "v": 46,
+          "p": true,
           "text": "The king’s servants who put them in didn’t stop making the furnace hot with naphtha, pitch, tinder, and small wood,"
         },
         {
@@ -263,6 +275,7 @@
         {
           "c": 3,
           "v": 51,
+          "p": true,
           "text": "Then the three, as out of one mouth, praised, glorified, and blessed God in the furnace, saying,"
         },
         {
@@ -298,6 +311,7 @@
         {
           "c": 3,
           "v": 58,
+          "p": true,
           "text": "O all you works of the Lord, bless the Lord! Praise and exalt him above all forever!"
         },
         {
@@ -328,6 +342,7 @@
         {
           "c": 3,
           "v": 64,
+          "p": true,
           "text": "O you stars of heaven, bless the Lord! Praise and exalt him above all forever!"
         },
         {
@@ -358,6 +373,7 @@
         {
           "c": 3,
           "v": 70,
+          "p": true,
           "text": "O you light and darkness, bless the Lord! Praise and exalt him above all forever!"
         },
         {
@@ -388,6 +404,7 @@
         {
           "c": 3,
           "v": 76,
+          "p": true,
           "text": "O all you things that grow on the earth, bless the Lord! Praise and exalt him above all forever!"
         },
         {
@@ -418,6 +435,7 @@
         {
           "c": 3,
           "v": 82,
+          "p": true,
           "text": "O you children of men, bless the Lord! Praise and exalt him above all forever!"
         },
         {
@@ -448,6 +466,7 @@
         {
           "c": 3,
           "v": 88,
+          "p": true,
           "text": "O Hananiah, Mishael, and Azariah, bless the Lord! Praise and exalt him above all forever; for he has rescued us from Hades, and saved us from the hand of death! He has delivered us out of the midst of the furnace and burning flame. He has delivered us out of the midst of the fire."
         }
       ]

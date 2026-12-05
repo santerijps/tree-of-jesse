@@ -28,6 +28,7 @@
         {
           "c": 1,
           "v": 8,
+          "p": true,
           "text": "Niin tapahtui, kun hänen osastonsa palvelusvuoro tuli ja hän toimitti papillisia tehtäviä Jumalan edessä,"
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 1,
           "v": 11,
+          "p": true,
           "text": "Silloin ilmestyi hänelle Herran enkeli seisoen suitsutusalttarin oikealla puolella."
         },
         {
@@ -78,11 +80,13 @@
         {
           "c": 1,
           "v": 18,
+          "p": true,
           "text": "Niin Sakarias sanoi enkelille: \"Kuinka minä tämän käsittäisin? Sillä minä olen vanha, ja minun vaimoni on iälliseksi tullut.\""
         },
         {
           "c": 1,
           "v": 19,
+          "p": true,
           "text": "Enkeli vastasi ja sanoi hänelle: \"Minä olen Gabriel, joka seison Jumalan edessä, ja minä olen lähetetty puhumaan sinulle ja julistamaan sinulle tämän ilosanoman."
         },
         {
@@ -93,6 +97,7 @@
         {
           "c": 1,
           "v": 21,
+          "p": true,
           "text": "Ja kansa oli odottamassa Sakariasta, ja he ihmettelivät, että hän niin kauan viipyi temppelissä."
         },
         {

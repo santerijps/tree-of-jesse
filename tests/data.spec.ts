@@ -49,3 +49,29 @@ test('Finnish pages show Finnish verse numbering', () => {
   expect(passage('en', 'fast-35').reference).toBe('Micah 5:2–5');
   expect(passage('fi', 'fast-35').reference).toBe('Miika 5:1–4');
 });
+
+test('long readings are split into paragraphs of readable length', () => {
+  type V = { c: number; v: number; p?: true; text: string };
+  for (const day of days) {
+    for (const lang of ['en', 'fi']) {
+      const id = `${day.kind}-${day.n}`;
+      for (const section of passage(lang, id).sections as { verses: V[] }[]) {
+        let words = 0;
+        section.verses.forEach((verse, i) => {
+          if (i === 0 || verse.p || verse.c !== section.verses[i - 1].c) words = 0;
+          words += verse.text.split(/\s+/).length;
+          expect(words, `${lang} ${id} paragraph ending ${verse.c}:${verse.v}`).toBeLessThanOrEqual(220);
+        });
+      }
+    }
+  }
+});
+
+test('paragraph breaks follow the World English Bible in both languages', () => {
+  // Ruth 1:11, 1:14 and 1:16 start paragraphs in the WEB.
+  for (const lang of ['en', 'fi']) {
+    const verses = passage(lang, 'fast-17').sections[0].verses as { c: number; v: number; p?: true }[];
+    const starts = verses.filter((v) => v.p && v.c === 1).map((v) => v.v);
+    expect(starts, lang).toEqual(expect.arrayContaining([11, 14, 16]));
+  }
+});

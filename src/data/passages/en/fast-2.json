@@ -33,6 +33,7 @@
         {
           "c": 2,
           "v": 8,
+          "p": true,
           "text": "The LORD God planted a garden eastward, in Eden, and there he put the man whom he had formed."
         },
         {
@@ -58,6 +59,7 @@
         {
           "c": 2,
           "v": 13,
+          "p": true,
           "text": "The name of the second river is Gihon. It is the same river that flows through the whole land of Cush."
         },
         {
@@ -83,6 +85,7 @@
         {
           "c": 2,
           "v": 18,
+          "p": true,
           "text": "The LORD God said, “It is not good for the man to be alone. I will make him a helper comparable to him.”"
         },
         {
@@ -98,6 +101,7 @@
         {
           "c": 2,
           "v": 21,
+          "p": true,
           "text": "The LORD God caused the man to fall into a deep sleep. As the man slept, he took one of his ribs, and closed up the flesh in its place."
         },
         {

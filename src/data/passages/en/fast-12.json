@@ -28,11 +28,13 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”"
         },
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”"
         },
         {
@@ -43,6 +45,7 @@
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "The LORD said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry because of their taskmasters, for I know their sorrows."
         },
         {
@@ -63,21 +66,25 @@
         {
           "c": 3,
           "v": 11,
+          "p": true,
           "text": "Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”"
         },
         {
           "c": 3,
           "v": 12,
+          "p": true,
           "text": "He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”"
         },
         {
           "c": 3,
           "v": 13,
+          "p": true,
           "text": "Moses said to God, “Behold, when I come to the children of Israel, and tell them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is his name?’ what should I tell them?”"
         },
         {
           "c": 3,
           "v": 14,
+          "p": true,
           "text": "God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’”"
         },
         {
@@ -93,6 +100,7 @@
         {
           "c": 3,
           "v": 17,
+          "p": true,
           "text": "I have said, I will bring you up out of the affliction of Egypt to the land of the Canaanite, the Hittite, the Amorite, the Perizzite, the Hivite, and the Jebusite, to a land flowing with milk and honey.”’"
         },
         {
@@ -103,6 +111,7 @@
         {
           "c": 3,
           "v": 19,
+          "p": true,
           "text": "I know that the king of Egypt won’t give you permission to go, no, not by a mighty hand."
         },
         {

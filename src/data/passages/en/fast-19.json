@@ -33,16 +33,19 @@
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "He ran to Eli and said, “Here I am; for you called me.” He said, “I didn’t call. Lie down again.” He went and lay down."
         },
         {
           "c": 3,
           "v": 6,
+          "p": true,
           "text": "The LORD called yet again, “Samuel!” Samuel arose and went to Eli and said, “Here I am; for you called me.” He answered, “I didn’t call, my son. Lie down again.”"
         },
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "Now Samuel didn’t yet know the LORD, neither was the LORD’s word yet revealed to him."
         },
         {
@@ -53,6 +56,7 @@
         {
           "c": 3,
           "v": 9,
+          "p": true,
           "text": "Therefore Eli said to Samuel, “Go, lie down. It shall be, if he calls you, that you shall say, ‘Speak, LORD; for your servant hears.’” So Samuel went and lay down in his place."
         },
         {
@@ -63,6 +67,7 @@
         {
           "c": 3,
           "v": 11,
+          "p": true,
           "text": "The LORD said to Samuel, “Behold, I will do a thing in Israel at which both the ears of everyone who hears it will tingle."
         },
         {
@@ -83,6 +88,7 @@
         {
           "c": 3,
           "v": 15,
+          "p": true,
           "text": "Samuel lay until the morning, and opened the doors of the LORD’s house. Samuel was afraid to show Eli the vision."
         },
         {
@@ -93,16 +99,19 @@
         {
           "c": 3,
           "v": 17,
+          "p": true,
           "text": "He said, “What is the thing that he has spoken to you? Please don’t hide it from me. God do so to you, and more also, if you hide anything from me of all the things that he spoke to you.”"
         },
         {
           "c": 3,
           "v": 18,
+          "p": true,
           "text": "Samuel told him every bit, and hid nothing from him. He said, “It is the LORD. Let him do what seems good to him.”"
         },
         {
           "c": 3,
           "v": 19,
+          "p": true,
           "text": "Samuel grew, and the LORD was with him and let none of his words fall to the ground."
         },
         {

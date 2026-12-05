@@ -18,6 +18,7 @@
         {
           "c": 2,
           "v": 21,
+          "p": true,
           "text": "When eight days were fulfilled for the circumcision of the child, his name was called Jesus, which was given by the angel before he was conceived in the womb."
         }
       ]
@@ -40,6 +41,7 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "Abram fell on his face. God talked with him, saying,"
         },
         {
@@ -70,6 +72,7 @@
         {
           "c": 17,
           "v": 9,
+          "p": true,
           "text": "God said to Abraham, “As for you, you shall keep my covenant, you and your offspring after you throughout their generations."
         },
         {
@@ -90,6 +93,7 @@
         {
           "c": 17,
           "v": 13,
+          "p": true,
           "text": "He who is born in your house, and he who is bought with your money, must be circumcised. My covenant shall be in your flesh for an everlasting covenant."
         },
         {

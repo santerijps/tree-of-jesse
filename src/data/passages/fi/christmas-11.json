@@ -33,6 +33,7 @@
         {
           "c": 1,
           "v": 61,
+          "p": true,
           "text": "Niin he sanoivat hänelle: \"Eihän sinun suvussasi ole ketään, jolla on se nimi\"."
         },
         {
@@ -43,11 +44,13 @@
         {
           "c": 1,
           "v": 63,
+          "p": true,
           "text": "Niin hän pyysi taulun ja kirjoitti siihen nämä sanat: \"Johannes on hänen nimensä\". Ja kaikki ihmettelivät."
         },
         {
           "c": 1,
           "v": 64,
+          "p": true,
           "text": "Ja kohta hänen suunsa aukeni, ja hänen kielensä vapautui, ja hän puhui kiittäen Jumalaa."
         }
       ]
@@ -65,6 +68,7 @@
         {
           "c": 1,
           "v": 68,
+          "p": true,
           "text": "\"Kiitetty olkoon Herra, Israelin Jumala, sillä hän on katsonut kansansa puoleen ja valmistanut sille lunastuksen"
         },
         {
@@ -125,6 +129,7 @@
         {
           "c": 1,
           "v": 80,
+          "p": true,
           "text": "Ja lapsi kasvoi ja vahvistui hengessä. Ja hän oli erämaassa siihen päivään asti, jona hän oli astuva Israelin eteen."
         }
       ]

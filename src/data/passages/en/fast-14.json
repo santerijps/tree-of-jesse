@@ -55,6 +55,7 @@
         {
           "c": 14,
           "v": 5,
+          "p": true,
           "text": "The king of Egypt was told that the people had fled; and the heart of Pharaoh and of his servants was changed toward the people, and they said, “What is this we have done, that we have let Israel go from serving us?”"
         },
         {
@@ -80,6 +81,7 @@
         {
           "c": 14,
           "v": 10,
+          "p": true,
           "text": "When Pharaoh came near, the children of Israel lifted up their eyes, and behold, the Egyptians were marching after them; and they were very afraid. The children of Israel cried out to the LORD."
         },
         {
@@ -95,6 +97,7 @@
         {
           "c": 14,
           "v": 13,
+          "p": true,
           "text": "Moses said to the people, “Don’t be afraid. Stand still, and see the salvation of the LORD, which he will work for you today; for you will never again see the Egyptians whom you have seen today."
         },
         {
@@ -105,6 +108,7 @@
         {
           "c": 14,
           "v": 15,
+          "p": true,
           "text": "The LORD said to Moses, “Why do you cry to me? Speak to the children of Israel, that they go forward."
         },
         {
@@ -125,6 +129,7 @@
         {
           "c": 14,
           "v": 19,
+          "p": true,
           "text": "The angel of God, who went before the camp of Israel, moved and went behind them; and the pillar of cloud moved from before them, and stood behind them."
         },
         {
@@ -135,6 +140,7 @@
         {
           "c": 14,
           "v": 21,
+          "p": true,
           "text": "Moses stretched out his hand over the sea, and the LORD caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided."
         },
         {
@@ -160,6 +166,7 @@
         {
           "c": 14,
           "v": 26,
+          "p": true,
           "text": "The LORD said to Moses, “Stretch out your hand over the sea, that the waters may come again on the Egyptians, on their chariots, and on their horsemen.”"
         },
         {
@@ -175,6 +182,7 @@
         {
           "c": 14,
           "v": 29,
+          "p": true,
           "text": "But the children of Israel walked on dry land in the middle of the sea, and the waters were a wall to them on their right hand and on their left."
         },
         {
@@ -202,6 +210,7 @@
         {
           "c": 15,
           "v": 2,
+          "p": true,
           "text": "The LORD is my strength and song. He has become my salvation. This is my God, and I will praise him; my father’s God, and I will exalt him."
         },
         {
@@ -227,6 +236,7 @@
         {
           "c": 15,
           "v": 7,
+          "p": true,
           "text": "In the greatness of your excellency, you overthrow those who rise up against you. You send out your wrath. It consumes them as stubble."
         },
         {
@@ -247,6 +257,7 @@
         {
           "c": 15,
           "v": 11,
+          "p": true,
           "text": "Who is like you, LORD, among the gods? Who is like you, glorious in holiness, fearful in praises, doing wonders?"
         },
         {
@@ -272,6 +283,7 @@
         {
           "c": 15,
           "v": 16,
+          "p": true,
           "text": "Terror and dread falls on them. By the greatness of your arm they are as still as a stone, until your people pass over, LORD, until the people you have purchased pass over."
         },
         {
@@ -287,6 +299,7 @@
         {
           "c": 15,
           "v": 19,
+          "p": true,
           "text": "For the horses of Pharaoh went in with his chariots and with his horsemen into the sea, and the LORD brought back the waters of the sea on them; but the children of Israel walked on dry land in the middle of the sea."
         }
       ]

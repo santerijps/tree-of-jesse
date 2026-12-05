@@ -38,6 +38,7 @@
         {
           "c": 40,
           "v": 6,
+          "p": true,
           "text": "“You shall set the altar of burnt offering before the door of the tabernacle of the Tent of Meeting."
         },
         {
@@ -53,6 +54,7 @@
         {
           "c": 40,
           "v": 9,
+          "p": true,
           "text": "“You shall take the anointing oil, and anoint the tabernacle and all that is in it, and shall make it holy, and all its furniture, and it will be holy."
         },
         {
@@ -68,6 +70,7 @@
         {
           "c": 40,
           "v": 12,
+          "p": true,
           "text": "“You shall bring Aaron and his sons to the door of the Tent of Meeting, and shall wash them with water."
         },
         {
@@ -93,6 +96,7 @@
         {
           "c": 40,
           "v": 17,
+          "p": true,
           "text": "In the first month in the second year, on the first day of the month, the tabernacle was raised up."
         },
         {
@@ -113,6 +117,7 @@
         {
           "c": 40,
           "v": 21,
+          "p": true,
           "text": "He brought the ark into the tabernacle, and set up the veil of the screen, and screened the ark of the covenant, as the LORD commanded Moses."
         },
         {
@@ -138,6 +143,7 @@
         {
           "c": 40,
           "v": 26,
+          "p": true,
           "text": "He put the golden altar in the Tent of Meeting before the veil;"
         },
         {
@@ -163,6 +169,7 @@
         {
           "c": 40,
           "v": 31,
+          "p": true,
           "text": "Moses, Aaron, and his sons washed their hands and their feet there."
         },
         {
@@ -178,6 +185,7 @@
         {
           "c": 40,
           "v": 34,
+          "p": true,
           "text": "Then the cloud covered the Tent of Meeting, and the LORD’s glory filled the tabernacle."
         },
         {
@@ -230,6 +238,7 @@
         {
           "c": 8,
           "v": 5,
+          "p": true,
           "text": "King Solomon and all the congregation of Israel, who were assembled to him, were with him before the ark, sacrificing sheep and cattle that could not be counted or numbered for multitude."
         },
         {
@@ -250,6 +259,7 @@
         {
           "c": 8,
           "v": 9,
+          "p": true,
           "text": "There was nothing in the ark except the two stone tablets which Moses put there at Horeb, when the LORD made a covenant with the children of Israel, when they came out of the land of Egypt."
         },
         {
@@ -265,6 +275,7 @@
         {
           "c": 8,
           "v": 12,
+          "p": true,
           "text": "Then Solomon said, “The LORD has said that he would dwell in the thick darkness."
         },
         {
@@ -275,6 +286,7 @@
         {
           "c": 8,
           "v": 14,
+          "p": true,
           "text": "The king turned his face around and blessed all the assembly of Israel; and all the assembly of Israel stood."
         },
         {
@@ -290,6 +302,7 @@
         {
           "c": 8,
           "v": 17,
+          "p": true,
           "text": "“Now it was in the heart of David my father to build a house for the name of the LORD, the God of Israel."
         },
         {
@@ -315,6 +328,7 @@
         {
           "c": 8,
           "v": 22,
+          "p": true,
           "text": "Solomon stood before the LORD’s altar in the presence of all the assembly of Israel, and spread out his hands toward heaven;"
         },
         {
@@ -335,6 +349,7 @@
         {
           "c": 8,
           "v": 26,
+          "p": true,
           "text": "“Now therefore, God of Israel, please let your word be verified, which you spoke to your servant David my father."
         },
         {
@@ -360,6 +375,7 @@
         {
           "c": 8,
           "v": 31,
+          "p": true,
           "text": "“If a man sins against his neighbor, and an oath is laid on him to cause him to swear, and he comes and swears before your altar in this house,"
         },
         {
@@ -370,6 +386,7 @@
         {
           "c": 8,
           "v": 33,
+          "p": true,
           "text": "“When your people Israel are struck down before the enemy because they have sinned against you, if they turn again to you and confess your name, and pray and make supplication to you in this house,"
         },
         {
@@ -380,6 +397,7 @@
         {
           "c": 8,
           "v": 35,
+          "p": true,
           "text": "“When the sky is shut up and there is no rain because they have sinned against you, if they pray toward this place and confess your name, and turn from their sin when you afflict them,"
         },
         {
@@ -390,6 +408,7 @@
         {
           "c": 8,
           "v": 37,
+          "p": true,
           "text": "“If there is famine in the land, if there is pestilence, if there is blight, mildew, locust or caterpillar; if their enemy besieges them in the land of their cities, whatever plague, whatever sickness there is,"
         },
         {
@@ -410,6 +429,7 @@
         {
           "c": 8,
           "v": 41,
+          "p": true,
           "text": "“Moreover, concerning the foreigner, who is not of your people Israel, when he comes out of a far country for your name’s sake"
         },
         {
@@ -425,6 +445,7 @@
         {
           "c": 8,
           "v": 44,
+          "p": true,
           "text": "“If your people go out to battle against their enemy, by whatever way you shall send them, and they pray to the LORD toward the city which you have chosen, and toward the house which I have built for your name,"
         },
         {
@@ -455,6 +476,7 @@
         {
           "c": 8,
           "v": 50,
+          "p": true,
           "text": "and forgive your people who have sinned against you, and all their transgressions in which they have transgressed against you; and give them compassion before those who carried them captive, that they may have compassion on them"
         },
         {
@@ -475,6 +497,7 @@
         {
           "c": 8,
           "v": 54,
+          "p": true,
           "text": "It was so, that when Solomon had finished praying all this prayer and supplication to the LORD, he arose from before the LORD’s altar, from kneeling on his knees with his hands spread out toward heaven."
         },
         {
@@ -500,6 +523,7 @@
         {
           "c": 8,
           "v": 59,
+          "p": true,
           "text": "Let these my words, with which I have made supplication before the LORD, be near to the LORD our God day and night, that he may maintain the cause of his servant and the cause of his people Israel, as every day requires;"
         },
         {
@@ -510,11 +534,13 @@
         {
           "c": 8,
           "v": 61,
+          "p": true,
           "text": "“Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments, as it is today.”"
         },
         {
           "c": 8,
           "v": 62,
+          "p": true,
           "text": "The king, and all Israel with him, offered sacrifice before the LORD."
         },
         {
@@ -530,6 +556,7 @@
         {
           "c": 8,
           "v": 65,
+          "p": true,
           "text": "So Solomon held the feast at that time, and all Israel with him, a great assembly, from the entrance of Hamath to the brook of Egypt, before the LORD our God, seven days and seven more days, even fourteen days."
         },
         {

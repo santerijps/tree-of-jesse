@@ -23,6 +23,7 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "His splendor is like the sunrise. Rays shine from his hand, where his power is hidden."
         },
         {
@@ -48,6 +49,7 @@
         {
           "c": 3,
           "v": 9,
+          "p": true,
           "text": "You uncovered your bow. You called for your sworn arrows. Selah. You split the earth with rivers."
         },
         {
@@ -73,6 +75,7 @@
         {
           "c": 3,
           "v": 14,
+          "p": true,
           "text": "You pierced the heads of his warriors with their own spears. They came as a whirlwind to scatter me, gloating as if to devour the wretched in secret."
         },
         {

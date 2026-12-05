@@ -6,14 +6,19 @@
  *
  * <sources-dir> must contain (all public domain):
  *   web/engwebu_vpl.txt  World English Bible Updated, verse-per-line   https://ebible.org/engwebu/
+ *   web/usfm/*.usfm      World English Bible Updated, USFM (paragraphs)  https://ebible.org/Scriptures/engwebu_usfm.zip
  *   pr1933.json          Raamattu 1933/38, getBible v2 JSON            https://api.getbible.net/v2/pyharaamattu1933.json
  *   biblia1776.json      Biblia 1776, getBible v2 JSON                 https://api.getbible.net/v2/finnish1776.json
+ *
+ * Paragraph breaks come from the WEB's USFM edition and are used for both languages (Finnish
+ * verses are matched by their lookup number). Paragraphs that are still long are split further
+ * at a verse that ends a sentence; see `splitLongParagraphs`.
  *
  * The output is committed, so building the site never needs these files. Re-run this script
  * only when the reading table or a source changes, and review the diff.
  */
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { days, type DayEntry } from '../src/data/days';
@@ -65,6 +70,57 @@ function loadWeb(): Bible {
     put(bible, book, c, v, { c, v, text: clean(m[4]) });
   }
   return bible;
+}
+
+/** USFM book ids that differ from ours. */
+const usfmCodes: Record<string, string> = { DAG: 'DAN-GREEK' };
+
+/** USFM markers that start a new paragraph (prose) or stanza (poetry, `\b`). */
+const paragraphMarkers = new Set(['p', 'm', 'pi', 'pi1', 'pi2', 'mi', 'pc', 'li', 'li1', 'li2', 'b']);
+const poetryMarker = /^q\d?$/;
+
+/**
+ * "BOOK c:v" of every WEB verse that starts a paragraph, from the USFM edition.
+ * Our text is split by verse, so a break in the middle of a verse moves to the next verse.
+ * Moving from prose into poetry also starts a paragraph; within poetry only stanza breaks do.
+ */
+function loadWebParagraphs(): Set<string> {
+  const starts = new Set<string>();
+  const dir = join(sourcesDir, 'web', 'usfm');
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.usfm'))) {
+    const lines = readFileSync(join(dir, file), 'utf8').split(/\r?\n/);
+    const id = lines[0]?.match(/^\\id (\S+)/)?.[1];
+    if (!id) continue;
+    const book = usfmCodes[id] ?? id;
+    let chapter = 0;
+    let pending = false;
+    let poetry = false;
+    for (const line of lines) {
+      let rest = line.trim();
+      const marker = rest.match(/^\\([a-z]+\d?)\b\s*/);
+      if (!marker) continue;
+      if (marker[1] === 'c') {
+        chapter = Number(rest.slice(marker[0].length));
+        pending = false;
+        poetry = false;
+        continue;
+      }
+      if (paragraphMarkers.has(marker[1])) {
+        pending = true;
+        if (marker[1] !== 'b') poetry = false;
+      } else if (poetryMarker.test(marker[1])) {
+        if (!poetry) pending = true;
+        poetry = true;
+      }
+      if (marker[1] !== 'v') rest = rest.slice(marker[0].length);
+      const verse = rest.match(/^\\v (\d+)/);
+      if (verse && chapter > 0) {
+        if (pending) starts.add(`${book} ${chapter}:${Number(verse[1])}`);
+        pending = false;
+      }
+    }
+  }
+  return starts;
 }
 
 /** getBible book numbers for the books we use. */
@@ -148,10 +204,10 @@ function extract(
   range: Range,
   label: string,
   skip: (c: number, v: number) => boolean,
-): Verse[] {
+): { c: number; v: number; verse: Verse }[] {
   const book = bible.get(bookKey);
   if (!book) throw new Error(`${label}: book ${bookKey} not in source`);
-  const verses: Verse[] = [];
+  const verses: { c: number; v: number; verse: Verse }[] = [];
   for (let c = range.startChapter; c <= range.endChapter; c++) {
     const chapter = book.get(c);
     if (!chapter) throw new Error(`${label}: chapter ${c} not in source`);
@@ -162,10 +218,63 @@ function extract(
       const verse = chapter.get(v);
       if (!verse && skip(c, v)) continue;
       if (!verse || !verse.text) throw new Error(`${label}: ${c}:${v} missing or empty`);
-      verses.push(verse);
+      verses.push({ c, v, verse });
     }
   }
   return verses;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Paragraphs
+
+const webParagraphs = loadWebParagraphs();
+
+/** The WEB verse whose paragraph breaks a looked-up verse takes. */
+function paragraphKey(lang: Lang, bookKey: string, c: number, v: number): string {
+  // The Finnish Prayer of Azariah 1:1 is Greek Daniel 3:24.
+  if (lang === 'fi' && bookKey === 'AZA') return `DAN-GREEK 3:${v + 23}`;
+  return `${bookKey} ${c}:${v}`;
+}
+
+/** Paragraphs longer than this many words are split further… */
+const maxParagraphWords = 150;
+/** …after at least this many words, at a verse that ends a sentence… */
+const targetParagraphWords = 90;
+/** …unless fewer than this many words would be left over. */
+const minTailWords = 40;
+
+const wordCount = (text: string) => text.split(/\s+/).length;
+const endsSentence = (text: string) => /[.!?][”’"»)\]]*$/.test(text);
+/** In a run that is already too long (a long prayer of clauses), a clause ending will do. */
+const endsClause = (text: string) => /[.!?;:][”’"»)\]]*$/.test(text);
+
+/**
+ * Split paragraphs (runs of verses between a chapter change or a `p` flag) that are longer than
+ * `maxParagraphWords` by setting `p` on verses that follow the end of a sentence (or of a clause,
+ * once a run has grown past `maxParagraphWords`).
+ */
+function splitLongParagraphs(verses: Verse[]): void {
+  const paragraphs: Verse[][] = [];
+  for (const [i, verse] of verses.entries()) {
+    if (i === 0 || verse.p || verse.c !== verses[i - 1].c) paragraphs.push([]);
+    paragraphs[paragraphs.length - 1].push(verse);
+  }
+  for (const para of paragraphs) {
+    let left = para.reduce((n, verse) => n + wordCount(verse.text), 0);
+    if (left <= maxParagraphWords) continue;
+    let run = 0;
+    for (const [i, verse] of para.entries()) {
+      const prev = para[i - 1]?.text ?? '';
+      const breakable = endsSentence(prev) || (run >= maxParagraphWords && endsClause(prev));
+      if (i > 0 && run >= targetParagraphWords && left >= minTailWords && breakable) {
+        verse.p = true;
+        run = 0;
+      }
+      const words = wordCount(verse.text);
+      run += words;
+      left -= words;
+    }
+  }
 }
 
 interface Section {
@@ -238,11 +347,21 @@ for (const lang of ['en', 'fi'] as const) {
       }
       try {
         const gaps = knownMissingVerses.filter((g) => g.source === source && g.book === range.book);
-        const verses = extract(bibles[source], lookupBook(lang, range, day), range, `${lang} ${id} ${ref}`, (c, v) => {
+        const bookKey = lookupBook(lang, range, day);
+        const found = extract(bibles[source], bookKey, range, `${lang} ${id} ${ref}`, (c, v) => {
           const gap = gaps.find((g) => g.c === c && g.v === v);
           if (gap) missing.push({ ref: `${range.book} ${c}:${v}`, reason: gap.reason });
           return !!gap;
         });
+        // Copies, so that flags never leak between days that share a verse.
+        const verses: Verse[] = found.map(({ c, v, verse }, i) => {
+          const starts = i > 0 && verse.c === found[i - 1].verse.c && webParagraphs.has(paragraphKey(lang, bookKey, c, v));
+          return starts ? { c: verse.c, v: verse.v, p: true, text: verse.text } : { ...verse };
+        });
+        splitLongParagraphs(verses);
+        for (const [i, verse] of verses.entries()) {
+          verses[i] = verse.p ? { c: verse.c, v: verse.v, p: true, text: verse.text } : verse;
+        }
         const wholeChapters = range.startVerse === undefined;
         const span = formatSpan(verses[0], verses[verses.length - 1], wholeChapters, singleChapterBooks.includes(range.book));
         sections.push({ book: range.book, label: `${bookNames[range.book][lang]} ${span}`, source, verses });

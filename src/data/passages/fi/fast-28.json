@@ -55,6 +55,7 @@
         {
           "c": 11,
           "v": 6,
+          "p": true,
           "text": "Silloin susi asuu karitsan kanssa, ja pantteri makaa vohlan vieressä; vasikka ja nuori leijona ja syöttöhärkä ovat yhdessä, ja pieni poikanen niitä paimentaa."
         },
         {
@@ -75,6 +76,7 @@
         {
           "c": 11,
           "v": 10,
+          "p": true,
           "text": "Sinä päivänä pakanat etsivät Iisain juurta, joka on kansojen lippuna, ja hänen asumuksensa on oleva kunniata täynnä."
         }
       ]

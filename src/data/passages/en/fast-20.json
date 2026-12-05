@@ -18,21 +18,25 @@
         {
           "c": 16,
           "v": 2,
+          "p": true,
           "text": "Samuel said, “How can I go? If Saul hears it, he will kill me.” The LORD said, “Take a heifer with you, and say, ‘I have come to sacrifice to the LORD.’"
         },
         {
           "c": 16,
           "v": 3,
+          "p": true,
           "text": "Call Jesse to the sacrifice, and I will show you what you shall do. You shall anoint to me him whom I name to you.”"
         },
         {
           "c": 16,
           "v": 4,
+          "p": true,
           "text": "Samuel did that which the LORD spoke, and came to Bethlehem. The elders of the city came to meet him trembling, and said, “Do you come peaceably?”"
         },
         {
           "c": 16,
           "v": 5,
+          "p": true,
           "text": "He said, “Peaceably; I have come to sacrifice to the LORD. Sanctify yourselves, and come with me to the sacrifice.” He sanctified Jesse and his sons, and called them to the sacrifice."
         },
         {
@@ -43,11 +47,13 @@
         {
           "c": 16,
           "v": 7,
+          "p": true,
           "text": "But the LORD said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but the LORD looks at the heart.”"
         },
         {
           "c": 16,
           "v": 8,
+          "p": true,
           "text": "Then Jesse called Abinadab, and made him pass before Samuel. He said, “The LORD has not chosen this one, either.”"
         },
         {
@@ -68,11 +74,13 @@
         {
           "c": 16,
           "v": 12,
+          "p": true,
           "text": "He sent, and brought him in. Now he was ruddy, with a handsome face and good appearance. The LORD said, “Arise! Anoint him, for this is he.”"
         },
         {
           "c": 16,
           "v": 13,
+          "p": true,
           "text": "Then Samuel took the horn of oil and anointed him in the middle of his brothers. Then the LORD’s Spirit came mightily on David from that day forward. So Samuel rose up and went to Ramah."
         }
       ]

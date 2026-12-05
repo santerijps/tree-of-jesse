@@ -33,6 +33,7 @@
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "Every valley will be filled. Every mountain and hill will be brought low. The crooked will become straight, and the rough ways smooth."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "He said therefore to the multitudes who went out to be baptized by him, “You offspring of vipers, who warned you to flee from the wrath to come?"
         },
         {
@@ -58,31 +60,37 @@
         {
           "c": 3,
           "v": 10,
+          "p": true,
           "text": "The multitudes asked him, “What then must we do?”"
         },
         {
           "c": 3,
           "v": 11,
+          "p": true,
           "text": "He answered them, “He who has two coats, let him give to him who has none. He who has food, let him do likewise.”"
         },
         {
           "c": 3,
           "v": 12,
+          "p": true,
           "text": "Tax collectors also came to be baptized, and they said to him, “Teacher, what must we do?”"
         },
         {
           "c": 3,
           "v": 13,
+          "p": true,
           "text": "He said to them, “Collect no more than that which is appointed to you.”"
         },
         {
           "c": 3,
           "v": 14,
+          "p": true,
           "text": "Soldiers also asked him, saying, “What about us? What must we do?” He said to them, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages.”"
         },
         {
           "c": 3,
           "v": 15,
+          "p": true,
           "text": "As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,"
         },
         {
@@ -98,6 +106,7 @@
         {
           "c": 3,
           "v": 18,
+          "p": true,
           "text": "Then with many other exhortations he preached good news to the people,"
         },
         {
@@ -113,6 +122,7 @@
         {
           "c": 3,
           "v": 21,
+          "p": true,
           "text": "Now when all the people were baptized, Jesus also had been baptized and was praying. The sky was opened,"
         },
         {

@@ -23,6 +23,7 @@
         {
           "c": 37,
           "v": 5,
+          "p": true,
           "text": "Joseph dreamed a dream, and he told it to his brothers, and they hated him all the more."
         },
         {
@@ -38,6 +39,7 @@
         {
           "c": 37,
           "v": 8,
+          "p": true,
           "text": "His brothers asked him, “Will you indeed reign over us? Will you indeed have dominion over us?” They hated him all the more for his dreams and for his words."
         },
         {
@@ -58,6 +60,7 @@
         {
           "c": 37,
           "v": 12,
+          "p": true,
           "text": "His brothers went to feed their father’s flock in Shechem."
         },
         {
@@ -68,6 +71,7 @@
         {
           "c": 37,
           "v": 14,
+          "p": true,
           "text": "He said to him, “Go now, see whether it is well with your brothers, and well with the flock; and bring me word again.” So he sent him out of the valley of Hebron, and he came to Shechem."
         },
         {
@@ -78,16 +82,19 @@
         {
           "c": 37,
           "v": 16,
+          "p": true,
           "text": "He said, “I am looking for my brothers. Tell me, please, where they are feeding the flock.”"
         },
         {
           "c": 37,
           "v": 17,
+          "p": true,
           "text": "The man said, “They have left here, for I heard them say, ‘Let’s go to Dothan.’” Joseph went after his brothers, and found them in Dothan."
         },
         {
           "c": 37,
           "v": 18,
+          "p": true,
           "text": "They saw him afar off, and before he came near to them, they conspired against him to kill him."
         },
         {
@@ -103,6 +110,7 @@
         {
           "c": 37,
           "v": 21,
+          "p": true,
           "text": "Reuben heard it, and delivered him out of their hand, and said, “Let’s not take his life.”"
         },
         {
@@ -123,6 +131,7 @@
         {
           "c": 37,
           "v": 25,
+          "p": true,
           "text": "They sat down to eat bread, and they lifted up their eyes and looked, and saw a caravan of Ishmaelites coming from Gilead, with their camels bearing spices and balm and myrrh, going to carry it down to Egypt."
         },
         {
@@ -143,6 +152,7 @@
         {
           "c": 37,
           "v": 29,
+          "p": true,
           "text": "Reuben returned to the pit, and saw that Joseph wasn’t in the pit; and he tore his clothes."
         },
         {
@@ -163,6 +173,7 @@
         {
           "c": 37,
           "v": 33,
+          "p": true,
           "text": "He recognized it, and said, “It is my son’s tunic. An evil animal has devoured him. Joseph is without doubt torn in pieces.”"
         },
         {

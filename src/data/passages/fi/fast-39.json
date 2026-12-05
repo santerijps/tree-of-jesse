@@ -18,6 +18,7 @@
         {
           "c": 1,
           "v": 2,
+          "p": true,
           "text": "Aabrahamille syntyi Iisak, Iisakille syntyi Jaakob, Jaakobille syntyi Juuda ja tämän veljet;"
         },
         {
@@ -68,6 +69,7 @@
         {
           "c": 1,
           "v": 12,
+          "p": true,
           "text": "Babyloniin siirtämisen jälkeen Jekonjalle syntyi Sealtiel, Sealtielille syntyi Serubbaabel;"
         },
         {
@@ -93,11 +95,13 @@
         {
           "c": 1,
           "v": 17,
+          "p": true,
           "text": "Näin on sukupolvia Aabrahamista Daavidiin kaikkiaan neljätoista polvea, ja Daavidista Babyloniin siirtämiseen neljätoista polvea, ja Babyloniin siirtämisestä Kristukseen asti neljätoista polvea."
         },
         {
           "c": 1,
           "v": 18,
+          "p": true,
           "text": "Jeesuksen Kristuksen syntyminen oli näin. Kun hänen äitinsä Maria oli kihlattu Joosefille, huomattiin hänen ennen heidän yhteenmenoaan olevan raskaana Pyhästä Hengestä."
         },
         {
@@ -118,16 +122,19 @@
         {
           "c": 1,
           "v": 22,
+          "p": true,
           "text": "Tämä kaikki on tapahtunut, että kävisi toteen, minkä Herra on puhunut profeetan kautta, joka sanoo:"
         },
         {
           "c": 1,
           "v": 23,
+          "p": true,
           "text": "\"Katso, neitsyt tulee raskaaksi ja synnyttää pojan, ja tälle on annettava nimi Immanuel\", mikä käännettynä on: Jumala meidän kanssamme."
         },
         {
           "c": 1,
           "v": 24,
+          "p": true,
           "text": "Herättyään unesta Joosef teki, niinkuin Herran enkeli oli käskenyt hänen tehdä, ja otti vaimonsa tykönsä"
         },
         {

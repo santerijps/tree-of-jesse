@@ -28,6 +28,7 @@
         {
           "c": 12,
           "v": 4,
+          "p": true,
           "text": "Niin Abram lähti, niinkuin Herra oli hänelle puhunut, ja Loot meni hänen kanssansa. Abram oli Harranista lähtiessänsä seitsemänkymmenen viiden vuoden vanha."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 12,
           "v": 7,
+          "p": true,
           "text": "Silloin Herra ilmestyi Abramille ja sanoi: \"Sinun jälkeläisillesi minä annan tämän maan\". Niin hän rakensi sinne alttarin Herralle, joka oli hänelle ilmestynyt."
         }
       ]
@@ -60,6 +62,7 @@
         {
           "c": 15,
           "v": 2,
+          "p": true,
           "text": "Mutta Abram sanoi: \"Oi Herra, Herra, mitä sinä minulle annat? Minä lähden täältä lapsetonna, ja omaisuuteni haltijaksi tulee damaskolainen mies, Elieser.\""
         },
         {
@@ -70,6 +73,7 @@
         {
           "c": 15,
           "v": 4,
+          "p": true,
           "text": "Mutta katso, hänelle tuli tämä Herran sana: \"Hän ei ole sinua perivä, vaan joka lähtee sinun omasta ruumiistasi, hän on sinut perivä\"."
         },
         {
@@ -102,6 +106,7 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "Ja Abram lankesi kasvoilleen, ja Jumala puhui hänelle sanoen:"
         },
         {
@@ -132,6 +137,7 @@
         {
           "c": 17,
           "v": 9,
+          "p": true,
           "text": "Ja Jumala sanoi Aabrahamille: \"Mutta sinä pidä minun liittoni, sinä ja sinun jälkeläisesi, sukupolvesta sukupolveen."
         }
       ]

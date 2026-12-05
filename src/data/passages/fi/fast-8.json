@@ -23,6 +23,7 @@
         {
           "c": 37,
           "v": 5,
+          "p": true,
           "text": "Kerran Joosef näki unen ja kertoi sen veljilleen; sen jälkeen he vihasivat häntä vielä enemmän."
         },
         {
@@ -38,6 +39,7 @@
         {
           "c": 37,
           "v": 8,
+          "p": true,
           "text": "Niin hänen veljensä sanoivat hänelle: \"Sinäkö tulisit meidän kuninkaaksemme, sinäkö hallitsisit meitä?\" Ja he vihasivat häntä vielä enemmän hänen uniensa ja puheidensa tähden."
         },
         {
@@ -58,6 +60,7 @@
         {
           "c": 37,
           "v": 12,
+          "p": true,
           "text": "Kun hänen veljensä olivat menneet kaitsemaan isänsä lampaita Sikemiin,"
         },
         {
@@ -68,6 +71,7 @@
         {
           "c": 37,
           "v": 14,
+          "p": true,
           "text": "Ja hän sanoi hänelle: \"Mene katsomaan, kuinka veljesi ja karja voivat, ja kerro sitten minulle\". Niin hän lähetti hänet matkalle Hebronin laaksosta, ja hän tuli Sikemiin."
         },
         {
@@ -78,16 +82,19 @@
         {
           "c": 37,
           "v": 16,
+          "p": true,
           "text": "Hän vastasi: \"Minä etsin veljiäni; sano minulle, missä he ovat paimentamassa\"."
         },
         {
           "c": 37,
           "v": 17,
+          "p": true,
           "text": "Mies vastasi: \"He lähtivät pois täältä, sillä minä kuulin heidän sanovan: 'Menkäämme Dootaniin'.\" Niin Joosef meni veljiensä jäljissä ja löysi heidät Dootanista."
         },
         {
           "c": 37,
           "v": 18,
+          "p": true,
           "text": "Kun he kaukaa näkivät hänet ja ennenkuin hän saapui heidän luokseen, pitivät he neuvoa tappaaksensa hänet."
         },
         {
@@ -103,6 +110,7 @@
         {
           "c": 37,
           "v": 21,
+          "p": true,
           "text": "Kun Ruuben sen kuuli, tahtoi hän pelastaa hänet heidän käsistään ja sanoi: \"Älkäämme lyökö häntä kuoliaaksi\"."
         },
         {
@@ -123,6 +131,7 @@
         {
           "c": 37,
           "v": 25,
+          "p": true,
           "text": "Senjälkeen he istuivat aterioimaan. Ja kun he nostivat silmänsä, näkivät he ismaelilaismatkueen tulevan Gileadista; heidän kamelinsa kuljettivat kumihartsia, balsamia ja hajupihkaa, ja he olivat viemässä niitä Egyptiin."
         },
         {
@@ -143,6 +152,7 @@
         {
           "c": 37,
           "v": 29,
+          "p": true,
           "text": "Kun sitten Ruuben palasi kaivolle, niin Joosefia ei enää ollut kaivossa. Silloin hän repäisi vaatteensa,"
         },
         {
@@ -163,6 +173,7 @@
         {
           "c": 37,
           "v": 33,
+          "p": true,
           "text": "Ja tarkastettuaan sen hän sanoi: \"Tämä on minun poikani ihokas. Villipeto on hänet syönyt; totisesti, Joosef on raadeltu kuoliaaksi.\""
         },
         {

@@ -33,6 +33,7 @@
         {
           "c": 1,
           "v": 36,
+          "p": true,
           "text": "Silloin Benaja, Joojadan poika, vastasi kuninkaalle ja sanoi: \"Amen! Niin sanokoon Herra, minun herrani, kuninkaan, Jumala."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 1,
           "v": 38,
+          "p": true,
           "text": "Niin pappi Saadok, profeetta Naatan ja Benaja, Joojadan poika, sekä kreetit ja pleetit menivät sinne. He panivat Salomon kuningas Daavidin muulin selkään ja saattoivat hänet Giihonille."
         },
         {
@@ -53,6 +55,7 @@
         {
           "c": 1,
           "v": 40,
+          "p": true,
           "text": "Ja kaikki kansa seurasi häntä, ja kansa soitti huiluilla ja ratkesi niin suureen riemuun, että maa oli haljeta heidän huudostansa."
         }
       ]
@@ -121,6 +124,7 @@
         {
           "c": 3,
           "v": 6,
+          "p": true,
           "text": "Salomo vastasi: \"Sinä olet tehnyt suuren laupeuden palvelijallesi, minun isälleni Daavidille, koska hän vaelsi sinun edessäsi totuudessa ja vanhurskaudessa sekä vilpittömällä sydämellä sinua kohtaan. Ja sinä olet säilyttänyt hänelle tämän suuren laupeuden ja antanut hänelle pojan, joka istuu hänen valtaistuimellansa, niinkuin on laita tänä päivänä."
         },
         {
@@ -141,6 +145,7 @@
         {
           "c": 3,
           "v": 10,
+          "p": true,
           "text": "Herralle oli otollista, että Salomo tätä anoi."
         },
         {

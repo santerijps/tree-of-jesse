@@ -28,11 +28,13 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "Kun Herra näki hänen tulevan katsomaan, huusi hän, Jumala, hänelle pensaasta ja sanoi: \"Mooses, Mooses!\" Hän vastasi: \"Tässä olen\"."
         },
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "Hän sanoi: \"Älä tule tänne! Riisu kengät jalastasi, sillä paikka, jossa seisot, on pyhä maa.\""
         },
         {
@@ -43,6 +45,7 @@
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "Ja Herra sanoi: \"Minä olen nähnyt kansani kurjuuden Egyptissä ja kuullut heidän huutonsa sortajainsa tähden; niin, minä tiedän heidän tuskansa."
         },
         {
@@ -63,21 +66,25 @@
         {
           "c": 3,
           "v": 11,
+          "p": true,
           "text": "Mutta Mooses sanoi Jumalalle: \"Mikä minä olen menemään faraon tykö ja viemään israelilaisia pois Egyptistä?\""
         },
         {
           "c": 3,
           "v": 12,
+          "p": true,
           "text": "Hän vastasi: \"Minä olen sinun kanssasi; ja tämä olkoon sinulle tunnusmerkkinä, että minä olen sinut lähettänyt: kun olet vienyt kansan pois Egyptistä, niin te palvelette Jumalaa tällä vuorella\"."
         },
         {
           "c": 3,
           "v": 13,
+          "p": true,
           "text": "Mooses sanoi Jumalalle: \"Katso, kun minä menen israelilaisten luo ja sanon heille: 'Teidän isienne Jumala on lähettänyt minut teidän luoksenne', ja kun he kysyvät minulta: 'Mikä hänen nimensä on?' niin mitä minä heille vastaan?\""
         },
         {
           "c": 3,
           "v": 14,
+          "p": true,
           "text": "Jumala vastasi Moosekselle: \"Minä olen se, joka minä olen\". Ja hän sanoi vielä: \"Sano israelilaisille näin: 'Minä olen' lähetti minut teidän luoksenne\"."
         },
         {
@@ -93,6 +100,7 @@
         {
           "c": 3,
           "v": 17,
+          "p": true,
           "text": "Ja minä olen päättänyt näin: minä johdatan teidät pois Egyptin kurjuudesta kanaanilaisten, heettiläisten, amorilaisten, perissiläisten, hivviläisten ja jebusilaisten maahan, siihen maahan, joka vuotaa maitoa ja mettä.'"
         },
         {

@@ -33,6 +33,7 @@
         {
           "c": 6,
           "v": 13,
+          "p": true,
           "text": "Silloin Jumala sanoi Nooalle: \"Minä olen päättänyt tehdä lopun kaikesta lihasta, sillä maa on heidän tähtensä täynnä väkivaltaa; katso, minä hävitän heidät ynnä maan."
         },
         {
@@ -58,6 +59,7 @@
         {
           "c": 6,
           "v": 18,
+          "p": true,
           "text": "Mutta sinun kanssasi minä teen liiton, ja sinun on mentävä arkkiin, sinun ja sinun poikiesi, vaimosi ja miniäisi sinun kanssasi."
         },
         {
@@ -110,11 +112,13 @@
         {
           "c": 7,
           "v": 5,
+          "p": true,
           "text": "Ja Nooa teki näin, aivan niin kuin Herra oli hänen käskenyt tehdä."
         },
         {
           "c": 7,
           "v": 6,
+          "p": true,
           "text": "Nooa oli kuudensadan vuoden vanha, kun vedenpaisumus tuli maan päälle."
         },
         {
@@ -150,6 +154,7 @@
         {
           "c": 7,
           "v": 13,
+          "p": true,
           "text": "Juuri sinä päivänä menivät Nooa sekä Seem, Haam ja Jaafet, Nooan pojat, ja Nooan vaimo ja hänen kolme miniäänsä heidän kanssaan arkkiin;"
         },
         {
@@ -170,6 +175,7 @@
         {
           "c": 7,
           "v": 17,
+          "p": true,
           "text": "Silloin tuli vedenpaisumus maan päälle, tuli neljänäkymmenenä päivänä; ja vedet paisuivat ja nostivat arkin, niin että se kohosi korkealle maasta."
         },
         {
@@ -200,6 +206,7 @@
         {
           "c": 7,
           "v": 23,
+          "p": true,
           "text": "Niin Herra hävitti kaikki olennot, jotka maan päällä olivat, niin hyvin ihmiset kuin myös karjaeläimet, matelijat ja taivaan linnut; ne hävisivät maan päältä. Ainoastaan Nooa sekä ne, jotka olivat hänen kanssansa arkissa, jäivät henkiin."
         },
         {
@@ -242,6 +249,7 @@
         {
           "c": 8,
           "v": 6,
+          "p": true,
           "text": "Neljänkymmenen päivän kuluttua Nooa avasi arkin ikkunan, jonka hän oli tehnyt,"
         },
         {
@@ -277,6 +285,7 @@
         {
           "c": 8,
           "v": 13,
+          "p": true,
           "text": "Ja Nooan kuudentenasadantena yhdentenä ikävuotena, vuoden ensimmäisenä kuukautena, kuukauden ensimmäisenä päivänä, oli vesi kuivunut maan päältä. Niin Nooa poisti katon arkista ja katseli; ja katso, maan pinta oli kuivunut."
         },
         {
@@ -287,6 +296,7 @@
         {
           "c": 8,
           "v": 15,
+          "p": true,
           "text": "Ja Jumala puhui Nooalle sanoen:"
         },
         {
@@ -302,6 +312,7 @@
         {
           "c": 8,
           "v": 18,
+          "p": true,
           "text": "Ja Nooa ja hänen poikansa, vaimonsa ja miniänsä hänen kanssaan lähtivät ulos,"
         },
         {
@@ -312,6 +323,7 @@
         {
           "c": 8,
           "v": 20,
+          "p": true,
           "text": "Ja Nooa rakensi alttarin Herralle ja otti kaikkia puhtaita karjaeläimiä ja kaikkia puhtaita lintuja ja uhrasi polttouhreja alttarilla."
         },
         {

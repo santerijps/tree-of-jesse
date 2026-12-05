@@ -23,6 +23,7 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "Hänen hohteensa on kuin aurinko, hänestä käyvät säteet joka taholle; se on hänen voimansa verho."
         },
         {
@@ -73,6 +74,7 @@
         {
           "c": 3,
           "v": 14,
+          "p": true,
           "text": "Sinä lävistät heidän omilla keihäillään pään heidän johtajiltansa, jotka hyökkäävät hajottamaan minua-se on heidän ilonsa-aivan kuin pääsisivät syömään kurjaa salassa."
         },
         {

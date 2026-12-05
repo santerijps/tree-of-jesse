@@ -48,11 +48,13 @@
         {
           "c": 1,
           "v": 46,
+          "p": true,
           "text": "Mary said, “My soul magnifies the Lord."
         },
         {
           "c": 1,
           "v": 47,
+          "p": true,
           "text": "My spirit has rejoiced in God my Savior,"
         },
         {
@@ -98,6 +100,7 @@
         {
           "c": 1,
           "v": 56,
+          "p": true,
           "text": "Mary stayed with her about three months, and then returned to her house."
         }
       ]

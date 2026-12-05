@@ -23,11 +23,13 @@
         {
           "c": 1,
           "v": 3,
+          "p": true,
           "text": "Mutta Joona nousi paetaksensa Tarsiiseen Herran kasvojen edestä ja meni alas Jaafoon ja löysi laivan, joka oli lähtevä Tarsiiseen. Ja hän suoritti laivamaksun ja astui siihen mennäkseen heidän kanssansa Tarsiiseen, pois Herran kasvojen edestä."
         },
         {
           "c": 1,
           "v": 4,
+          "p": true,
           "text": "Mutta Herra heitti suuren tuulen merelle, niin että merellä nousi suuri myrsky ja laiva oli särkymäisillään."
         },
         {
@@ -43,6 +45,7 @@
         {
           "c": 1,
           "v": 7,
+          "p": true,
           "text": "Ja he sanoivat toisillensa: \"Tulkaa, heittäkäämme arpaa, saadaksemme tietää, kenen tähden tämä onnettomuus on meille tullut\". Mutta kun he heittivät arpaa, lankesi arpa Joonalle."
         },
         {
@@ -53,11 +56,13 @@
         {
           "c": 1,
           "v": 9,
+          "p": true,
           "text": "Hän vastasi heille: \"Minä olen hebrealainen, ja minä pelkään Herraa, taivaan Jumalaa, joka on tehnyt meren ja kuivan maan\"."
         },
         {
           "c": 1,
           "v": 10,
+          "p": true,
           "text": "Niin miehet peljästyivät suuresti ja sanoivat hänelle: \"Miksi olet tehnyt näin?\" Sillä miehet tiesivät, että hän oli pakenemassa Herran kasvojen edestä; hän oli näet ilmaissut sen heille."
         },
         {
@@ -68,11 +73,13 @@
         {
           "c": 1,
           "v": 12,
+          "p": true,
           "text": "Hän vastasi heille: \"Ottakaa minut ja heittäkää minut mereen, niin meri teille tyventyy. Sillä minä tiedän, että tämä suuri myrsky on tullut teille minun tähteni.\""
         },
         {
           "c": 1,
           "v": 13,
+          "p": true,
           "text": "Miehet soutivat päästäkseen jälleen kuivalle maalle, mutta eivät voineet, sillä meri myrskysi vastaan myrskyämistänsä."
         },
         {
@@ -98,6 +105,7 @@
         {
           "c": 2,
           "v": 2,
+          "p": true,
           "text": "Ja Joona rukoili Herraa, Jumalaansa, kalan sisässä"
         },
         {
@@ -108,6 +116,7 @@
         {
           "c": 2,
           "v": 4,
+          "p": true,
           "text": "Sinä syöksit minut syvyyteen, merten sydämeen, ja virta ympäröitsi minut, kaikki sinun kuohusi ja aaltosi vyöryivät minun ylitseni."
         },
         {
@@ -128,6 +137,7 @@
         {
           "c": 2,
           "v": 8,
+          "p": true,
           "text": "Kun sieluni nääntyi minussa, minä muistin Herraa, ja minun rukoukseni tuli sinun tykösi, sinun pyhään temppeliisi."
         },
         {
@@ -143,6 +153,7 @@
         {
           "c": 2,
           "v": 11,
+          "p": true,
           "text": "Sitten Herra käski kalaa, ja se oksensi Joonan kuivalle maalle."
         },
         {
@@ -158,6 +169,7 @@
         {
           "c": 3,
           "v": 3,
+          "p": true,
           "text": "Niin Joona nousi ja meni Niiniveen Herran sanan mukaan. Ja Niinive oli suuri kaupunki Jumalan edessä: kolme päivänmatkaa."
         },
         {
@@ -168,6 +180,7 @@
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "Niin Niiniven miehet uskoivat Jumalaan, kuuluttivat paaston ja pukeutuivat säkkeihin, niin suuret kuin pienet."
         },
         {
@@ -193,6 +206,7 @@
         {
           "c": 3,
           "v": 10,
+          "p": true,
           "text": "Kun Jumala näki heidän tekonsa, että he kääntyivät pois pahalta tieltänsä, niin Jumala katui sitä pahaa, minkä hän oli sanonut tekevänsä heille, eikä tehnyt sitä."
         },
         {
@@ -213,11 +227,13 @@
         {
           "c": 4,
           "v": 4,
+          "p": true,
           "text": "Mutta Herra sanoi: \"Onko vihastumisesi oikea?\""
         },
         {
           "c": 4,
           "v": 5,
+          "p": true,
           "text": "Niin Joona lähti kaupungista ja asettui kaupungin itäpuolelle. Hän teki itsellensä sinne lehtimajan ja kävi istumaan sen alle varjoon, kunnes näkisi, miten kaupungin oli käyvä."
         },
         {
@@ -238,11 +254,13 @@
         {
           "c": 4,
           "v": 9,
+          "p": true,
           "text": "Mutta Jumala sanoi Joonalle: \"Onko vihastumisesi risiinikasvin tähden oikea?\" Tämä vastasi: \"Oikea on vihastumiseni kuolemaan asti\"."
         },
         {
           "c": 4,
           "v": 10,
+          "p": true,
           "text": "Niin Herra sanoi: \"Sinä armahdat risiinikasvia, josta et ole vaivaa nähnyt ja jota et ole kasvattanut, joka yhden yön lapsena syntyi ja yhden yön lapsena kuoli."
         },
         {

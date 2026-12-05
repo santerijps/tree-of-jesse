@@ -45,6 +45,15 @@ test.describe('reading page', () => {
     await expect(first).toContainText('In the beginning');
   });
 
+  test('chapters are split into several paragraphs, numbered at chapter starts only', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/17/');
+    const paras = page.locator('.passage .para');
+    expect(await paras.count()).toBeGreaterThan(20);
+    await expect(page.locator('.passage .para.chapter-start')).toHaveCount(4);
+    await expect(page.locator('.passage .para.chapter-start').nth(1).locator('.vn').first()).toHaveText('2:1');
+    await expect(page.locator('.passage .para:not(.chapter-start)').first().locator('.vn').first()).not.toContainText(':');
+  });
+
   test('long readings have a jump list to each part', async ({ page }) => {
     await page.goto('/tree-of-jesse/en/day/13/');
     const jump = page.getByRole('navigation', { name: 'In this reading' });

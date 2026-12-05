@@ -28,6 +28,7 @@
         {
           "c": 1,
           "v": 8,
+          "p": true,
           "text": "Now while he executed the priest’s office before God in the order of his division"
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 1,
           "v": 11,
+          "p": true,
           "text": "An angel of the Lord appeared to him, standing on the right side of the altar of incense."
         },
         {
@@ -68,6 +70,7 @@
         {
           "c": 1,
           "v": 16,
+          "p": true,
           "text": "He will turn many of the children of Israel to the Lord their God."
         },
         {
@@ -78,11 +81,13 @@
         {
           "c": 1,
           "v": 18,
+          "p": true,
           "text": "Zacharias said to the angel, “How can I be sure of this? For I am an old man, and my wife is well advanced in years.”"
         },
         {
           "c": 1,
           "v": 19,
+          "p": true,
           "text": "The angel answered him, “I am Gabriel, who stands in the presence of God. I was sent to speak to you and to bring you this good news."
         },
         {
@@ -93,6 +98,7 @@
         {
           "c": 1,
           "v": 21,
+          "p": true,
           "text": "The people were waiting for Zacharias, and they marveled that he delayed in the temple."
         },
         {

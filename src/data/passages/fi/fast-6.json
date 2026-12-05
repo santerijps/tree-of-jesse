@@ -18,11 +18,13 @@
         {
           "c": 22,
           "v": 2,
+          "p": true,
           "text": "Ja hän sanoi: \"Ota Iisak, ainokainen poikasi, jota rakastat, ja mene Moorian maahan ja uhraa hänet siellä polttouhriksi vuorella, jonka minä sinulle sanon\"."
         },
         {
           "c": 22,
           "v": 3,
+          "p": true,
           "text": "Varhain seuraavana aamuna Aabraham satuloi aasinsa ja otti mukaansa kaksi palvelijaansa sekä poikansa Iisakin, ja halottuaan polttouhripuita hän lähti menemään siihen paikkaan, jonka Jumala oli hänelle sanonut."
         },
         {
@@ -48,6 +50,7 @@
         {
           "c": 22,
           "v": 8,
+          "p": true,
           "text": "Aabraham vastasi: \"Jumala on katsova itselleen lampaan polttouhriksi, poikani\". Ja he astuivat molemmat yhdessä."
         },
         {
@@ -63,16 +66,19 @@
         {
           "c": 22,
           "v": 11,
+          "p": true,
           "text": "Silloin Herran enkeli huusi hänelle taivaasta sanoen: \"Aabraham, Aabraham!\" Hän vastasi: \"Tässä olen\"."
         },
         {
           "c": 22,
           "v": 12,
+          "p": true,
           "text": "Niin hän sanoi: \"Älä satuta kättäsi poikaan äläkä tee hänelle mitään, sillä nyt minä tiedän, että sinä pelkäät Jumalaa, kun et kieltänyt minulta ainokaista poikaasi\"."
         },
         {
           "c": 22,
           "v": 13,
+          "p": true,
           "text": "Niin Aabraham nosti silmänsä ja huomasi takanansa oinaan, joka oli sarvistaan takertunut pensaikkoon. Ja Aabraham meni, otti oinaan ja uhrasi sen polttouhriksi poikansa sijasta."
         },
         {
@@ -83,6 +89,7 @@
         {
           "c": 22,
           "v": 15,
+          "p": true,
           "text": "Ja Herran enkeli huusi Aabrahamille toistamiseen taivaasta"
         },
         {

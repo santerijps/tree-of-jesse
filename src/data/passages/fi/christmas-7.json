@@ -28,11 +28,13 @@
         {
           "c": 2,
           "v": 6,
+          "p": true,
           "text": "'Ja sinä Beetlehem, sinä Juudan seutu, et suinkaan ole vähäisin Juudan ruhtinasten joukossa, sillä sinusta on lähtevä hallitsija, joka kaitsee minun kansaani Israelia'.\""
         },
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "Silloin Herodes kutsui salaa tietäjät tykönsä ja tutkiskeli heiltä tarkoin, mihin aikaan tähti oli ilmestynyt."
         }
       ]

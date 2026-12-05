@@ -33,6 +33,7 @@
         {
           "c": 1,
           "v": 61,
+          "p": true,
           "text": "They said to her, “There is no one among your relatives who is called by this name.”"
         },
         {
@@ -43,11 +44,13 @@
         {
           "c": 1,
           "v": 63,
+          "p": true,
           "text": "He asked for a writing tablet, and wrote, “His name is John.” They all marveled."
         },
         {
           "c": 1,
           "v": 64,
+          "p": true,
           "text": "His mouth was opened immediately and his tongue freed, and he spoke, blessing God."
         }
       ]
@@ -65,6 +68,7 @@
         {
           "c": 1,
           "v": 68,
+          "p": true,
           "text": "“Blessed be the Lord, the God of Israel, for he has visited and redeemed his people;"
         },
         {
@@ -105,6 +109,7 @@
         {
           "c": 1,
           "v": 76,
+          "p": true,
           "text": "And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways,"
         },
         {
@@ -125,6 +130,7 @@
         {
           "c": 1,
           "v": 80,
+          "p": true,
           "text": "The child was growing and becoming strong in spirit, and was in the desert until the day of his public appearance to Israel."
         }
       ]

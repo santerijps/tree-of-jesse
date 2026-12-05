@@ -2,7 +2,9 @@
 /**
  * The Bible text of one day.
  * - One <section> per part of the reading, with a heading when there are several parts.
- * - A new paragraph at each chapter; the first verse of a chapter is numbered "c:v".
+ * - A new paragraph at each chapter and at each verse flagged `p` (the WEB's paragraphing, see
+ *   scripts/build-passages.ts). Chapters are set apart by space, paragraphs within a chapter by
+ *   an indent. The first verse of a chapter is numbered "c:v".
  * - The very first letter is an illuminated initial (CSS ::first-letter, so the word stays
  *   whole for screen readers and copy-paste).
  */
@@ -15,13 +17,14 @@ interface Props {
 const { passage } = Astro.props;
 const multiple = passage.sections.length > 1;
 
-/** Split a section's verses into paragraphs at chapter changes. */
-function paragraphs(verses: Verse[]): Verse[][] {
-  const out: Verse[][] = [];
+/** Split a section's verses into paragraphs at chapter changes and flagged verses. */
+function paragraphs(verses: Verse[]): { verses: Verse[]; chapterStart: boolean }[] {
+  const out: { verses: Verse[]; chapterStart: boolean }[] = [];
   for (const verse of verses) {
-    const last = out[out.length - 1];
-    if (last && last[last.length - 1].c === verse.c) last.push(verse);
-    else out.push([verse]);
+    const last = out[out.length - 1]?.verses;
+    const sameChapter = !!last && last[last.length - 1].c === verse.c;
+    if (sameChapter && !verse.p) last.push(verse);
+    else out.push({ verses: [verse], chapterStart: !sameChapter });
   }
   return out;
 }
@@ -31,7 +34,7 @@ function paragraphs(verses: Verse[]): Verse[][] {
   {
     passage.sections.map((section, s) => {
       const paras = paragraphs(section.verses);
-      const spansChapters = paras.length > 1;
+      const spansChapters = paras.filter((para) => para.chapterStart).length > 1;
       return (
         <section id={`part-${s + 1}`} aria-labelledby={multiple ? `part-${s + 1}-title` : undefined}>
           {multiple && (
@@ -39,12 +42,12 @@ function paragraphs(verses: Verse[]): Verse[][] {
               {section.label}
             </h2>
           )}
-          {paras.map((verses, p) => {
+          {paras.map(({ verses, chapterStart }, p) => {
             const initial = s === 0 && p === 0;
             return (
-              <p class:list={['para', { 'has-initial': initial }]}>
+              <p class:list={['para', { 'chapter-start': chapterStart, 'has-initial': initial }]}>
                 {verses.map((verse, i) => {
-                  const showChapter = i === 0 && (spansChapters || p > 0);
+                  const showChapter = i === 0 && chapterStart && (spansChapters || p > 0);
                   const number = showChapter ? `${verse.c}:${verse.v}` : `${verse.v}`;
                   return (
                     <>
@@ -78,7 +81,12 @@ function paragraphs(verses: Verse[]): Verse[][] {
     margin-top: 0;
   }
   .para + .para {
-    margin-top: var(--space-4);
+    margin-top: var(--space-2);
+    text-indent: 1.5em;
+  }
+  .para + .para.chapter-start {
+    margin-top: var(--space-5);
+    text-indent: 0;
   }
   .vn {
     font-size: 0.62em;

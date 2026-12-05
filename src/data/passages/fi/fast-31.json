@@ -29,6 +29,7 @@
         {
           "c": 3,
           "v": 4,
+          "p": true,
           "text": "Ja kuuluttaja huusi voimallisesti: \"Teille, kansat, sukukunnat ja kielet, julistetaan:"
         },
         {
@@ -44,11 +45,13 @@
         {
           "c": 3,
           "v": 7,
+          "p": true,
           "text": "Sentähden, heti kun kaikki kansat kuulivat torvien, huilujen, kitarain, harppujen, psalttarien, säkkipillien ja kaikkinaisten muiden soittimien äänen, lankesivat kaikki kansat, sukukunnat ja kielet maahan ja kumartaen rukoilivat kultaista kuvapatsasta, jonka kuningas Nebukadnessar oli pystyttänyt."
         },
         {
           "c": 3,
           "v": 8,
+          "p": true,
           "text": "Silloin astui heti kaldealaisia miehiä esiin syyttämään juutalaisia."
         },
         {
@@ -74,6 +77,7 @@
         {
           "c": 3,
           "v": 13,
+          "p": true,
           "text": "Silloin Nebukadnessar vihan vimmassa käski tuoda Sadrakin, Meesakin ja Abednegon. Kun nämä miehet oli tuotu kuninkaan eteen,"
         },
         {
@@ -89,6 +93,7 @@
         {
           "c": 3,
           "v": 16,
+          "p": true,
           "text": "Sadrak, Meesak ja Abednego vastasivat ja sanoivat kuninkaalle: \"Nebukadnessar! Ei ole tarpeellista meidän vastata sinulle tähän sanaakaan."
         },
         {
@@ -104,6 +109,7 @@
         {
           "c": 3,
           "v": 19,
+          "p": true,
           "text": "Silloin Nebukadnessar tuli kiukkua täyteen Sadrakia, Meesakia ja Abednegoa kohtaan ja hänen hahmonsa muuttui. Ja hän käski ja sanoi, että pätsi oli kuumennettava seitsemän kertaa kuumemmaksi kuin tavallisesti."
         },
         {
@@ -156,6 +162,7 @@
         {
           "c": 1,
           "v": 5,
+          "p": true,
           "text": "Emme myös ole totelleet sinun käskyjäs, emmekä niistä lukua pitäneet, että me olisimme tehneet niiden jälkeen, niinkuin sinä meille käskenyt olit, että me menestyisimme."
         },
         {
@@ -181,6 +188,7 @@
         {
           "c": 1,
           "v": 10,
+          "p": true,
           "text": "Ja älä ota laupiuttas meiltä pois, Abrahamin, rakkaan ystäväs; tähden, ja sinun palvelias Isaakin, ja Israelin sinun pyhäs tähden,"
         },
         {
@@ -206,6 +214,7 @@
         {
           "c": 1,
           "v": 15,
+          "p": true,
           "text": "Niin anna meidän uhrimme tänäpänä sinulle kelvata ja otolliset olla; sillä et sinä anna niitä häpiään tulla, jotka sinun päälles toivovat."
         },
         {
@@ -246,6 +255,7 @@
         {
           "c": 1,
           "v": 23,
+          "p": true,
           "text": "Ja kulutti ympäriltänsä ja poltti Kaldealaiset, joihinka se ulottui, pätsin edessä."
         },
         {
@@ -271,6 +281,7 @@
         {
           "c": 1,
           "v": 28,
+          "p": true,
           "text": "Kiitetty ole sinä sinun pyhässä ja kuuluisassa templissäs, ja sinun pitää kiitetyn ja ylistetyn oleman ijankaikkisesti."
         },
         {
@@ -306,6 +317,7 @@
         {
           "c": 1,
           "v": 35,
+          "p": true,
           "text": "Kaikki vedet taivasten päällä, kiittäkäät Herraa, kunnioittakaat ja ylistäkäät häntä ijankaikkisesti."
         },
         {
@@ -346,6 +358,7 @@
         {
           "c": 1,
           "v": 43,
+          "p": true,
           "text": "Vaikeus ja pimeys, kiittäkäät Herraa, kunnioittakaat ja ylistäkäät häntä ijankaikkisesti."
         },
         {
@@ -396,6 +409,7 @@
         {
           "c": 1,
           "v": 53,
+          "p": true,
           "text": "Kaikki metsän pedot ja eläimet, kiittäkäät Herraa, kunnioittakaat ja ylistäkäät häntä ijankaikkisesti."
         },
         {

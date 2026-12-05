@@ -23,6 +23,7 @@
         {
           "c": 1,
           "v": 3,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Tulkoon valkeus\". Ja valkeus tuli."
         },
         {
@@ -38,6 +39,7 @@
         {
           "c": 1,
           "v": 6,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Tulkoon taivaanvahvuus vetten välille erottamaan vedet vesistä\"."
         },
         {
@@ -53,6 +55,7 @@
         {
           "c": 1,
           "v": 9,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Kokoontukoot vedet, jotka ovat taivaan alla, yhteen paikkaan, niin että kuiva tulee näkyviin\". Ja tapahtui niin."
         },
         {
@@ -78,6 +81,7 @@
         {
           "c": 1,
           "v": 14,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Tulkoot valot taivaanvahvuuteen erottamaan päivää yöstä, ja olkoot ne merkkeinä osoittamassa aikoja, päiviä ja vuosia,"
         },
         {
@@ -108,6 +112,7 @@
         {
           "c": 1,
           "v": 20,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Viliskööt vedet eläviä olentoja, ja lentäkööt linnut maan päällä, taivaanvahvuuden alla\"."
         },
         {
@@ -128,6 +133,7 @@
         {
           "c": 1,
           "v": 24,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Tuottakoon maa elävät olennot, kunkin lajinsa mukaan, karjaeläimet ja matelijat ja metsäeläimet, kunkin lajinsa mukaan\". Ja tapahtui niin:"
         },
         {
@@ -138,6 +144,7 @@
         {
           "c": 1,
           "v": 26,
+          "p": true,
           "text": "Ja Jumala sanoi: \"Tehkäämme ihminen kuvaksemme, kaltaiseksemme; ja vallitkoot he meren kalat ja taivaan linnut ja karjaeläimet ja koko maan ja kaikki matelijat, jotka maassa matelevat\"."
         },
         {
@@ -163,6 +170,7 @@
         {
           "c": 1,
           "v": 31,
+          "p": true,
           "text": "Ja Jumala katsoi kaikkea, mitä hän tehnyt oli, ja katso, se oli sangen hyvää. Ja tuli ehtoo, ja tuli aamu, kuudes päivä."
         },
         {
@@ -183,6 +191,7 @@
         {
           "c": 2,
           "v": 4,
+          "p": true,
           "text": "Tämä on kertomus taivaan ja maan synnystä, kun ne luotiin. Siihen aikaan kun Herra Jumala teki maan ja taivaan,"
         }
       ]

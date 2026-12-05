@@ -33,6 +33,7 @@
         {
           "c": 6,
           "v": 13,
+          "p": true,
           "text": "God said to Noah, “I will bring an end to all flesh, for the earth is filled with violence through them. Behold, I will destroy them and the earth."
         },
         {
@@ -53,6 +54,7 @@
         {
           "c": 6,
           "v": 17,
+          "p": true,
           "text": "I, even I, will bring the flood of waters on this earth, to destroy all flesh having the breath of life from under the sky. Everything that is on the earth will die."
         },
         {
@@ -110,11 +112,13 @@
         {
           "c": 7,
           "v": 5,
+          "p": true,
           "text": "Noah did everything that the LORD commanded him."
         },
         {
           "c": 7,
           "v": 6,
+          "p": true,
           "text": "Noah was six hundred years old when the flood of waters came on the earth."
         },
         {
@@ -150,6 +154,7 @@
         {
           "c": 7,
           "v": 13,
+          "p": true,
           "text": "In the same day Noah, and Shem, Ham, and Japheth—the sons of Noah—and Noah’s wife and the three wives of his sons with them, entered into the ship—"
         },
         {
@@ -170,6 +175,7 @@
         {
           "c": 7,
           "v": 17,
+          "p": true,
           "text": "The flood was forty days on the earth. The waters increased, and lifted up the ship, and it was lifted up above the earth."
         },
         {
@@ -195,6 +201,7 @@
         {
           "c": 7,
           "v": 22,
+          "p": true,
           "text": "All on the dry land, in whose nostrils was the breath of the spirit of life, died."
         },
         {
@@ -242,6 +249,7 @@
         {
           "c": 8,
           "v": 6,
+          "p": true,
           "text": "At the end of forty days, Noah opened the window of the ship which he had made,"
         },
         {
@@ -262,6 +270,7 @@
         {
           "c": 8,
           "v": 10,
+          "p": true,
           "text": "He waited yet another seven days; and again he sent the dove out of the ship."
         },
         {
@@ -277,6 +286,7 @@
         {
           "c": 8,
           "v": 13,
+          "p": true,
           "text": "In the six hundred first year, in the first month, the first day of the month, the waters were dried up from the earth. Noah removed the covering of the ship, and looked. He saw that the surface of the ground was dry."
         },
         {
@@ -287,6 +297,7 @@
         {
           "c": 8,
           "v": 15,
+          "p": true,
           "text": "God spoke to Noah, saying,"
         },
         {
@@ -302,6 +313,7 @@
         {
           "c": 8,
           "v": 18,
+          "p": true,
           "text": "Noah went out, with his sons, his wife, and his sons’ wives with him."
         },
         {
@@ -312,6 +324,7 @@
         {
           "c": 8,
           "v": 20,
+          "p": true,
           "text": "Noah built an altar to the LORD, and took of every clean animal, and of every clean bird, and offered burnt offerings on the altar."
         },
         {

@@ -33,6 +33,7 @@
         {
           "c": 1,
           "v": 36,
+          "p": true,
           "text": "Benaiah the son of Jehoiada answered the king, and said, “Amen. May the LORD, the God of my lord the king, say so."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 1,
           "v": 38,
+          "p": true,
           "text": "So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada, and the Cherethites and the Pelethites went down and had Solomon ride on King David’s mule, and brought him to Gihon."
         },
         {
@@ -53,6 +55,7 @@
         {
           "c": 1,
           "v": 40,
+          "p": true,
           "text": "All the people came up after him, and the people piped with pipes, and rejoiced with great joy, so that the earth shook with their sound."
         }
       ]
@@ -121,6 +124,7 @@
         {
           "c": 3,
           "v": 6,
+          "p": true,
           "text": "Solomon said, “You have shown to your servant David my father great loving kindness, because he walked before you in truth, in righteousness, and in uprightness of heart with you. You have kept for him this great loving kindness, that you have given him a son to sit on his throne, as it is today."
         },
         {
@@ -141,6 +145,7 @@
         {
           "c": 3,
           "v": 10,
+          "p": true,
           "text": "This request pleased the Lord, that Solomon had asked this thing."
         },
         {

@@ -23,6 +23,7 @@
         {
           "c": 15,
           "v": 22,
+          "p": true,
           "text": "Sitten Mooses antoi israelilaisten lähteä liikkeelle Kaislameren luota, ja he menivät Suurin erämaahan. Ja he vaelsivat kolme päivää erämaassa löytämättä vettä."
         },
         {
@@ -48,6 +49,7 @@
         {
           "c": 15,
           "v": 27,
+          "p": true,
           "text": "Sitten he tulivat Eelimiin; siellä oli kaksitoista vesilähdettä ja seitsemänkymmentä palmupuuta. Ja he leiriytyivät siellä veden ääreen."
         },
         {
@@ -75,16 +77,19 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "Mutta kansalla oli siellä jano, ja he napisivat yhä Moosesta vastaan ja sanoivat: \"Minkätähden olet tuonut meidät Egyptistä, antaaksesi meidän ja meidän lastemme ja karjamme kuolla janoon?\""
         },
         {
           "c": 17,
           "v": 4,
+          "p": true,
           "text": "Niin Mooses huusi Herraa ja sanoi: \"Mitä minä teen tälle kansalle? Ei paljon puutu, että he kivittävät minut.\""
         },
         {
           "c": 17,
           "v": 5,
+          "p": true,
           "text": "Herra vastasi Moosekselle: \"Mene kansan edellä ja ota mukaasi muutamia Israelin vanhimpia. Ja ota käteesi sauva, jolla löit Niilivirtaa, ja mene."
         },
         {

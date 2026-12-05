@@ -23,6 +23,7 @@
         {
           "c": 1,
           "v": 26,
+          "p": true,
           "text": "Kuudentena kuukautena sen jälkeen Jumala lähetti enkeli Gabrielin Galilean kaupunkiin, jonka nimi on Nasaret,"
         },
         {
@@ -38,6 +39,7 @@
         {
           "c": 1,
           "v": 29,
+          "p": true,
           "text": "Mutta hän hämmästyi suuresti siitä puheesta ja mietti, mitä tämä tervehdys mahtoi tarkoittaa."
         },
         {
@@ -63,11 +65,13 @@
         {
           "c": 1,
           "v": 34,
+          "p": true,
           "text": "Niin Maria sanoi enkelille: \"Kuinka tämä voi tapahtua, kun minä en miehestä mitään tiedä?\""
         },
         {
           "c": 1,
           "v": 35,
+          "p": true,
           "text": "Enkeli vastasi ja sanoi hänelle: \"Pyhä Henki tulee sinun päällesi, ja Korkeimman voima varjoaa sinut; sentähden myös se pyhä, mikä syntyy, pitää kutsuttaman Jumalan Pojaksi."
         },
         {
@@ -83,6 +87,7 @@
         {
           "c": 1,
           "v": 38,
+          "p": true,
           "text": "Silloin Maria sanoi: \"Katso, minä olen Herran palvelijatar; tapahtukoon minulle sinun sanasi mukaan\". Ja enkeli lähti hänen tyköänsä."
         }
       ]

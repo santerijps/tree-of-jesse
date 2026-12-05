@@ -55,6 +55,7 @@
         {
           "c": 14,
           "v": 5,
+          "p": true,
           "text": "Kun Egyptin kuninkaalle ilmoitettiin, että kansa oli paennut, muuttui faraon ja hänen palvelijainsa mieli kansaa kohtaan, ja he sanoivat: \"Mitä teimmekään, kun päästimme Israelin meitä palvelemasta!\""
         },
         {
@@ -80,6 +81,7 @@
         {
           "c": 14,
           "v": 10,
+          "p": true,
           "text": "Ja kun farao oli lähellä, nostivat israelilaiset silmänsä ja näkivät, että egyptiläiset olivat tulossa heidän jäljessänsä. Silloin israelilaiset peljästyivät kovin ja huusivat Herraa."
         },
         {
@@ -95,6 +97,7 @@
         {
           "c": 14,
           "v": 13,
+          "p": true,
           "text": "Mooses vastasi kansalle: \"Älkää peljätkö; pysykää paikoillanne, niin te näette, minkä pelastuksen Herra tänä päivänä antaa teille; sillä sellaista, minkä näette egyptiläisille tapahtuvan tänä päivänä, ette koskaan enää tule näkemään."
         },
         {
@@ -105,6 +108,7 @@
         {
           "c": 14,
           "v": 15,
+          "p": true,
           "text": "Ja Herra sanoi Moosekselle: \"Miksi huudat minulle? Sano israelilaisille, että he lähtevät liikkeelle."
         },
         {
@@ -135,6 +139,7 @@
         {
           "c": 14,
           "v": 21,
+          "p": true,
           "text": "Ja Mooses ojensi kätensä meren yli. Niin Herra saattoi vahvalla itätuulella, joka puhalsi koko yön, meren väistymään ja muutti meren kuivaksi maaksi; ja vesi jakautui kahtia."
         },
         {
@@ -160,6 +165,7 @@
         {
           "c": 14,
           "v": 26,
+          "p": true,
           "text": "Mutta Herra sanoi Moosekselle: \"Ojenna kätesi meren yli, että vedet palautuisivat ja peittäisivät egyptiläiset, heidän sotavaununsa ja ratsumiehensä\"."
         },
         {
@@ -202,6 +208,7 @@
         {
           "c": 15,
           "v": 2,
+          "p": true,
           "text": "Herra on minun väkevyyteni ja ylistysvirteni, ja hänestä tuli minulle pelastus. Hän on minun Jumalani, ja minä ylistän häntä, hän on minun isäni Jumala, ja minä kunnioitan häntä."
         },
         {
@@ -237,6 +244,7 @@
         {
           "c": 15,
           "v": 9,
+          "p": true,
           "text": "Vihollinen sanoi: 'Minä ajan takaa, minä saavutan heidät, minä jaan saaliin ja tyydytän heissä kostonhimoni; minä paljastan miekkani, minun käteni hävittää heidät'."
         },
         {
@@ -272,6 +280,7 @@
         {
           "c": 15,
           "v": 16,
+          "p": true,
           "text": "Kauhu ja väristys valtasi heidät; sinun käsivartesi väkevyyden tähden he kävivät mykiksi niinkuin kivi. Niin sinun kansasi, Herra, kulkee perille, kulkee perille se kansa, jonka olet itsellesi hankkinut."
         },
         {
@@ -287,6 +296,7 @@
         {
           "c": 15,
           "v": 19,
+          "p": true,
           "text": "Sillä kun faraon hevoset ja hänen sotavaununsa ja ratsumiehensä menivät mereen, palautti Herra meren vedet heidän päällensä; mutta israelilaiset kulkivat kuivaa myöten meren poikki."
         }
       ]

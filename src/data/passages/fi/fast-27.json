@@ -23,11 +23,13 @@
         {
           "c": 7,
           "v": 12,
+          "p": true,
           "text": "Mutta Aahas vastasi: \"En pyydä enkä kiusaa Herraa\"."
         },
         {
           "c": 7,
           "v": 13,
+          "p": true,
           "text": "Siihen hän lausui: \"Kuulkaa, te Daavidin suku, eikö se riitä, että te ihmiset väsytätte, kun vielä minun Jumalanikin itseenne väsytätte?"
         },
         {
@@ -65,6 +67,7 @@
         {
           "c": 8,
           "v": 3,
+          "p": true,
           "text": "Sitten minä lähestyin profeetta-vaimoani, ja hän tuli raskaaksi ja synnytti pojan. Niin Herra sanoi minulle: \"Pane hänelle nimeksi Maher-Saalal Haas-Bas."
         },
         {
@@ -87,6 +90,7 @@
         {
           "c": 8,
           "v": 9,
+          "p": true,
           "text": "Riehukaa, kansat, kuitenkin kukistutte; kuulkaa, kaikki kaukaiset maat: sonnustautukaa, kuitenkin kukistutte; sonnustautukaa, kuitenkin kukistutte."
         },
         {

@@ -48,11 +48,13 @@
         {
           "c": 1,
           "v": 46,
+          "p": true,
           "text": "Ja Maria sanoi: \"Minun sieluni suuresti ylistää Herraa,"
         },
         {
           "c": 1,
           "v": 47,
+          "p": true,
           "text": "ja minun henkeni riemuitsee Jumalasta, vapahtajastani;"
         },
         {
@@ -98,6 +100,7 @@
         {
           "c": 1,
           "v": 56,
+          "p": true,
           "text": "Ja Maria oli hänen tykönänsä noin kolme kuukautta ja palasi jälleen kotiinsa."
         }
       ]

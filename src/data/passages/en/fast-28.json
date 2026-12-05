@@ -55,6 +55,7 @@
         {
           "c": 11,
           "v": 6,
+          "p": true,
           "text": "The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them."
         },
         {
@@ -75,6 +76,7 @@
         {
           "c": 11,
           "v": 10,
+          "p": true,
           "text": "It will happen in that day that the nations will seek the root of Jesse, who stands as a banner of the peoples; and his resting place will be glorious."
         }
       ]

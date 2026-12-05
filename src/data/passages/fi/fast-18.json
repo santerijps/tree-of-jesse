@@ -38,6 +38,7 @@
         {
           "c": 1,
           "v": 6,
+          "p": true,
           "text": "Ja hänen kilpailijattarensa kiusasi häntä kiusaamistaan suututtaaksensa häntä, koska Herra oli sulkenut hänen kohtunsa."
         },
         {
@@ -53,6 +54,7 @@
         {
           "c": 1,
           "v": 9,
+          "p": true,
           "text": "Kun he sitten olivat syöneet ja juoneet Siilossa ja pappi Eeli istui istuimellaan Herran temppelin ovenpielessä, nousi Hanna"
         },
         {
@@ -68,6 +70,7 @@
         {
           "c": 1,
           "v": 12,
+          "p": true,
           "text": "Ja kun hän kauan rukoili Herran edessä, tarkkasi Eeli hänen suutansa,"
         },
         {
@@ -83,6 +86,7 @@
         {
           "c": 1,
           "v": 15,
+          "p": true,
           "text": "Mutta Hanna vastasi ja sanoi: \"Ei, herrani, minä olen murheen raskauttama vaimo; viiniä ja väkijuomaa en ole juonut, vaan minä vuodatin sydämeni Herran eteen."
         },
         {
@@ -93,26 +97,31 @@
         {
           "c": 1,
           "v": 17,
+          "p": true,
           "text": "Eeli vastasi ja sanoi: \"Mene rauhaan, Israelin Jumala antakoon sinulle, mitä olet häneltä pyytänyt\"."
         },
         {
           "c": 1,
           "v": 18,
+          "p": true,
           "text": "Hän sanoi: \"Salli palvelijattaresi saada armo sinun silmiesi edessä\". Niin vaimo meni pois ja söi eikä enää näyttänyt murheelliselta."
         },
         {
           "c": 1,
           "v": 19,
+          "p": true,
           "text": "Varhain seuraavana aamuna he nousivat ja kumartaen rukoilivat Herran edessä; sitten he palasivat ja tulivat kotiinsa Raamaan. Ja Elkana yhtyi vaimoonsa Hannaan, ja Herra muisti tätä."
         },
         {
           "c": 1,
           "v": 20,
+          "p": true,
           "text": "Ja Hanna tuli raskaaksi ja synnytti vuoden vaihteessa pojan ja antoi hänelle nimen Samuel, sanoen: \"Herralta olen minä hänet pyytänyt\"."
         },
         {
           "c": 1,
           "v": 21,
+          "p": true,
           "text": "Sitten se mies, Elkana, ja koko hänen perheensä lähti uhraamaan Herralle jokavuotista teurasuhria ja lupausuhriaan,"
         },
         {
@@ -123,11 +132,13 @@
         {
           "c": 1,
           "v": 23,
+          "p": true,
           "text": "Hänen miehensä Elkana sanoi hänelle: \"Tee, niinkuin hyväksi näet, jää kotiin, kunnes olet hänet vieroittanut; kunhan Herra vain täyttää sanansa\". Niin vaimo jäi kotiin ja imetti poikaansa, kunnes hän vieroitti tämän."
         },
         {
           "c": 1,
           "v": 24,
+          "p": true,
           "text": "Mutta kun hän oli hänet vieroittanut, vei hän hänet kanssansa ottaen mukaansa kolme härkää, yhden eefa-mitan jauhoja ja leilin viiniä; niin hän toi hänet Herran huoneeseen Siiloon. Mutta poika oli vielä pieni."
         },
         {
@@ -158,16 +169,19 @@
         {
           "c": 2,
           "v": 2,
+          "p": true,
           "text": "Ei kukaan ole pyhä niinkuin Herra; paitsi sinua ei ole yhtäkään, eikä ole kalliota meidän Jumalamme vertaista."
         },
         {
           "c": 2,
           "v": 3,
+          "p": true,
           "text": "Älkää yhä ylpeitä puhuko, älköön suustanne lähtekö julkeita sanoja; sillä Herra on kaikkitietävä Jumala, hänen edessänsä punnitaan teot."
         },
         {
           "c": 2,
           "v": 4,
+          "p": true,
           "text": "Urhojen jouset ovat särjetyt, voipuneet vyöttäytyvät voimalla."
         },
         {
@@ -178,6 +192,7 @@
         {
           "c": 2,
           "v": 6,
+          "p": true,
           "text": "Herra antaa kuoleman ja antaa elämän, hän vie alas tuonelaan ja tuo ylös jälleen."
         },
         {

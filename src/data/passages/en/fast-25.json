@@ -23,11 +23,13 @@
         {
           "c": 1,
           "v": 3,
+          "p": true,
           "text": "But Jonah rose up to flee to Tarshish from the presence of the LORD. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of the LORD."
         },
         {
           "c": 1,
           "v": 4,
+          "p": true,
           "text": "But the LORD sent out a great wind on the sea, and there was a mighty storm on the sea, so that the ship was likely to break up."
         },
         {
@@ -43,6 +45,7 @@
         {
           "c": 1,
           "v": 7,
+          "p": true,
           "text": "They all said to each other, “Come! Let’s cast lots, that we may know who is responsible for this evil that is on us.” So they cast lots, and the lot fell on Jonah."
         },
         {
@@ -53,11 +56,13 @@
         {
           "c": 1,
           "v": 9,
+          "p": true,
           "text": "He said to them, “I am a Hebrew, and I fear the LORD, the God of heaven, who has made the sea and the dry land.”"
         },
         {
           "c": 1,
           "v": 10,
+          "p": true,
           "text": "Then the men were exceedingly afraid, and said to him, “What have you done?” For the men knew that he was fleeing from the presence of the LORD, because he had told them."
         },
         {
@@ -68,11 +73,13 @@
         {
           "c": 1,
           "v": 12,
+          "p": true,
           "text": "He said to them, “Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.”"
         },
         {
           "c": 1,
           "v": 13,
+          "p": true,
           "text": "Nevertheless the men rowed hard to get them back to the land; but they could not, for the sea grew more and more stormy against them."
         },
         {
@@ -93,6 +100,7 @@
         {
           "c": 1,
           "v": 17,
+          "p": true,
           "text": "The LORD prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights."
         },
         {
@@ -108,6 +116,7 @@
         {
           "c": 2,
           "v": 3,
+          "p": true,
           "text": "For you threw me into the depths, in the heart of the seas. The flood was all around me. All your waves and your billows passed over me."
         },
         {
@@ -128,6 +137,7 @@
         {
           "c": 2,
           "v": 7,
+          "p": true,
           "text": "“When my soul fainted within me, I remembered the LORD. My prayer came in to you, into your holy temple."
         },
         {
@@ -143,6 +153,7 @@
         {
           "c": 2,
           "v": 10,
+          "p": true,
           "text": "Then the LORD spoke to the fish, and it vomited out Jonah on the dry land."
         },
         {
@@ -158,6 +169,7 @@
         {
           "c": 3,
           "v": 3,
+          "p": true,
           "text": "So Jonah arose, and went to Nineveh, according to the LORD’s word. Now Nineveh was an exceedingly great city, three days’ journey across."
         },
         {
@@ -168,6 +180,7 @@
         {
           "c": 3,
           "v": 5,
+          "p": true,
           "text": "The people of Nineveh believed God; and they proclaimed a fast and put on sackcloth, from their greatest even to their least."
         },
         {
@@ -193,6 +206,7 @@
         {
           "c": 3,
           "v": 10,
+          "p": true,
           "text": "God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it."
         },
         {
@@ -213,11 +227,13 @@
         {
           "c": 4,
           "v": 4,
+          "p": true,
           "text": "The LORD said, “Is it right for you to be angry?”"
         },
         {
           "c": 4,
           "v": 5,
+          "p": true,
           "text": "Then Jonah went out of the city and sat on the east side of the city, and there made himself a booth and sat under it in the shade, until he might see what would become of the city."
         },
         {
@@ -238,11 +254,13 @@
         {
           "c": 4,
           "v": 9,
+          "p": true,
           "text": "God said to Jonah, “Is it right for you to be angry about the vine?” He said, “I am right to be angry, even to death.”"
         },
         {
           "c": 4,
           "v": 10,
+          "p": true,
           "text": "The LORD said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night."
         },
         {

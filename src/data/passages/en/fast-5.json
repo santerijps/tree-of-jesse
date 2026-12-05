@@ -28,6 +28,7 @@
         {
           "c": 12,
           "v": 4,
+          "p": true,
           "text": "So Abram went, as the LORD had told him. Lot went with him. Abram was seventy-five years old when he departed from Haran."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 12,
           "v": 7,
+          "p": true,
           "text": "The LORD appeared to Abram and said, “I will give this land to your offspring.” He built an altar there to the LORD, who had appeared to him."
         }
       ]
@@ -60,6 +62,7 @@
         {
           "c": 15,
           "v": 2,
+          "p": true,
           "text": "Abram said, “Lord GOD, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?”"
         },
         {
@@ -70,6 +73,7 @@
         {
           "c": 15,
           "v": 4,
+          "p": true,
           "text": "Behold, the LORD’s word came to him, saying, “This man will not be your heir, but he who will come out of your own body will be your heir.”"
         },
         {
@@ -102,6 +106,7 @@
         {
           "c": 17,
           "v": 3,
+          "p": true,
           "text": "Abram fell on his face. God talked with him, saying,"
         },
         {
@@ -132,6 +137,7 @@
         {
           "c": 17,
           "v": 9,
+          "p": true,
           "text": "God said to Abraham, “As for you, you shall keep my covenant, you and your offspring after you throughout their generations."
         }
       ]

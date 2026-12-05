@@ -18,6 +18,7 @@
         {
           "c": 1,
           "v": 2,
+          "p": true,
           "text": "Abraham became the father of Isaac. Isaac became the father of Jacob. Jacob became the father of Judah and his brothers."
         },
         {
@@ -43,6 +44,7 @@
         {
           "c": 1,
           "v": 7,
+          "p": true,
           "text": "Solomon became the father of Rehoboam. Rehoboam became the father of Abijah. Abijah became the father of Asa."
         },
         {
@@ -68,6 +70,7 @@
         {
           "c": 1,
           "v": 12,
+          "p": true,
           "text": "After the exile to Babylon, Jechoniah became the father of Shealtiel. Shealtiel became the father of Zerubbabel."
         },
         {
@@ -93,11 +96,13 @@
         {
           "c": 1,
           "v": 17,
+          "p": true,
           "text": "So all the generations from Abraham to David are fourteen generations; from David to the exile to Babylon fourteen generations; and from the carrying away to Babylon to the Christ, fourteen generations."
         },
         {
           "c": 1,
           "v": 18,
+          "p": true,
           "text": "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit."
         },
         {
@@ -118,16 +123,19 @@
         {
           "c": 1,
           "v": 22,
+          "p": true,
           "text": "Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,"
         },
         {
           "c": 1,
           "v": 23,
+          "p": true,
           "text": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”"
         },
         {
           "c": 1,
           "v": 24,
+          "p": true,
           "text": "Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;"
         },
         {

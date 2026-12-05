@@ -28,6 +28,7 @@
         {
           "c": 6,
           "v": 4,
+          "p": true,
           "text": "Ja enkeli sanoi hänelle: tartu hänen kiduksiinsa, ja vedä häntä ylös. Ja hän veti hänen maalle, niin hän pyrisi hänen jalkainsa edessä."
         },
         {
@@ -38,11 +39,13 @@
         {
           "c": 6,
           "v": 6,
+          "p": true,
           "text": "Ja monikahdat kappaleet kalasta he paistoivat ja ottivat kanssansa matkalle: ne muut he suolasivat evääksi matkalle, siihenasti että he tulisivat Rageksen Mediaan."
         },
         {
           "c": 6,
           "v": 7,
+          "p": true,
           "text": "Niin Tobia kysyi enkeliltä Ja sanoi hänelle: minä rukoilen sinua, Atsaria veljeni. ettäs sanoisit minulle, mitä voiteita niistä kappaleista tehdä taidetaan, jotka minun käskit tähdellä pitää?"
         },
         {
@@ -53,6 +56,7 @@
         {
           "c": 6,
           "v": 9,
+          "p": true,
           "text": "Ja kalan maksa on hyvä silmiä voidella, että kalvo pois kuluu."
         },
         {
@@ -73,6 +77,7 @@
         {
           "c": 6,
           "v": 13,
+          "p": true,
           "text": "Ano siis häntä hänen isältänsä niin hän antaa hänen sinulle emännäksi."
         },
         {
@@ -83,6 +88,7 @@
         {
           "c": 6,
           "v": 15,
+          "p": true,
           "text": "Sentähden pelkään minä, ettei minun myös niin kävisi, niin kuolisivat minun vanhempani murheisiinsa, että minä ainoa poika olen."
         },
         {
@@ -118,16 +124,19 @@
         {
           "c": 7,
           "v": 4,
+          "p": true,
           "text": "Raguel sanoi heille: tunnetteko minun veljeni Tobian? Ja he sanoivat: me tunnemme hänen hyvin"
         },
         {
           "c": 7,
           "v": 5,
+          "p": true,
           "text": "Ja kuin hän nyt paljon hyvää puhui Tobiasta, sanoi enkeli Raguelille: Tobia, jonkas perään kysyt, on tämän nuoren miehen isä."
         },
         {
           "c": 7,
           "v": 6,
+          "p": true,
           "text": "Ja Raguel nojasi hänen puoleensa, itki, rupesi hänen kaulaansa, ja suuta antoi hänen,"
         },
         {
@@ -143,6 +152,7 @@
         {
           "c": 7,
           "v": 9,
+          "p": true,
           "text": "Sitte käski Raguel tappaa lampaan ja valmistaa ruokaa. Ja kuin he heitä rukoilivat pöydän tykö istumaan,"
         },
         {
@@ -158,6 +168,7 @@
         {
           "c": 7,
           "v": 12,
+          "p": true,
           "text": "Ja kuin ei hän vastata tahtonut, sanoi enkeli hänelle: älä pelkää hänelle antaa piikaa: sinun tyttäres on hänelle aiottu vaimoksi; sillä hän pelkää Jumalaa, sentähden ei pitänyt yksikään muu sinun tytärtäs saaman."
         },
         {
@@ -178,6 +189,7 @@
         {
           "c": 7,
           "v": 16,
+          "p": true,
           "text": "Ja he ottivat kirjan ja kirjoittivat avioliiton, Ja kiittivät Jumalaa ja pitivät vieraspitoa. Ja Raguel kutsui tykönsä emäntänsä Ednan, ja käski hänen toisen kammion valmistaa. Ja he veivät sinne tyttärensä Saaran, ja hän itki. Ja hän sanoi hänelle: ole hyvässä turvassa, minun tyttäreni: taivaan Herra antakoon sinulle ilon siitä murheesta, jonka sinä kärsinyt olet!"
         },
         {
@@ -218,11 +230,13 @@
         {
           "c": 8,
           "v": 8,
+          "p": true,
           "text": "Sinä olet tehnyt Adamin maan tomusta ja olet hänelle antanut Hevan apulaiseksi."
         },
         {
           "c": 8,
           "v": 9,
+          "p": true,
           "text": "Ja nyt, Herra! sinä tiedät, etten minä pahasta himosta tätä minun sisartani vaimokseni ottanut ole, vaan että minä lapsia siittäisin, jonka kautta sinun pyhä' nimes iankaikkisesti kiitettäisiin ja ylistettäisiin."
         },
         {
@@ -243,6 +257,7 @@
         {
           "c": 8,
           "v": 13,
+          "p": true,
           "text": "Ja kuin he haudan tehneet olivat, tuli Raguel emäntänsä tykö ja sanoi:"
         },
         {
@@ -253,6 +268,7 @@
         {
           "c": 8,
           "v": 15,
+          "p": true,
           "text": "Ja piika meni kammioon, ja löysi heidät molemmat terveinä ja raittiina makaavan toinen toisensa tykönä."
         },
         {
@@ -268,6 +284,7 @@
         {
           "c": 8,
           "v": 18,
+          "p": true,
           "text": "Sinä olet armahtanut näitä kahta ainoaa lasta. Ja nyt, Herra, anna heidän aina sinua kiittää senkaltaisen armon edestä, ja sinulle aina kiitosta uhrata, että muut ihmiset heissä tuntisivat, että sinä olet ainoa Jumala kaikessa maailmassa."
         },
         {
@@ -313,6 +330,7 @@
         {
           "c": 9,
           "v": 6,
+          "p": true,
           "text": "Silloin otti enkeli Raphael Raguelin palvelian ja kaksi kamelia, ja meni Ragekseen ja löysi Gabelin, ja antoi hänelle kirjoituksen ja sai rahan häneltä, Ja ilmoitti hänelle kaikki, mitä tapahtunut oli Tobian pojalle, ja kutsui häntä häihin. Ja kuin he tulivat Raguelin huoneesen, löysivät he Tobian pöydän tykönä, ja katso, hän nousi hänen tähtensä ja antoivat suuta toinen toisensa. Ja Gabel itki, ja kiitti Jumalaa, ja sanoi: Israelin Jumala siunatkoon sinua; sillä sinä olet kunniallisen, hurskaan ja jumalisen miehen poika, joka vaivaisille paljo hyvää tehnyt on. Siunattu olkoon sinun vaimos ja sinun vanhempas. Ja Jumala antakoon teidän nähdä teidän lapsenne ja lastenne lapset kolmanteen ja neljänteen polveen, ja siunattu olkoon sinun siemenes Israelin Jumalalta, joka hallitsee ja vallitsee ijankaikkiseen! Ja kuin he kaikki amen! sanoneet olivat, istuivat he pöydän tykö, vaan he aterioitsivat ja iloitsivat Jumalan pelvossa."
         }
       ]
@@ -340,6 +358,7 @@
         {
           "c": 11,
           "v": 5,
+          "p": true,
           "text": "Mutta Hanna istui joka päivä tien vieressä mäellä, niin että hän sai katsoa kauvas ympärillensä."
         },
         {
@@ -350,6 +369,7 @@
         {
           "c": 11,
           "v": 7,
+          "p": true,
           "text": "Ja Raphael sanoi Tobialle: kohta kuin sinä huoneesen tulet, niin rnkoile ja huuda Herran tykö, ja kiitä häntä, ja mene sitte isäs tykö, ja anna hänelle suuta."
         },
         {
@@ -360,11 +380,13 @@
         {
           "c": 11,
           "v": 9,
+          "p": true,
           "text": "Niin juoksi koira edellä, jonka he kanssansa ottaneet olivat, ja liehakoitsi hännällänsä, hyppeli ja oli iloinen."
         },
         {
           "c": 11,
           "v": 10,
+          "p": true,
           "text": "Ja hänen sokia isänsä nousi äkisti, ja kiiruhti niin kovin, että hän loukkasi itsensä; niin hän kutsui palvelian tykönsä, joka häntä talutti kädestä kohtaamaan poikaansa."
         },
         {
@@ -385,6 +407,7 @@
         {
           "c": 11,
           "v": 14,
+          "p": true,
           "text": "Ja hän kärsi sitä puolen hetkeä, ja kaihi läksi hänen silmistänsä, niinkuin munan kalvo!"
         },
         {
@@ -395,6 +418,7 @@
         {
           "c": 11,
           "v": 16,
+          "p": true,
           "text": "Ja he kiittivät Jumalaa, hän ja hänen emäntänsä, ja kaikki jotka sen tietää saivat."
         },
         {
@@ -449,6 +473,7 @@
         {
           "c": 12,
           "v": 16,
+          "p": true,
           "text": "Ja kuin he sen kuulivat, hämmästyivät he, vapisivat ja lankesivat maahan kasvoillensa."
         },
         {
