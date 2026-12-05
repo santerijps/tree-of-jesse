@@ -42,6 +42,11 @@ const strings = {
     untilFast_other: '{n} days until the fast begins',
     fastBeginsToday: 'The Nativity Fast begins today.',
     progressLabel: 'Progress through the fast',
+    progressValue: 'Day {n} of 40',
+    untilTheophany_one: '{n} day until Theophany',
+    untilTheophany_other: '{n} days until Theophany',
+    yesterdayReading: "Yesterday's reading:",
+    startDayOne: 'Start with day 1',
     browseAll: 'Browse all readings',
 
     today: 'Today',
@@ -117,6 +122,11 @@ const strings = {
     untilFast_other: '{n} päivää joulupaaston alkuun',
     fastBeginsToday: 'Joulupaasto alkaa tänään.',
     progressLabel: 'Joulupaaston eteneminen',
+    progressValue: 'Päivä {n}/40',
+    untilTheophany_one: '{n} päivä Teofaniaan',
+    untilTheophany_other: '{n} päivää Teofaniaan',
+    yesterdayReading: 'Eilinen lukukappale:',
+    startDayOne: 'Aloita ensimmäisestä päivästä',
     browseAll: 'Selaa kaikkia lukukappaleita',
 
     today: 'Tänään',

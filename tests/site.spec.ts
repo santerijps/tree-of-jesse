@@ -45,7 +45,49 @@ test.describe('home page "today" logic', () => {
     const page = await context.newPage();
     await page.goto('/tree-of-jesse/en/');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Choose a day');
+    await expect(page.getByRole('list', { name: 'Days on the Tree of Jesse' }).getByRole('link')).toHaveCount(52);
     await context.close();
+  });
+
+  test("shows today's symbol, weekday, progress and yesterday's reading", async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-12-05T10:00:00'));
+    await page.goto('/tree-of-jesse/en/');
+    const card = page.locator('[data-today]');
+    await expect(card.locator('img.today-symbol')).toHaveAttribute('src', '/tree-of-jesse/symbols/sling.svg');
+    await expect(card.locator('img.today-symbol')).toHaveAttribute('alt', '');
+    await expect(card.getByText('Saturday 5 December')).toBeVisible();
+    await expect(card.getByRole('progressbar')).toHaveAttribute('aria-valuetext', 'Day 21 of 40');
+    await expect(card.getByRole('link', { name: 'David the Anointed King' })).toHaveAttribute(
+      'href',
+      '/tree-of-jesse/en/day/20/',
+    );
+  });
+
+  test('on day 1 there is no yesterday link', async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-11-15T10:00:00'));
+    await page.goto('/tree-of-jesse/en/');
+    await expect(page.getByText("Yesterday's reading:")).toHaveCount(0);
+  });
+
+  test('on Christmas Day it greets, then counts down to Theophany', async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-12-25T10:00:00'));
+    await page.goto('/tree-of-jesse/en/');
+    await expect(page.getByText('Christ is born! Glorify Him!')).toBeVisible();
+    await expect(page.locator('[data-today]').getByRole('link', { name: 'The Journey to Bethlehem' })).toBeVisible();
+    await expect(page.getByRole('progressbar')).toHaveCount(0);
+
+    await page.clock.setFixedTime(new Date('2027-01-05T10:00:00'));
+    await page.reload();
+    await expect(page.getByText('1 day until Theophany')).toBeVisible();
+  });
+
+  test('outside the season it offers day 1', async ({ page }) => {
+    await page.clock.setFixedTime(new Date('2026-07-01T10:00:00'));
+    await page.goto('/tree-of-jesse/fi/');
+    await expect(page.getByRole('link', { name: 'Aloita ensimmäisestä päivästä' })).toHaveAttribute(
+      'href',
+      '/tree-of-jesse/fi/paiva/1/',
+    );
   });
 });
 

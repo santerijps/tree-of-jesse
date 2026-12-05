@@ -5,8 +5,8 @@ import JesseTree from '../components/JesseTree.astro';
 import StateLegend from '../components/StateLegend.astro';
 import { allSeasonDays } from '../lib/season';
 import { dayDate, dayLabel } from '../lib/days';
-import { dayRoute, pathFor, type Lang } from '../i18n/routes';
-import { rawStrings, useStrings } from '../i18n/ui';
+import { base, dayRoute, pathFor, type Lang } from '../i18n/routes';
+import { locale, rawStrings, useStrings } from '../i18n/ui';
 import { findDay } from '../data/days';
 
 interface Props {
@@ -25,11 +25,13 @@ const days = Object.fromEntries(
       date: dayDate(lang, d),
       title: findDay(d.kind, d.n).title[lang],
       href: pathFor(lang, dayRoute(d)),
+      symbol: `${base}symbols/${findDay(d.kind, d.n).symbol}.svg`,
     },
   ]),
 );
 const homeData = {
   lang,
+  locale: locale(lang),
   days,
   strings: {
     untilNativity_one: s.untilNativity_one,
@@ -38,6 +40,9 @@ const homeData = {
     untilFast_other: s.untilFast_other,
     nativityToday: s.nativityToday,
     fastBeginsToday: s.fastBeginsToday,
+    untilTheophany_one: s.untilTheophany_one,
+    untilTheophany_other: s.untilTheophany_other,
+    progressValue: s.progressValue,
   },
 };
 ---
@@ -57,7 +62,7 @@ const homeData = {
 
       <template id="tpl-in-season">
         <div class="today-card">
-          <Ornament name="flower" size={28} class="today-flower" />
+          <img class="today-symbol" data-slot="symbol" src="" width="128" height="128" alt="" />
           <p class="eyebrow" data-slot="date"></p>
           <h1 id="today-heading" data-slot="label"></h1>
           <p class="today-title" data-slot="title"></p>
@@ -71,6 +76,9 @@ const homeData = {
             <span class="visually-hidden" id="progress-label">{t('progressLabel')}</span>
             <progress max="40" aria-labelledby="progress-label" data-slot="progress"></progress>
           </div>
+          <p class="yesterday" data-slot="yesterday-wrap">
+            {t('yesterdayReading')} <a data-slot="yesterday"></a>
+          </p>
         </div>
       </template>
 
@@ -81,7 +89,8 @@ const homeData = {
           <p class="lead">{t('outOfSeasonText')}</p>
           <p class="countdown" data-slot="countdown"></p>
           <p class="cta-row">
-            <a class="button" href={pathFor(lang, { key: 'calendar' })}>{t('chooseDay')}</a>
+            <a class="button" href={pathFor(lang, dayRoute({ kind: 'fast', n: 1 }))}>{t('startDayOne')}</a>
+            <a class="button button--quiet" href={pathFor(lang, { key: 'calendar' })}>{t('chooseDay')}</a>
           </p>
         </div>
       </template>
@@ -112,7 +121,7 @@ const homeData = {
 </Base>
 
 <script>
-  import { daysUntilNativity, daysUntilNextFast, seasonDayFor } from '../lib/season';
+  import { daysUntilNativity, daysUntilNextFast, neighbours, seasonDayFor } from '../lib/season';
   import { initDayStates } from '../lib/dayStates';
 
   initDayStates();
@@ -125,7 +134,8 @@ const homeData = {
 
   type HomeData = {
     lang: string;
-    days: Record<string, { label: string; date: string; title: string; href: string }>;
+    locale: string;
+    days: Record<string, { label: string; date: string; title: string; href: string; symbol: string }>;
     strings: Record<string, string>;
   };
 
@@ -145,17 +155,36 @@ const homeData = {
 
     if (today) {
       const info = data.days[`${today.kind}-${today.n}`];
-      slot('date')!.textContent = info.date;
+      slot<HTMLImageElement>('symbol')!.src = info.symbol;
+      // "Saturday 5 December": the weekday comes from the visitor's own calendar.
+      slot('date')!.textContent = new Intl.DateTimeFormat(data.locale, {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+      }).format(now);
       slot('label')!.textContent = info.label;
       slot('title')!.textContent = info.title;
       slot<HTMLAnchorElement>('link')!.href = info.href;
       const until = daysUntilNativity(now);
       if (today.kind === 'fast') {
         slot('countdown')!.textContent = plural('untilNativity', until);
-        slot<HTMLProgressElement>('progress')!.value = today.n;
+        const progress = slot<HTMLProgressElement>('progress')!;
+        progress.value = today.n;
+        progress.setAttribute('aria-valuetext', data.strings.progressValue.replace('{n}', String(today.n)));
       } else {
-        slot('countdown')!.textContent = today.n === 1 ? data.strings.nativityToday : '';
+        // Christmas: the greeting on the day itself, then the days until Theophany (6 January).
+        slot('countdown')!.textContent =
+          today.n === 1 ? data.strings.nativityToday : plural('untilTheophany', 13 - today.n);
         slot('progress-wrap')!.remove();
+      }
+      const { prev } = neighbours(today);
+      if (prev) {
+        const before = data.days[`${prev.kind}-${prev.n}`];
+        const link = slot<HTMLAnchorElement>('yesterday')!;
+        link.href = before.href;
+        link.textContent = before.title;
+      } else {
+        slot('yesterday-wrap')!.remove();
       }
     } else {
       const until = daysUntilNextFast(now);
@@ -187,9 +216,29 @@ const homeData = {
   .today-card > * + * {
     margin-top: var(--space-4);
   }
+  /* Until the script has chosen the card, keep the no-JS fallback's space but don't show it,
+     so the page doesn't flash one card and then another. */
+  :global(.js) [data-today-fallback] {
+    visibility: hidden;
+  }
   .today-card :global(.today-flower) {
     margin-inline: auto;
     color: var(--ornament);
+  }
+  .today-symbol {
+    display: block;
+    width: clamp(6.5rem, 26vw, 8rem);
+    height: auto;
+    margin: calc(-1 * var(--space-2)) auto 0;
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 3px var(--bg-raised),
+      0 0 0 5px var(--accent),
+      0 0 20px 8px color-mix(in srgb, var(--ornament) 45%, transparent);
+  }
+  .yesterday {
+    font-size: 0.95rem;
+    color: var(--text-soft);
   }
   .lead {
     font-size: 1.15em;
