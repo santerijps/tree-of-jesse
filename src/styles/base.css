@@ -214,12 +214,48 @@
   }
 }
 
+/* Print: black on white, no navigation or controls, a compact site title. */
 @media print {
-  body {
-    background: #fff;
-    color: #000;
+  @page {
+    margin: 18mm 16mm;
   }
-  .no-print {
+  :root,
+  :root[data-theme] {
+    --bg: #fff;
+    --bg-raised: #fff;
+    --bg-sunk: #fff;
+    --text: #000;
+    --text-soft: #333;
+    --heading: #2b1d14;
+    --gold-text: #555;
+    --link: #000;
+    --rule: #999;
+    --ornament: #777;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000;
+    font-size: 11pt;
+  }
+  main {
+    padding-block: 0;
+  }
+  .wrap {
+    padding-inline: 0;
+    max-width: none;
+  }
+  .no-print,
+  .site-footer,
+  .skip-link {
     display: none !important;
+  }
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  a {
+    text-decoration: none;
   }
 }

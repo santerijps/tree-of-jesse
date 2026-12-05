@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ornament from '../components/Ornament.astro';
+import Passage from '../components/Passage.astro';
 import { dayRoute, pathFor, type Lang } from '../i18n/routes';
 import { useStrings } from '../i18n/ui';
 import { bookNames, parseRef } from '../lib/bible';
@@ -19,7 +20,9 @@ const { prev, next } = neighbours(day);
 const entry = findDay(day.kind, day.n);
 const passage = getPassage(lang, day);
 const title = entry.title[lang];
-const multiple = passage.sections.length > 1;
+
+const words = passage.sections.flatMap((s) => s.verses).reduce((n, v) => n + v.text.split(/\s+/).length, 0);
+const minutes = Math.max(1, Math.round(words / 180));
 
 const missingRefs = (passage.missing ?? [])
   .map(({ ref }) => {
@@ -33,6 +36,11 @@ const missingRefs = (passage.missing ?? [])
     return `${bookNames[r.book][lang]} ${r.startChapter}${verses}`;
   })
   .join('; ');
+
+const neighbour = (d: SeasonDay | null) =>
+  d && { href: pathFor(lang, dayRoute(d)), label: dayLabel(lang, d, 'short'), title: findDay(d.kind, d.n).title[lang] };
+const prevLink = neighbour(prev);
+const nextLink = neighbour(next);
 ---
 
 <Base lang={lang} route={dayRoute(day)} title={`${dayLabel(lang, day, 'short')}: ${title}`}>
@@ -42,24 +50,51 @@ const missingRefs = (passage.missing ?? [])
       <h1 id="day-title">{title}</h1>
       <p class="reference">{passage.reference}</p>
       {entry.refNote && <p class="ref-note">{entry.refNote[lang]}</p>}
+      <p class="meta">
+        <span>{t('symbolLabel').replace('{x}', entry.symbolName[lang])}</span>
+        <span aria-hidden="true">·</span>
+        <span>{t('readingTime', minutes)}</span>
+      </p>
     </header>
 
-    <div class="prose passage">
+    <div class="reading">
+      <div class="toolbar no-print" role="group" aria-label={t('readingOptions')}>
+        <button type="button" class="tool" aria-pressed="true" data-verse-toggle hidden>
+          <span class="check" aria-hidden="true"></span>
+          {t('verseNumbers')}
+        </button>
+        <button type="button" class="tool" data-print hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"></path>
+          </svg>
+          {t('print')}
+        </button>
+      </div>
+
       {
-        passage.sections.map((section) => (
-          <section>
-            {multiple && <h2 class="section-label">{section.label}</h2>}
-            <p>
-              {section.verses.map((verse) => (
-                <>
-                  <sup class="vn">{verse.v}</sup>
-                  {verse.text}{' '}
-                </>
+        passage.sections.length >= 3 && (
+          <nav class="jump no-print" aria-labelledby="jump-title">
+            <h2 id="jump-title" class="jump-title">
+              {t('inThisReading')}
+            </h2>
+            <ol>
+              {passage.sections.map((section, i) => (
+                <li>
+                  <a href={`#part-${i + 1}`}>{section.label}</a>
+                </li>
               ))}
-            </p>
-          </section>
-        ))
+            </ol>
+          </nav>
+        )
       }
+
+      <Passage passage={passage} />
+
       {missingRefs && <p class="missing">{t('missingPart').replace('{refs}', missingRefs)}</p>}
       <p class="source">
         {t('bibleText')}: {passage.sources.map((s) => t(`source_${s}`)).join(' · ')}
@@ -68,83 +103,231 @@ const missingRefs = (passage.missing ?? [])
 
     <span class="rule" aria-hidden="true"><Ornament name="flower" size={18} /></span>
 
-    <nav class="day-nav no-print" aria-label={t('dayNav')}>
-      {
-        prev && (
-          <a class="button button--quiet" rel="prev" href={pathFor(lang, dayRoute(prev))}>
-            <span aria-hidden="true">←</span>
-            <span>
-              <span class="visually-hidden">{t('previousDay')}: </span>
-              {dayLabel(lang, prev, 'short')}
-            </span>
-          </a>
-        )
-      }
-      {
-        next && (
-          <a class="button button--quiet next" rel="next" href={pathFor(lang, dayRoute(next))}>
-            <span>
-              <span class="visually-hidden">{t('nextDay')}: </span>
-              {dayLabel(lang, next, 'short')}
-            </span>
-            <span aria-hidden="true">→</span>
-          </a>
-        )
-      }
+    <nav class="day-nav no-print" aria-labelledby="day-nav-title">
+      <h2 id="day-nav-title" class="visually-hidden">{t('dayNavHeading')}</h2>
+      <div class="day-nav-links">
+        {
+          prevLink && (
+            <a class="nav-card prev" rel="prev" href={prevLink.href} aria-keyshortcuts="ArrowLeft">
+              <span class="nav-dir">
+                <span aria-hidden="true">← </span>
+                {t('previousDay')}
+              </span>
+              <span class="nav-day">{prevLink.label}</span>
+              <span class="nav-title">{prevLink.title}</span>
+            </a>
+          )
+        }
+        {
+          nextLink && (
+            <a class="nav-card next" rel="next" href={nextLink.href} aria-keyshortcuts="ArrowRight">
+              <span class="nav-dir">
+                {t('nextDay')}
+                <span aria-hidden="true"> →</span>
+              </span>
+              <span class="nav-day">{nextLink.label}</span>
+              <span class="nav-title">{nextLink.title}</span>
+            </a>
+          )
+        }
+      </div>
+      <p class="hint">{t('keyboardHint')}</p>
+      <p class="back">
+        <a href={pathFor(lang, { key: 'readings' })}>{t('navReadings')}</a>
+        <span aria-hidden="true"> · </span>
+        <a href={pathFor(lang, { key: 'calendar' })}>{t('navCalendar')}</a>
+      </p>
     </nav>
   </article>
 </Base>
 
+<script>
+  import { initArrowKeys, initPrintButton, initVerseToggle } from '../lib/reading';
+  initVerseToggle();
+  initPrintButton();
+  initArrowKeys();
+</script>
+
 <style>
   .day-header {
     text-align: center;
-    margin-bottom: var(--space-6);
+    max-width: 46rem;
+    margin: 0 auto var(--space-6);
   }
   .day-header > * + * {
     margin-top: var(--space-3);
   }
   .reference {
-    font-size: 1.15em;
+    font-size: 1.2em;
     font-style: italic;
   }
   .ref-note {
     font-size: 0.95rem;
     color: var(--text-soft);
-    max-width: 40rem;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 var(--space-2);
+    font-size: 0.95rem;
+    color: var(--text-soft);
+  }
+
+  .reading {
+    max-width: var(--measure);
     margin-inline: auto;
   }
-  .passage {
-    margin-inline: auto;
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--rule);
   }
-  .section-label {
-    font-size: 1.15rem;
-    margin-top: var(--space-6);
+  .tool {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--target);
+    padding-inline: var(--space-3);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--text);
+    font-size: 0.95rem;
+    cursor: pointer;
   }
-  .passage section:first-child .section-label {
-    margin-top: 0;
+  .tool:hover {
+    border-color: var(--ornament);
   }
-  .vn {
-    font-size: 0.65em;
-    color: var(--gold-text);
-    font-variant-numeric: lining-nums;
-    margin-inline-end: 0.15em;
+  .tool[hidden] {
+    display: none;
   }
+  .check {
+    width: 1.05em;
+    height: 1.05em;
+    border: 1.5px solid currentColor;
+    border-radius: 2px;
+    display: grid;
+    place-items: center;
+  }
+  .tool[aria-pressed='true'] .check::after {
+    content: '';
+    width: 0.32em;
+    height: 0.6em;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-0.08em) rotate(45deg);
+  }
+
+  .jump {
+    margin-bottom: var(--space-6);
+    padding: var(--space-4) var(--space-5);
+    background: var(--bg-sunk);
+    border-left: 3px solid var(--ornament);
+  }
+  .jump-title {
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    margin-bottom: var(--space-2);
+  }
+  .jump ol {
+    padding-left: 1.4em;
+  }
+  .jump li {
+    min-height: 1.75rem;
+  }
+
   .missing {
+    margin-top: var(--space-5);
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--accent);
     background: var(--bg-sunk);
   }
   .source {
+    margin-top: var(--space-5);
     font-size: 0.95rem;
     color: var(--text-soft);
   }
+
   .day-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: var(--space-3);
+    max-width: 52rem;
+    margin-inline: auto;
   }
-  .day-nav .next {
-    margin-left: auto;
+  .day-nav-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: var(--space-4);
+  }
+  .nav-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding: var(--space-4) var(--space-5);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--bg-raised);
+    color: var(--text);
+    text-decoration: none;
+    box-shadow: var(--shadow);
+    transition: border-color 150ms ease;
+  }
+  .nav-card:hover {
+    border-color: var(--ornament);
+    color: var(--text);
+  }
+  .nav-card.next {
+    text-align: right;
+    grid-column: -2;
+  }
+  .nav-dir {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    color: var(--gold-text);
+  }
+  .nav-day {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+  }
+  .nav-title {
+    font-size: 1.2rem;
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.18em;
+  }
+  .nav-card:hover .nav-title {
+    color: var(--link-hover);
+  }
+  .hint,
+  .back {
+    margin-top: var(--space-4);
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--text-soft);
+  }
+  /* The keyboard hint is pointless on touch-only devices. */
+  @media (hover: none) and (pointer: coarse) {
+    .hint {
+      display: none;
+    }
+  }
+
+  @media print {
+    .day-header {
+      margin-bottom: 1.2em;
+    }
+    .reading {
+      max-width: none;
+    }
+    .missing {
+      border-left-color: #000;
+      background: none;
+    }
   }
 </style>

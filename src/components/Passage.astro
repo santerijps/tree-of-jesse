@@ -1,0 +1,141 @@
+---
+/**
+ * The Bible text of one day.
+ * - One <section> per part of the reading, with a heading when there are several parts.
+ * - A new paragraph at each chapter; the first verse of a chapter is numbered "c:v".
+ * - The very first letter is an illuminated initial (CSS ::first-letter, so the word stays
+ *   whole for screen readers and copy-paste).
+ */
+import type { Passage } from '../lib/passages';
+import type { Verse } from '../lib/bible';
+
+interface Props {
+  passage: Passage;
+}
+const { passage } = Astro.props;
+const multiple = passage.sections.length > 1;
+
+/** Split a section's verses into paragraphs at chapter changes. */
+function paragraphs(verses: Verse[]): Verse[][] {
+  const out: Verse[][] = [];
+  for (const verse of verses) {
+    const last = out[out.length - 1];
+    if (last && last[last.length - 1].c === verse.c) last.push(verse);
+    else out.push([verse]);
+  }
+  return out;
+}
+---
+
+<div class="passage">
+  {
+    passage.sections.map((section, s) => {
+      const paras = paragraphs(section.verses);
+      const spansChapters = paras.length > 1;
+      return (
+        <section id={`part-${s + 1}`} aria-labelledby={multiple ? `part-${s + 1}-title` : undefined}>
+          {multiple && (
+            <h2 class="part-title" id={`part-${s + 1}-title`}>
+              {section.label}
+            </h2>
+          )}
+          {paras.map((verses, p) => {
+            const initial = s === 0 && p === 0;
+            return (
+              <p class:list={['para', { 'has-initial': initial }]}>
+                {verses.map((verse, i) => {
+                  const showChapter = i === 0 && (spansChapters || p > 0);
+                  const number = showChapter ? `${verse.c}:${verse.v}` : `${verse.v}`;
+                  return (
+                    <>
+                      <sup class:list={['vn', { 'visually-hidden': initial && i === 0 }]}>{number}</sup>
+                      {verse.text}{' '}
+                    </>
+                  );
+                })}
+              </p>
+            );
+          })}
+        </section>
+      );
+    })
+  }
+</div>
+
+<style>
+  .passage {
+    font-size: 1.08em;
+    line-height: 1.7;
+    hyphens: auto;
+  }
+  .part-title {
+    font-size: 1.15rem;
+    letter-spacing: 0.05em;
+    margin-block: var(--space-6) var(--space-3);
+    scroll-margin-top: var(--space-5);
+  }
+  section:first-child .part-title {
+    margin-top: 0;
+  }
+  .para + .para {
+    margin-top: var(--space-4);
+  }
+  .vn {
+    font-size: 0.62em;
+    color: var(--gold-text);
+    font-variant-numeric: lining-nums;
+    font-weight: 500;
+    margin-inline-end: 0.12em;
+    vertical-align: 0.45em;
+    line-height: 0;
+    user-select: none;
+  }
+  :global(html[data-verses='off']) .vn {
+    display: none;
+  }
+
+  /* Illuminated initial: a gold-framed violet square with a gilded letter. */
+  .has-initial::first-letter {
+    float: left;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 3.6em;
+    line-height: 1;
+    padding: 0.12em 0.16em 0.06em;
+    margin: 0.06em 0.14em 0 0;
+    color: #f3dcaa;
+    background-color: #4b2a5c;
+    background-image:
+      radial-gradient(circle at 12% 14%, #d9b36a 0 2px, transparent 2.5px),
+      radial-gradient(circle at 88% 14%, #d9b36a 0 2px, transparent 2.5px),
+      radial-gradient(circle at 12% 86%, #d9b36a 0 2px, transparent 2.5px),
+      radial-gradient(circle at 88% 86%, #d9b36a 0 2px, transparent 2.5px),
+      radial-gradient(circle at 50% 40%, rgb(217 179 106 / 0.28), transparent 70%);
+    border: 3px double #d9b36a;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px #4b2a5c;
+  }
+
+  @media print {
+    .passage {
+      font-size: 11.5pt;
+      line-height: 1.5;
+    }
+    .para {
+      orphans: 3;
+      widows: 3;
+    }
+    .part-title {
+      break-after: avoid;
+    }
+    .vn {
+      color: #555;
+    }
+    .has-initial::first-letter {
+      color: #4b2a5c;
+      background: none;
+      border: 2px solid #4b2a5c;
+      box-shadow: none;
+    }
+  }
+</style>

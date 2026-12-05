@@ -9,6 +9,8 @@ const pages = [
   '/tree-of-jesse/fi/lukukappaleet/',
   '/tree-of-jesse/en/day/1/',
   '/tree-of-jesse/en/day/40/',
+  '/tree-of-jesse/en/day/13/',
+  '/tree-of-jesse/fi/paiva/34/',
   '/tree-of-jesse/fi/paiva/21/',
   '/tree-of-jesse/en/christmas/1/',
   '/tree-of-jesse/fi/joulu/12/',

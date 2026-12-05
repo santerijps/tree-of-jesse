@@ -1,0 +1,71 @@
+import { test, expect } from '@playwright/test';
+
+test.describe('reading page', () => {
+  test('shows title, reference, symbol and text', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/21/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('David and Goliath');
+    await expect(page.getByText('1 Samuel 17:1–11; 17:32–54')).toBeVisible();
+    await expect(page.getByText('Symbol: a sling')).toBeVisible();
+    await expect(page.locator('.passage')).toContainText('Goliath');
+  });
+
+  test('the illuminated initial keeps the first word whole', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/1/');
+    const first = page.locator('.has-initial').first();
+    await expect(first).toContainText('In the beginning');
+  });
+
+  test('long readings have a jump list to each part', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/13/');
+    const jump = page.getByRole('navigation', { name: 'In this reading' });
+    await expect(jump.getByRole('link')).toHaveCount(5);
+    await jump.getByRole('link', { name: 'Exodus 11:1' }).click();
+    await expect(page).toHaveURL(/#part-3$/);
+    await expect(page.getByRole('heading', { name: 'Exodus 11:1' })).toBeInViewport();
+  });
+
+  test('short readings have no jump list', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/6/');
+    await expect(page.getByRole('navigation', { name: 'In this reading' })).toHaveCount(0);
+  });
+
+  test('verse numbers can be hidden, and the choice is remembered', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/2/');
+    const toggle = page.getByRole('button', { name: 'Verse numbers' });
+    const number = page.locator('.vn').nth(1);
+    await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+    await expect(number).toBeVisible();
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+    await expect(number).toBeHidden();
+    await page.goto('/tree-of-jesse/en/day/3/');
+    await expect(page.locator('.vn').nth(1)).toBeHidden();
+  });
+
+  test('arrow keys move between days', async ({ page }) => {
+    await page.goto('/tree-of-jesse/fi/paiva/10/');
+    await page.keyboard.press('ArrowRight');
+    await expect(page).toHaveURL(/\/fi\/paiva\/11\/$/);
+    await page.keyboard.press('ArrowLeft');
+    await expect(page).toHaveURL(/\/fi\/paiva\/10\/$/);
+  });
+
+  test('arrow keys with a modifier do nothing', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/10/');
+    await page.keyboard.press('Alt+ArrowRight');
+    await expect(page).toHaveURL(/\/en\/day\/10\/$/);
+  });
+
+  test('a missing Finnish part is announced on the page', async ({ page }) => {
+    await page.goto('/tree-of-jesse/fi/paiva/34/');
+    await expect(page.getByText(/ei ole vielä saatavilla.*Barukin kirja 3:36–38/)).toBeVisible();
+  });
+
+  test('print view hides navigation and controls', async ({ page }) => {
+    await page.goto('/tree-of-jesse/en/day/21/');
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.getByRole('navigation', { name: 'Main' })).toBeHidden();
+    await expect(page.getByRole('button', { name: 'Print' })).toBeHidden();
+    await expect(page.locator('.passage')).toBeVisible();
+  });
+});
